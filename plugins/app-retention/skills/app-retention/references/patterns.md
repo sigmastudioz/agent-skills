@@ -89,6 +89,32 @@ dating, consumer apps); treat their specifics as claims.
   ones to a private form (review gating breaks App Store and Google Play rules), never reward ratings.
 - **Check:** rating volume and average, and feedback-form volume, before and after.
 
+## 12. Bridge the slow-reward stretch (from a talk on effort and reward)
+
+- **What:** for goals that pay off slowly (a skill, fitness, a savings habit), most people quit
+  between roughly the first month and the first year, when effort is high and results are not yet
+  visible. Plan that stretch on purpose: one small thing to look forward to scheduled each week
+  (a milestone unlock, a recap, a session with someone), and progress shown in the user's own
+  measures so slow gains stay visible.
+- **At goal-setting:** ask "why?" up to three times, one question at a time, so the stated goal
+  is the one the person actually cares about; store the answer and show it back at the hard weeks.
+- **Signals:** week-by-week return across months 1 to 12, not only day 2 and day 7.
+- **Guardrail:** no loss threats, guilt copy or fake countdowns; the weekly item is optional and
+  the user can change or pause it.
+- **Check:** month-2 to month-6 retention for users who set a "why" versus those who skipped it.
+
+## 13. A profile interview that pays off in the first session
+
+- **What:** onboarding asks one question at a time with a visible counter ("4 of 20"), grouped in
+  plain sections (work, goals, projects, people, how you like answers, your voice, tools), and
+  every question can be skipped. The answers become one reusable profile that every feature reads,
+  so the user never answers the same thing twice.
+- **Finish with something real:** the first session ends with one useful result built from the
+  answers (a plan, a draft, a sorted list), not a tour (see pattern 7).
+- **Guardrail:** the profile stays on the device or in the user's account, can be viewed and edited
+  in one place, and nothing in it is shared or used for ads.
+- **Check:** onboarding completion, share who reach the first result, day-7 return.
+
 ## Avoid list: patterns seen in public app teardowns
 
 These were shown in creator teardowns of top-grossing games and apps (claims with code excerpts;

@@ -19,11 +19,16 @@ and the gap between them. Which details must survive, and which are being genera
 | Move the decision | Where do sufficient information and legitimate authority already meet? |
 | Reverse the direction | Can the desired result constrain the search instead of generating every possibility? |
 | Combine capabilities | Do existing partial answers compose into the exact answer the consumer needs? |
+| Search the empty space | Does the system already record its own state (logs, catalogs, embeddings) well enough to show what is missing or stuck, without new instrumentation? |
 
 These are search prompts, not required architectures. Borrow a mechanism only after checking why its
 assumptions hold here. A cache needs a freshness story; deferred work still costs something; moving a
 boundary must preserve authority. Include preprocessing, invalidation, storage and recovery costs when
 claiming improvement. Adding workers does not remove total work by itself.
+
+When the question is "what doesn't exist yet?", map what does exist first: embed or tag the known
+items, sample points between them, rank those points by distance from anything that exists, then judge
+the top few by hand. Distance only finds gaps; whether a gap is worth filling is a separate check.
 
 ## Make the leap executable early
 

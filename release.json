@@ -173,16 +173,16 @@
       }
     },
     "what-if-tony-stark-built-this": {
-      "version": "2.2.0",
+      "version": "2.3.0",
       "files": {
-        ".antigravity-plugin/plugin.json": "0048a7bd85f717e15de1e59a8839076eb91a7a3a1aafd6235b3be143690095d0",
-        ".claude-plugin/plugin.json": "51cff473dda0004fff1df0b317353c01dd5b2f75f716d327133769afaee5f0a1",
-        ".codex-plugin/plugin.json": "217a3ec03219a053d8551ebd4f946e2b36ec0e78cbbe1e5788643797832d8b12",
-        ".cursor-plugin/plugin.json": "ef0998bbcb1ae7d7d10324854114ebcefa1b041e908c182b76aa91b84c8b0d51",
+        ".antigravity-plugin/plugin.json": "d85f493b3e9bac0979fd943d6d80b33d69738e4c29d06c28b9960c89e1063602",
+        ".claude-plugin/plugin.json": "1e30e7f63b433c775b53861a3edb60109785466cba1d919d68a6e1bfc6fcb669",
+        ".codex-plugin/plugin.json": "0d236b06e5f7235527d3befce976d4d7ef996ebad33693c215f72ac55e871d20",
+        ".cursor-plugin/plugin.json": "2f3a25e87932952f2fb67fcff23a5cdaff10bf19cc629d4c7ff570e64a0c4e9f",
         "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
-        "README.md": "514a92b75d4c456ef95c89e4ff0503f49b77cb8c44a19b19d9c58f01c16dd889",
+        "README.md": "62c0d6d2a031b46326b8f9021d234a12f2f84952c19e666248ead248c40ea7f2",
         "assets/icon.svg": "79b54fb10b8e4635e76262a12fedb71e437f2759cd0aa845047db7e96c6e45f0",
-        "plugin.json": "de9ff589dfaa150272bc20c72af5f6a2fea6190e3f132670d0c3ae5fe24ce4ca",
+        "plugin.json": "3b6ae37512564ceb0220553008415e503f33163c7e9aaecbacd6b2ec52956b1d",
         "skills/what-if-tony-stark-built-this/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
         "skills/what-if-tony-stark-built-this/SKILL.md": "2e1d2484d3a3577a65407be9ef1b3f451b71aa903834a44ff26fdae093b13548",
         "skills/what-if-tony-stark-built-this/agents/openai.yaml": "320412290c2844f249784c0101ec7ca290f8e395f45d003272918c6700aee2c6",
@@ -195,7 +195,7 @@
         "skills/what-if-tony-stark-built-this/references/coding-loop.md": "a95915f81c38d8eca2b87efdc3dd7a7dc2d010376ba827a6067d6fdda2a36ced",
         "skills/what-if-tony-stark-built-this/references/comparison-runner.md": "f0e0d35f77e22da627cc042a92cfb7dd4cbd31d5f4bc2b2eff14dd1dd6e38ed0",
         "skills/what-if-tony-stark-built-this/references/counterexamples-and-experiments.md": "cd833bb141de1e286a8ae0a2f3ed8502501b3d2aadb738afcf7a01e935bf985d",
-        "skills/what-if-tony-stark-built-this/references/invention-methods.md": "00381aeb44c72212c78251c46eb27b5e8b331626ff92110f40edd6d7ff9c81af",
+        "skills/what-if-tony-stark-built-this/references/invention-methods.md": "d88118b93499f357584ca20c87b2e7009ddf57db6f1cc8a9eb2acb100edb70fc",
         "skills/what-if-tony-stark-built-this/references/repair-and-delivery.md": "2666479f96fcce0af1e5d6f8c928710f68f256bbc740fb198a56fa3cd9dc27d1",
         "skills/what-if-tony-stark-built-this/references/system-model-and-evidence.md": "773963735c75cb5806c06829b764440c9049e84f8ae0259e618b9c4faa84839e",
         "skills/what-if-tony-stark-built-this/references/tech-entry-points.md": "daef95971fdd6a8ca498aac8399fd2e6710f4fe2eff7cf28ef5dd9e4fe35cbd7",
@@ -205,36 +205,36 @@
       }
     },
     "app-retention": {
-      "version": "1.1.1",
+      "version": "1.2.0",
       "files": {
-        ".antigravity-plugin/plugin.json": "68c9c0febade710a0683cfbe307641076f35630dac6987947844a4215a260d2a",
-        ".claude-plugin/plugin.json": "5ad801e5aa94f785de544f4c05f2a04c5bfc105fb962dcbcfcea6943895fc31a",
-        ".codex-plugin/plugin.json": "35a6b5adf58feceb9b7d5dc371d8d28009b5367e5514c9bcd360e12a5e7eefdb",
-        ".cursor-plugin/plugin.json": "dee0d2c8be6869fc583a0c86b74ef53f9156afdf186a315495a28674d413ddaf",
+        ".antigravity-plugin/plugin.json": "1b48a3fc4de9218fe6bcdc82d86ff967c9a71c7516814a947a443a85acbeaf1d",
+        ".claude-plugin/plugin.json": "8da98a7bdb8f8673068504e0647ac4e434d7f61726adfe0748ea262707d3727f",
+        ".codex-plugin/plugin.json": "6fd1ac2d138a271d6f73103a004e7c5cf07e9df867b2759de4d8502647df58ca",
+        ".cursor-plugin/plugin.json": "f111223043eb03d47277da8bce4036f59848d393c98e196779554aa9954e09bf",
         "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
-        "README.md": "de785c3c31bb47fcd62ae0bdf02fe78cf3eb42f8fd7fb6e1a59584eb99efe177",
+        "README.md": "5774485630046778971fe18c8f86dc865f2146a05d698cfc882bf7dbe68559b3",
         "assets/icon.svg": "103f2ef83916648dbbf56f1bdd6cffd7c48d2bf3b2928ced4b8789bd0aef7d32",
-        "plugin.json": "9bda2da724a149e35d5e97e642f62e0b377fef306c5d2ef317748ce96acb9433",
+        "plugin.json": "535f8c1811030bc29f2e7db477d87c764f0022373ff7184f67f790a79b94e294",
         "skills/app-retention/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
         "skills/app-retention/SKILL.md": "6aa7023a052db030744302b4c8ceb3596cbf1b788172f3440daf8e3f04d38ff6",
         "skills/app-retention/agents/openai.yaml": "056e8a4aa36f5de0e2d0b264e46bd24bf9836b1a39bde71d4426db14c42da5d7",
         "skills/app-retention/references/distribution-levers.md": "58f0e770492ea6aa731c79b3dfbd57855bd197e6fbed243b6101f1ec117ec3b9",
-        "skills/app-retention/references/patterns.md": "0adb4a037a5e92588901a4029af20a03b440350a3e945ad41520fe240a71a7a7"
+        "skills/app-retention/references/patterns.md": "9d9a44aea88fc81c4dfa6f251b039850ae0b6002bf567323498c2935323f5e62"
       }
     },
     "delegating-to-agents": {
-      "version": "1.1.1",
+      "version": "1.2.0",
       "files": {
-        ".antigravity-plugin/plugin.json": "c7ad3dae6512c94bb5ffc52d176be0ede6a0bb7a5afc559ceffbc23ea0b2eee3",
-        ".claude-plugin/plugin.json": "792252117e5bad984c4821f2e2cbd9e0eb9f6c57702f8d52111838ab56dd94c0",
-        ".codex-plugin/plugin.json": "26f142ed6052ad8e7fad4ef6e0d2dc184ccf5e9a96f42a5ddebcfbcbff58dd0c",
-        ".cursor-plugin/plugin.json": "895ee55b0e38443b3f97bb5475f5cec1666062834bc172a9a698de4b2f199809",
+        ".antigravity-plugin/plugin.json": "7a43c8a9179247a66f1782b02b1416ff19972b21a15a34ec7ec3a82b0b399516",
+        ".claude-plugin/plugin.json": "b2b6bfef143091392af5f02fef33ce14f9ac3fc27222974e77e3804710d06ed7",
+        ".codex-plugin/plugin.json": "6339bd80538b6229c8600a1a5843e47ad4baf68fa24d18491d4bcc1223f81e3f",
+        ".cursor-plugin/plugin.json": "996c32aa463520856a6f700832dae8895774a8b35d5478ffa8341c894d42f275",
         "LICENSE": "857dcf318e3b2f4fa93af6cbaf93ce8b6c4245f44ffd811bb08381286dfbcf45",
-        "README.md": "eaf069c4165b2dbcb1368064e3a2e84419808346d59a9e584376767f54859cd1",
+        "README.md": "e044d7af2b69bb7c342bac346886d107a170bffeba005292b7550cf0992dfb12",
         "assets/icon.svg": "f1f048326ec85150e54e05c2a719bd066739701469667b698f7a7c1fe951ffda",
-        "plugin.json": "8dff6fdc8761ee4dfd178b35d997414c62c98a2442895f908748efd2e8456a6c",
+        "plugin.json": "187fe1ae810568a50931222a120ebfd1605cdda0a3c703424f09e28d6d735295",
         "skills/delegating-to-agents/LICENSE": "857dcf318e3b2f4fa93af6cbaf93ce8b6c4245f44ffd811bb08381286dfbcf45",
-        "skills/delegating-to-agents/SKILL.md": "42c5a25c0ad8ded37301ff9bc3bea5f694858a891f9fdd168dfc3dc4c239a689",
+        "skills/delegating-to-agents/SKILL.md": "32fc73f68bbd7458be506aa43a3fcec46822974e4c2561acca91e2ebc4554b52",
         "skills/delegating-to-agents/agents/openai.yaml": "1ec61aa658cac7c22b43a509e076cb4975c3fa11aaa0176b7b8d3da58654d890",
         "skills/delegating-to-agents/references/handoff-contract.md": "7d230df396025818b9892c66c0eaf7922594d8af10903e1e9668720ea08f2b4a"
       }
@@ -303,18 +303,18 @@
       }
     },
     "follow-through": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "files": {
-        ".antigravity-plugin/plugin.json": "3a53fa276ee925397d28637c963ca9322f04462c4309f297cdb9bc9be667b96f",
-        ".claude-plugin/plugin.json": "63bab3173c230ade60f1415ffb9088e180db002fd48f7f3e21d93e87944b47fd",
-        ".codex-plugin/plugin.json": "480ff8f727a430cfca1092d69c8eba21a1fd6ea721ae24f73121534e1b846f66",
-        ".cursor-plugin/plugin.json": "073984ec5b47a477d60ba223f7e4e033343bb908d708361b50bfb182f859250d",
+        ".antigravity-plugin/plugin.json": "3d93a6a1ec7ed1d18f9c24205670e20e0e435f852540d4e4adece48375eca181",
+        ".claude-plugin/plugin.json": "dd7ea1c7eef6d3a79e9e47ac7b7c7e64b82e049137f99e613997dd51d0935f42",
+        ".codex-plugin/plugin.json": "5ad83b05e74b295a50b4391984ac440b93ce5481fc155a7c86f204635f05cb2b",
+        ".cursor-plugin/plugin.json": "0be778e304eea896c901ae4ccc8e6f20226428130266135e64a232820e4417d8",
         "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
         "README.md": "ea88db7b9a91923601641a1568be28a7ebc1e66e302edf7aaeb256d0ff96ba47",
         "assets/icon.svg": "7c96b26f2f18133941de0e516f51b5892ac98b3e57dbab873fd830f3e286c9f7",
-        "plugin.json": "7b1bf4a4f806933fa361727b3b4d78b85a77684b76ea3ddb8a5b1e9660afc2bc",
+        "plugin.json": "6bdf8e5dddfd20172ff5bd5287980d25c5d9a072e5f92399bee7896ae3571b46",
         "skills/follow-through/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
-        "skills/follow-through/SKILL.md": "55b6fca150572468c86137968e2f1948c14af75f9613b8ebf94b81829f34b830",
+        "skills/follow-through/SKILL.md": "1d7e68cc7fe055f3b8c8278d2922fa8fe64f8578baa6bcdcac33213238d0221c",
         "skills/follow-through/scripts/follow_through.py": "b1aa539f5e63c507e462f60f33b12b9d7578b69a0153386d3ad4cb1aefb0e9b8"
       }
     }

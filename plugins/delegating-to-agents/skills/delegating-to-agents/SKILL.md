@@ -62,6 +62,12 @@ How to do it:
    Bash `run_in_background` and watch the log with Monitor:
    `tail -n +1 -F progress.log | grep --line-buffered -v '^$'`. Each line arrives as an event;
    relay it to the user in one line, with what it means and what you will check.
+   **No progress file?** Many agent hosts write each session's log to disk. Read it, never
+   write it, and print only titles, folders and states. From the last events: an open tool call
+   means working; consecutive error results mean failing; a turn ending in a question means it is
+   waiting on you. A quiet log alone is not "stale": long or background commands write nothing
+   until they finish, so require a second signal (no open call and no registered background task)
+   first. The format is host-internal; report "unknown" for shapes you don't recognise.
 3. **Relay upward.** Forward `BLOCKED` questions to whoever owns the decision (the user or the
    agent that delegated to you) as one question. In the Claude desktop app a child session's last
    message reaches its parent: put the result and open questions at its start.
@@ -80,6 +86,9 @@ After a Claude Code worker finishes it may prefill a predicted next user message
 - **Two buckets:** report Confirmed findings and Needs-a-look findings separately; never mix them.
 - **Repeat runs for coverage.** One run finds only part of what is there; run the finder again
   (a different angle or a fresh agent) until a run adds nothing material.
+- **A written pass bar.** Give the checker the bar in the brief ("auth tests pass and nobody is
+  logged out", or a score threshold). Work below the bar goes back to the doer with the failing
+  points, not to the user. For drafts that matter, expect at least one send-back.
 - **Many lenses, one synthesis.** For a readiness review, fan out one agent per lens (security,
   legal, cost, user experience…) and finish with one agent that merges them into a single ranked
   list.
@@ -97,6 +106,11 @@ coverage figures there are claimed.
 - The worker doesn't commit, push or deploy; you review and commit.
 
 ## Briefs
+
+Add a **source rule** to research and drafting briefs: any fact or figure the worker cannot
+check against a source is labelled `unverified` in its output, never estimated or filled in. A
+draft meant for someone outside (an email, a post) cites one specific fact the worker actually
+observed, so it cannot be generic.
 
 Follow the handoff guide's contract, and say whether each cited example is a
 [pattern to copy or a component to reuse](references/handoff-contract.md#examples-pattern-or-component),

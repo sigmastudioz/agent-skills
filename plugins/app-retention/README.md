@@ -1,12 +1,17 @@
 # Returncraft
 
-By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.1.1.
+By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.2.0.
 
 Design fair retention and ranking for apps, games, stores and assistants from the product's own
 data: a daily return-likelihood estimate, nudges timed to the user's real habits, a rescue
 action, per-item ranking for feeds and suggestions, results-based choice of photos and
 thumbnails, upgrade timing after a win, and speed to first win. Privacy-first (no trackers or
 fingerprinting), opt-in, explainable and measured; no dark patterns.
+
+## Changes in 1.2.0
+
+- Pattern 12: plan the slow-reward stretch (month 1 to year 1) with one weekly thing to look forward to, and ask why up to three times at goal-setting.
+- Pattern 13: a one-question-at-a-time profile interview that feeds every feature and ends the first session with one real result.
 
 ## Changes in 1.1.1
 
