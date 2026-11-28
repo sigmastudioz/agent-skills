@@ -40,12 +40,13 @@
         "assets/icon.svg": "f5189524ad356ee89798bae8327dbc293ac99f24a37cc0ada1a68a7d54541923",
         "plugin.json": "299cdbff555d0d868950a012c5a7900f1809182ca040b2e6b16e3bdfe58878c4",
         "skills/visualizer/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
-        "skills/visualizer/SKILL.md": "22b13fbbe4674baea32b340b161555b97783ad713d750cce476808cd58350b9d",
+        "skills/visualizer/SKILL.md": "0bf9901404edec5ff11276a50e6a238fe9e9ab45b8b7987fad789dbf49290962",
         "skills/visualizer/agents/openai.yaml": "95f40c760e352bbe656ceb521e47dd1a6a7937e13ce85e5152df6e8cb86ad117",
         "skills/visualizer/references/art-direction.md": "5e806bd56b416f19c661dfac1b6ed1ca5794513296cdad26c61f47cf624c3810",
         "skills/visualizer/references/baked-lighting.md": "bb0922c1481f613cfc27760a93c1ffe7b9ac450db0917cd5f65ab5d21bcd184d",
         "skills/visualizer/references/character-and-world-consistency.md": "3f71536ad06411d3462cbfca0823d659e45df7daf84600f302f9969b62383e35",
         "skills/visualizer/references/data.md": "917512b8427352a9d3eda6326ede57fa6f036c45aa27952e0066c076d4303ace",
+        "skills/visualizer/references/explainer-structures.md": "342d2e7d70a7dd567114b3b07457d9903b255195a81efea35c74710b6615244d",
         "skills/visualizer/references/interactive.md": "03e146ce70acb0665af15f11d58c5fa7103783b6922ee3a92e70ebe09a61aa9e",
         "skills/visualizer/references/interior-finish.md": "bbe20813fa130e07cc6edb43027bcd76a266a73a3c9761a2010d3fdf8df7a492",
         "skills/visualizer/references/learning.md": "f1ada2e0623a1df832fff796e76eb5247f104ec749f23767c3e377866f3525a7",
@@ -212,14 +213,14 @@
         ".codex-plugin/plugin.json": "6fd1ac2d138a271d6f73103a004e7c5cf07e9df867b2759de4d8502647df58ca",
         ".cursor-plugin/plugin.json": "f111223043eb03d47277da8bce4036f59848d393c98e196779554aa9954e09bf",
         "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
-        "README.md": "5774485630046778971fe18c8f86dc865f2146a05d698cfc882bf7dbe68559b3",
+        "README.md": "f0c21a8189931327d5f16335570ce67ade7371fdc6d860a1848fa2356cab83ec",
         "assets/icon.svg": "103f2ef83916648dbbf56f1bdd6cffd7c48d2bf3b2928ced4b8789bd0aef7d32",
         "plugin.json": "535f8c1811030bc29f2e7db477d87c764f0022373ff7184f67f790a79b94e294",
         "skills/app-retention/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
         "skills/app-retention/SKILL.md": "6aa7023a052db030744302b4c8ceb3596cbf1b788172f3440daf8e3f04d38ff6",
         "skills/app-retention/agents/openai.yaml": "056e8a4aa36f5de0e2d0b264e46bd24bf9836b1a39bde71d4426db14c42da5d7",
         "skills/app-retention/references/distribution-levers.md": "58f0e770492ea6aa731c79b3dfbd57855bd197e6fbed243b6101f1ec117ec3b9",
-        "skills/app-retention/references/patterns.md": "9d9a44aea88fc81c4dfa6f251b039850ae0b6002bf567323498c2935323f5e62"
+        "skills/app-retention/references/patterns.md": "44eaab22be2bcc1e8eed8f143e678d8db9763b454798ea22e9b10a4f61da7aa6"
       }
     },
     "delegating-to-agents": {

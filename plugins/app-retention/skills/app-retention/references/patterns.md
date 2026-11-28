@@ -89,6 +89,22 @@ dating, consumer apps); treat their specifics as claims.
   ones to a private form (review gating breaks App Store and Google Play rules), never reward ratings.
 - **Check:** rating volume and average, and feedback-form volume, before and after.
 
+## 11. A small shared ritual with live presence (from a viral memorial site)
+
+- **What:** one tap leaves a mark others can see and that stays (a candle, a flower, a pin, a
+  "watched with you"), shown next to a live "N here now" count and an optional short note to the
+  person or item. Give a small visible thank-you (the mark glows, a count goes up by one). People
+  come back to see their mark and add another one; that loop is the whole retention mechanism.
+- **Signals:** only actions inside the product: marks left, notes written, concurrent visitors.
+- **First construction:** one action, one public counter per item, one presence count, one
+  optional note with a length limit; no accounts needed to look.
+- **Guardrail:** no streaks, no loss messages, no ranking of who left the most marks; notes are
+  moderated or kept private; presence counts are real, never padded.
+- **Check:** share of visitors who leave a mark, return visits to an item they marked, and note
+  reports or removals.
+- **Fits:** watch-together or shared-channel presence in a TV or radio hub; routine check-ins in a
+  wellness app; any memorial, tribute or fan wall.
+
 ## 12. Bridge the slow-reward stretch (from a talk on effort and reward)
 
 - **What:** for goals that pay off slowly (a skill, fitness, a savings habit), most people quit
