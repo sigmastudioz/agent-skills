@@ -84,6 +84,13 @@ loops, and only counts tasks started in the current session. Task text is flatte
 never create a tree file. On any error (unreadable store, lock held)
 a hook writes one line to stderr and lets the session continue. On Windows use `py -3` in place of `python3`.
 
+**Enforcing a check, not just showing it (optional, owner-installed).** These hooks keep work in view; they
+do not run anything. A done-when check that is a command (tests, a lint, a read-back script) can also be
+enforced: add a hook where a task completes, and at Stop, that runs that task's own check. On failure it must
+exit with the host's blocking code (2 in Claude Code) and print the failing output, so the agent is sent
+back to fix it; exit 1 only warns and the task still ends. Scope it to the task's own check and give it a
+timeout, so one unrelated red test cannot trap every session. Still close the node with evidence.
+
 Other hosts (Cursor, Codex, any agent with a shell): use the script and the rules without hooks, and run
 `status` at the start of each session.
 
