@@ -98,25 +98,25 @@ right in a live preview is not done until it appears correctly in the decoded ex
 ## Wordmark → type-only (≤0.5 s)
 
 Largest wordmark behind one still, then a type-only card of the same word within 0.5 s — one
-identity beat, two states. Keep the hold readable at phone size. *Evidence:* kiuzr DXMzsioif7a
-0.00–0.45 s. **Shown.**
+identity beat, two states. Keep the hold readable at phone size. *Evidence:* a reviewed
+reel, first 0.45 s. **Shown.**
 
 ## 3D glyph-decode → poster mock
 
 Decode one phrase as 3D glyphs on rotating solid fields (≤0.5 s each), then smash to a poster mock
 of the finished mark (original IP; no borrowed album palette). Glyph extrude timing stays with
-`3d-animator` brand-geometry; cut on the smash with `video-editor`. *Evidence:* kiuzr DbN22ZWprEr
-0–2.5 s. **Shown.**
+`3d-animator` brand-geometry; cut on the smash with `video-editor`. *Evidence:* a reviewed
+reel, first 2.5 s. **Shown.**
 
 ## Stamp-poster: flash then long readable hold
 
 After ≤0.1 s stamp flash, hold the title card 2.5–8 s; accelerate only into end stamps; mid board
-= one icon tiled in geometric cells. *Evidence:* DVBVU3zCW24 0.05–16.2. **Shown.**
+= one icon tiled in geometric cells. *Evidence:* a reviewed reel. **Shown.**
 
 ## Kinetic thesis words on craft macros
 
 Land one thesis word per hit over gear macros; resolve to knolling. Hard-cut timing:
-`video-editor`. *Evidence:* yuyenwng DaYljylxj7C strip. **Shown.**
+`video-editor`. *Evidence:* a reviewed reel's frame strip. **Shown.**
 
 ## Tracking HUD overlay
 
@@ -124,8 +124,21 @@ Boxes with corner brackets lock onto points, each labelled with an id and live x
 tabular figures, with thin link lines between related points. Positions come from a tracking pass
 or an authored path sampled at frame time, so a box never lags its subject after a seek. Numbers are
 the real screen coordinates, or labelled decorative. Do not suggest identification of real people.
-Not yet verified in an encoded export, so it stays out of the entries table. *Evidence:* round 21,
-post 20 (tracking boxes, x/y labels and link lines over experimental visuals). **Shown.**
+Not yet verified in an encoded export, so it stays out of the entries table. *Evidence:* a reviewed
+post (tracking boxes, x/y labels and link lines over experimental visuals). **Shown.**
+
+## Progressive diagram build synced to speech
+
+Speaker footage cuts to a clean vector rebuild of the thing being explained, which adds one region
+per sentence as the speaker says it, then cuts back to the speaker. Word timings come from an
+aligned, approved transcript ([timing maps](timing-maps.md)); each region (a shape, a label, an
+arrow) starts on its naming word and settles before the next sentence. Earlier regions stay on
+screen, dimmed slightly, so the diagram accumulates. Build it as an SVG or canvas scene keyed to
+frame time, with each region's reveal from the kinetic-type or write-on rows above. The speaker
+footage stays the anchor: open and close on the speaker, and return to them between diagram
+stretches longer than about 10 s. The diagram's facts must match what is said; never draw a region
+the speaker does not name. Not yet verified in an encoded export, so it stays out of the entries
+table. *Evidence:* a reviewed lecture edit (diagram rebuilt one region per sentence). **Shown.**
 
 ## Adding an entry
 

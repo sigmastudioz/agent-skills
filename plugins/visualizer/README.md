@@ -1,8 +1,12 @@
 # SigmaStudioz Visualizer
 
-By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.11.1.
+By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.12.0.
 
 Build interactive diagrams, simulations and editable visualization videos with React Three Fiber, reusable scenes, shaders and sound. By Lex from SigmaStudioz.
+
+## Changes in 1.12.0
+
+Motion vocabulary: progressive diagram build synced to speech (one region per sentence on its naming word, speaker footage as the anchor). Strips post IDs from the vocabulary's evidence lines.
 
 ## Changes in 1.11.0
 
