@@ -177,6 +177,15 @@ Engineering Spikes1.0.0 is a separate instruction skill for timeboxed investigat
 Confluence-oriented documents. Its repository release is separate from official marketplace review.
 No Confluence account, terms acceptance or external publication is implied by installation.
 
+## Harness Hygiene 1.1.0 — November 28
+
+First public release of Harness Hygiene, approved by the owner on November 28 and built from `main`
+(not from the local held-plugins branch). It measures the per-prompt description cost of installed
+skills, plugins and MCP servers, proposes a per-project keep-list, and adds two read-only audits: an
+intake review for new skill packs and a check that actions which cannot be undone have explicit deny
+rules. Publish one plugin ZIP on tag `harness-hygiene-v1.1.0` from the merge commit
+(`git archive <merge>:plugins/harness-hygiene`). Other held plugins stay outside this release.
+
 ## Visualizer 1.10.0 and Video Analysis 1.1.0 — November 20
 
 Visualizer 1.10.0 adds music-teaser and collage motion (hit/gap motif gate, collage and lyric-UI
