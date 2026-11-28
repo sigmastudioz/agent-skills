@@ -44,6 +44,7 @@ features are unavailable until the tools are installed.
 | Explore a system or compare scenarios | [Interactive](references/interactive.md) | Working controls and an inspectable visual |
 | Explain measured data | [Data](references/data.md) | Honest mappings, sources and accessible alternatives |
 | Produce a linear explanation film | [Video and sound](references/video.md), including [feedback and learning](references/learning.md), then its conditional direction/export references | Playable video, captions, editable sources |
+| A tour of a many-part system, or one character crossing many styles | [Explainer structures](references/explainer-structures.md), then [Video and sound](references/video.md) | A film whose structure matches the subject: map → dive → payoff, or one continuous chain |
 | Music teaser / collage / lyric-UI / beat-timed motion | [Timing maps](references/timing-maps.md), [Montage and compositing](references/montage-and-compositing.md), [Motion vocabulary](references/motion-vocabulary.md) | Motif/collage/type plan on a beat map; hard cuts hand to `video-editor` |
 | React 3D scenes, reusable components or R3F migration | [React Three Fiber](references/react-three-fiber.md) | Composable scene, explicit clock and verified lifecycle |
 | Rich motion, spatial scenes or shaders | [Art and rendering](references/rendering.md) | A renderer appropriate to the visual mechanism |
