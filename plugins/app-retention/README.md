@@ -10,6 +10,7 @@ fingerprinting), opt-in, explainable and measured; no dark patterns.
 
 ## Changes in 1.2.0
 
+- Pattern 11: a small shared ritual with live presence (one tap leaves a visible mark, a real "here now" count, no streaks or rankings).
 - Pattern 12: plan the slow-reward stretch (month 1 to year 1) with one weekly thing to look forward to, and ask why up to three times at goal-setting.
 - Pattern 13: a one-question-at-a-time profile interview that feeds every feature and ends the first session with one real result.
 
