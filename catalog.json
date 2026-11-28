@@ -68,7 +68,7 @@
       "path": "./plugins/app-retention",
       "category": "Developer Tools",
       "antigravityPrompts": [
-        "Design fair return and ranking experiments from this product\u2019s own data."
+        "Design fair return and ranking experiments from this product’s own data."
       ]
     },
     {
@@ -96,6 +96,11 @@
     {
       "name": "follow-through",
       "path": "./plugins/follow-through",
+      "category": "Developer Tools"
+    },
+    {
+      "name": "harness-hygiene",
+      "path": "./plugins/harness-hygiene",
       "category": "Developer Tools"
     }
   ]

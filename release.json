@@ -317,6 +317,26 @@
         "skills/follow-through/SKILL.md": "1d7e68cc7fe055f3b8c8278d2922fa8fe64f8578baa6bcdcac33213238d0221c",
         "skills/follow-through/scripts/follow_through.py": "b1aa539f5e63c507e462f60f33b12b9d7578b69a0153386d3ad4cb1aefb0e9b8"
       }
+    },
+    "harness-hygiene": {
+      "version": "1.1.0",
+      "files": {
+        ".antigravity-plugin/plugin.json": "dfb753618a8695e9cc046c40c8ce70ea7c6719ad112d2194211889dfa33335cf",
+        ".claude-plugin/plugin.json": "df8d4d93ed5e5a63c5686243998a1149ef57e108ff2f5463e28817459f9b683a",
+        ".codex-plugin/plugin.json": "d64aaf2260eecfc9f89e5b5f18a76e19d57e454fe968cb469b9acaf8bfa8b2b6",
+        ".cursor-plugin/plugin.json": "9c40e2d37225a8acb357cc4cadacd1502ae4213a1bbb07380dc8253f967c299f",
+        "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "README.md": "b106bd5d57b16fd69e561a8846e1c975483ac03e276dce02d978d97c2f39ed92",
+        "assets/icon.svg": "ed0209e01869b11391608b0068aae524bd2f1c1c2b5955dd624dd7ff7762a5fb",
+        "plugin.json": "280c39ddd0ca84381ddb039e29009f6bf10d908cf35239f7dc78434999dc9402",
+        "skills/harness-hygiene/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "skills/harness-hygiene/SKILL.md": "704bc07d6d6aedb80cfc1852fa84b756b5f55dc1df60ab2d412e53428844b1ab",
+        "skills/harness-hygiene/agents/openai.yaml": "781ed277c4bb7500b8cae07479e7138c2a753e19fb725be44ce9a1b5d6d40c5e",
+        "skills/harness-hygiene/references/evidence.md": "3f2aaafc0d7a8615a43e4be22bb77cd7d74135195541ba5777db535f4a4eb53b",
+        "skills/harness-hygiene/references/permission-rules.md": "b4465531feca1ad1017411734402d31d1ff0e38a5110dd1260eab81b4881c1f3",
+        "skills/harness-hygiene/references/skill-intake.md": "307f7b3c8fa42d40b31c7d51902e961d919124afc2b7fbfc71b1e76a45d16b23",
+        "skills/harness-hygiene/scripts/audit_harness.py": "4bd979a0ae7f6fd0f70d665b36c60ed1fab9b79be81f59605f5f053540c75f0b"
+      }
     }
   }
 }

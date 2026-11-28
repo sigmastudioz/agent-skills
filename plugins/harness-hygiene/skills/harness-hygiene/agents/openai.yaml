@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harness Hygiene"
+  short_description: "Audit and trim agent context cost"
+  default_prompt: "Use $harness-hygiene to audit installed skills, plugins and MCP servers for context cost, propose a per-project keep-list, and change only what I approve."

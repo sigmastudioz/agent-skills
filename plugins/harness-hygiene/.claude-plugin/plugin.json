@@ -1,0 +1,28 @@
+{
+  "license": "MIT",
+  "name": "harness-hygiene",
+  "version": "1.1.0",
+  "description": "Audit installed skills, plugins and MCP servers for context cost; propose a per-project keep-list and apply only owner-approved enablement changes. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "displayName": "Harness Hygiene",
+  "keywords": [
+    "harness-hygiene",
+    "context-cost",
+    "skill-audit",
+    "mcp-audit",
+    "plugin-hygiene",
+    "agent-settings",
+    "keep-list",
+    "token-budget"
+  ],
+  "icon": "./assets/icon.svg",
+  "documentationUrl": "https://github.com/sigmastudioz/agent-skills/blob/main/plugins/harness-hygiene/README.md",
+  "termsOfServiceUrl": "https://github.com/sigmastudioz/agent-skills/blob/main/LICENSE",
+  "privacyPolicyUrl": "https://github.com/sigmastudioz/agent-skills/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/sigmastudioz/agent-skills/issues"
+}

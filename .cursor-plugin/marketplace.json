@@ -66,6 +66,11 @@
       "name": "follow-through",
       "source": "./plugins/follow-through",
       "description": "Stop coding agents losing unfinished work: a task tree on disk that survives pivots and context compaction, with evidence-gated closing and opt-in hooks that bring open work back into view. By Lex from SigmaStudioz."
+    },
+    {
+      "name": "harness-hygiene",
+      "source": "./plugins/harness-hygiene",
+      "description": "Audit installed skills, plugins and MCP servers for context cost; propose a per-project keep-list and apply only owner-approved enablement changes. By Lex from SigmaStudioz."
     }
   ]
 }
