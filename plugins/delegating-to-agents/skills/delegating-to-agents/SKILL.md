@@ -62,12 +62,11 @@ How to do it:
    Bash `run_in_background` and watch the log with Monitor:
    `tail -n +1 -F progress.log | grep --line-buffered -v '^$'`. Each line arrives as an event;
    relay it to the user in one line, with what it means and what you will check.
-   **No progress file?** Many agent hosts write each session's log to disk. Read it, never
-   write it, and print only titles, folders and states. From the last events: an open tool call
-   means working; consecutive error results mean failing; a turn ending in a question means it is
-   waiting on you. A quiet log alone is not "stale": long or background commands write nothing
-   until they finish, so require a second signal (no open call and no registered background task)
-   first. The format is host-internal; report "unknown" for shapes you don't recognise.
+   **No progress file?** You launched the worker, so make its event stream the log: start it in
+   print mode with JSON events redirected to a file, and watch that. For a worker you didn't start,
+   read the host's own session log, read-only. Per-host flags, log locations and how to read
+   working, failing, waiting and stale (a quiet log alone is not stale):
+   [watching workers](references/watching-workers.md).
 3. **Relay upward.** Forward `BLOCKED` questions to whoever owns the decision (the user or the
    agent that delegated to you) as one question. In the Claude desktop app a child session's last
    message reaches its parent: put the result and open questions at its start.

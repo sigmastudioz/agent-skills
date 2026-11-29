@@ -225,20 +225,21 @@
       }
     },
     "delegating-to-agents": {
-      "version": "1.2.0",
+      "version": "1.2.1",
       "files": {
-        ".antigravity-plugin/plugin.json": "7a43c8a9179247a66f1782b02b1416ff19972b21a15a34ec7ec3a82b0b399516",
-        ".claude-plugin/plugin.json": "b2b6bfef143091392af5f02fef33ce14f9ac3fc27222974e77e3804710d06ed7",
-        ".codex-plugin/plugin.json": "6339bd80538b6229c8600a1a5843e47ad4baf68fa24d18491d4bcc1223f81e3f",
-        ".cursor-plugin/plugin.json": "996c32aa463520856a6f700832dae8895774a8b35d5478ffa8341c894d42f275",
+        ".antigravity-plugin/plugin.json": "0735969089d702a9863621ca75a9c12988b8cfae78408ba259fc0e4c6e15ebcb",
+        ".claude-plugin/plugin.json": "61087ee001145d7c0b831a964ebec56f5b3a716db11d4c5e6646c15a70d0d2e0",
+        ".codex-plugin/plugin.json": "99087b144af95f1f631a468c55b171c4713eaa5e58a35955fcaed4ddcbe83573",
+        ".cursor-plugin/plugin.json": "c80d814b9aaa69b4d5d2cccb20a2fa20c45d1968b12d8efd9d0a41c2f5d6ff3e",
         "LICENSE": "857dcf318e3b2f4fa93af6cbaf93ce8b6c4245f44ffd811bb08381286dfbcf45",
-        "README.md": "e044d7af2b69bb7c342bac346886d107a170bffeba005292b7550cf0992dfb12",
+        "README.md": "8b01cf8af6759aaadba8ccad966d7efe0ecafc5ba562f06284ccb74267a838cd",
         "assets/icon.svg": "f1f048326ec85150e54e05c2a719bd066739701469667b698f7a7c1fe951ffda",
-        "plugin.json": "187fe1ae810568a50931222a120ebfd1605cdda0a3c703424f09e28d6d735295",
+        "plugin.json": "f584ece1f141085540b348d8dbbe9c9d4f1ff3434d2e02955bed860f005af2c8",
         "skills/delegating-to-agents/LICENSE": "857dcf318e3b2f4fa93af6cbaf93ce8b6c4245f44ffd811bb08381286dfbcf45",
-        "skills/delegating-to-agents/SKILL.md": "32fc73f68bbd7458be506aa43a3fcec46822974e4c2561acca91e2ebc4554b52",
+        "skills/delegating-to-agents/SKILL.md": "2e43ccd5243532f863eeea337fc9d7cb3409e2b5b563c6aba23f7f162a1ad6d3",
         "skills/delegating-to-agents/agents/openai.yaml": "1ec61aa658cac7c22b43a509e076cb4975c3fa11aaa0176b7b8d3da58654d890",
-        "skills/delegating-to-agents/references/handoff-contract.md": "7d230df396025818b9892c66c0eaf7922594d8af10903e1e9668720ea08f2b4a"
+        "skills/delegating-to-agents/references/handoff-contract.md": "7d230df396025818b9892c66c0eaf7922594d8af10903e1e9668720ea08f2b4a",
+        "skills/delegating-to-agents/references/watching-workers.md": "b3f5e79dc5bea9011c1ee0b75aab8980286dc018e1078bf81791aeb6d7866818"
       }
     },
     "senior-digital-skills": {
