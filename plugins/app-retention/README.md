@@ -1,12 +1,22 @@
 # Returncraft
 
-By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.2.0.
+By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.2.1.
 
 Design fair retention and ranking for apps, games, stores and assistants from the product's own
 data: a daily return-likelihood estimate, nudges timed to the user's real habits, a rescue
 action, per-item ranking for feeds and suggestions, results-based choice of photos and
 thumbnails, upgrade timing after a win, and speed to first win. Privacy-first (no trackers or
 fingerprinting), opt-in, explainable and measured; no dark patterns.
+
+## Changes in 1.2.1
+
+Use `sigmastudioz-returncraft` as the Claude plugin identifier, built around the
+product's distinctive Returncraft name and SigmaStudioz publisher namespace. The display
+title stays **Returncraft**. The repository folder, skill name, `$app-retention` invocation,
+other host identifiers and all guidance are unchanged. This corrects the generic Claude
+identifier; only a fresh directory scan can establish whether its naming finding clears.
+The existing repository/folder submission is the intended update target. Do not create a
+second submission or claim directory clearance from this metadata change.
 
 ## Changes in 1.2.0
 
@@ -31,5 +41,15 @@ from public creator breakdowns of large consumer apps and treated as hypotheses 
 ## Install
 
 `npx skills add sigmastudioz/agent-skills --skill app-retention`
+
+For Claude Code's repository marketplace:
+
+```text
+/plugin install sigmastudioz-returncraft --marketplace sigmastudioz/agent-skills
+```
+
+Other hosts and the skills command above keep the `app-retention` identifier. A previous
+Claude Code installation under the old identifier is not automatically renamed; keep it
+until you deliberately migrate using your host's normal plugin controls.
 
 Guidance only: no executable helper, tracker, account or required service.

@@ -69,7 +69,8 @@
       "category": "Developer Tools",
       "antigravityPrompts": [
         "Design fair return and ranking experiments from this product’s own data."
-      ]
+      ],
+      "claudeName": "sigmastudioz-returncraft"
     },
     {
       "name": "delegating-to-agents",

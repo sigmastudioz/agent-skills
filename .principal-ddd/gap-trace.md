@@ -1,3 +1,43 @@
+# Returncraft identity and UI data-handling disclosure
+
+CLAUDE-NAME-01 (integration gap, candidate correction): Returncraft's creative title
+was present, but its Claude-native identifier remained the generic app-retention.
+The directory naming contract asks for a distinctive owned product identifier.
+Reuse the existing claudeName adapter to select sigmastudioz-returncraft; preserve
+Returncraft displayName, repository/folder, skill invocation and all other host identifiers.
+This changes the Claude Code install identifier; existing installs are not migrated silently.
+Returncraft 1.2.1 changes metadata/docs only. The directory's exact conflicting field was not
+identified by its report, so clearing the naming refusal remains a remote verification gap.
+
+CLAUDE-UI-01 (disclosure gap, candidate correction): UI's guide combined application use
+with maintainer build/synchronization, including a non-secret local source path variable.
+UI 1.6.3 links a complete source-derived data-flow explanation and labels that variable's
+purpose/scope explicitly. The critic's no-secrets rule, all operative guidance, the real
+stager, runtime 0.14.3 archive, 104 exports, source/types/licenses remain unchanged.
+The helper checks app package.json existence rather than reading its contents; README
+now states that operation accurately. No credential or server input is introduced.
+Archive inspection and organization restrictions cannot be cleared by this disclosure.
+No reachable credential-forwarding defect was found; remote classification remains unverified.
+
+Trace: registry claudeName -> existing catalog adapter -> native manifest/marketplace;
+portable manifest versions -> all host adapters -> release inventories -> plugin consumers.
+UI SKILL/README -> linked data-handling -> unchanged stage-runtime.mjs -> metadata/archive
+checksum -> app vendor archive; conflict/symlink refusal and app manifest preservation remain.
+Only two plugin inventories change; every other plugin inventory is preserved from cd191b1.
+No runtime module or library public API changes; no new native identity or credential access.
+Checks: all 270 collection tests pass with no skips (47.258s), including the real staging
+success/conflict/symlink paths; 20 catalog and 5 UI runtime checks passed separately.
+The version-consistency gate failed on two stale README table labels before correction.
+The first restricted run also hit the previously observed unchanged Slipstream temporary-file
+failure; the full rerun with ordinary temporary-file access passed. Native marketplace and
+both plugin CLI validations pass; all local links and generated inventories resolve.
+The runtime hash remains 69415ab195aece68b8c44390a0439777a8d34c82c3edcd53ae3e2fb2a1676d58.
+Final source identity and remote review evidence belong in the private publication receipt.
+Rollback reverts this scoped metadata/docs patch and regenerates inventories. Existing
+publication requests, source refs and historical assets must not be changed as a side effect.
+
+---
+
 # Marketplace native compatibility — November 28
 
 MARKET-NATIVE-01 (integration gap): current Antigravity requires its own presentation manifest.
