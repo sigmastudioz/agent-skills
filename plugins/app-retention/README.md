@@ -1,6 +1,6 @@
 # Returncraft
 
-By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.2.1.
+By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.2.2.
 
 Design fair retention and ranking for apps, games, stores and assistants from the product's own
 data: a daily return-likelihood estimate, nudges timed to the user's real habits, a rescue
@@ -8,15 +8,20 @@ action, per-item ranking for feeds and suggestions, results-based choice of phot
 thumbnails, upgrade timing after a win, and speed to first win. Privacy-first (no trackers or
 fingerprinting), opt-in, explainable and measured; no dark patterns.
 
-## Changes in 1.2.1
+## Changes in 1.2.2
 
-Use `sigmastudioz-returncraft` as the Claude plugin identifier, built around the
-product's distinctive Returncraft name and SigmaStudioz publisher namespace. The display
-title stays **Returncraft**. The repository folder, skill name, `$app-retention` invocation,
-other host identifiers and all guidance are unchanged. This corrects the generic Claude
-identifier; only a fresh directory scan can establish whether its naming finding clears.
-The existing repository/folder submission is the intended update target. Do not create a
-second submission or claim directory clearance from this metadata change.
+Restore the Claude identifier `app-retention`, which this existing directory submission
+was created with. Claude's current scan requires that identifier to remain unchanged until
+a version has been live. Keep the creative **Returncraft** display title and all guidance.
+The original listing-text refusal still needs a new scan and, if it persists, Anthropic's
+review; restoring the identifier does not by itself establish directory approval.
+
+## Changes in 1.2.1 (historical)
+
+Version 1.2.1 tried the Claude-only identifier `sigmastudioz-returncraft`. The directory
+reported a submitted-name mismatch in addition to the prior listing-text refusal.
+Version 1.2.2 corrects that mismatch without withdrawing or duplicating the submission.
+No skill instructions, runtime behavior or other host identifiers changed in either patch.
 
 ## Changes in 1.2.0
 
@@ -45,11 +50,11 @@ from public creator breakdowns of large consumer apps and treated as hypotheses 
 For Claude Code's repository marketplace:
 
 ```text
-/plugin install sigmastudioz-returncraft --marketplace sigmastudioz/agent-skills
+/plugin install app-retention --marketplace sigmastudioz/agent-skills
 ```
 
-Other hosts and the skills command above keep the `app-retention` identifier. A previous
-Claude Code installation under the old identifier is not automatically renamed; keep it
-until you deliberately migrate using your host's normal plugin controls.
+All hosts and the skills command above use the `app-retention` identifier. If you installed
+the brief 1.2.1 Claude Code alias, it is not silently renamed: use your host's ordinary
+plugin controls for a deliberate migration and retain your existing installation until then.
 
 Guidance only: no executable helper, tracker, account or required service.

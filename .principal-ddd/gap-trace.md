@@ -1,3 +1,24 @@
+# Returncraft submitted identifier correction
+
+CLAUDE-NAME-01 reopened by direct provider evidence: the 1.2.1 namespace candidate
+introduced Name isn’t the one you submitted. Before the first live version, Claude locks
+the submitted identifier even though it reads displayName from each candidate. Restore
+app-retention in the native manifest/catalog and keep Returncraft as the display title.
+Returncraft 1.2.2 preserves repository/folder identity and all skill/reference bytes.
+No withdrawal, duplicate intake, agreement or appeal is needed for this correction.
+The older generic listing-text refusal is a distinct remote finding; do not call it cleared
+until the actual new scan does so. Earlier namespace hypothesis below is disproved.
+
+Trace: same catalog adapter -> native manifest/marketplace -> existing directory identity;
+root/host versions -> release inventory -> complete ZIP -> existing-record latest check.
+No new runtime module/public API; all other plugin inventories remain identical to 3c17340.
+All 270 collection tests pass with no skips (109.007s); native validator, catalog drift,
+version and unchanged-skill-byte checks pass. Verification/result identities are recorded
+in the private current publication receipt.
+Rollback reverts this metadata-only correction; never alter old 1.2.1 release assets.
+
+---
+
 # Returncraft identity and UI data-handling disclosure
 
 CLAUDE-NAME-01 (integration gap, candidate correction): Returncraft's creative title
