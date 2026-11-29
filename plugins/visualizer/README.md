@@ -1,6 +1,6 @@
 # SigmaStudioz Visualizer
 
-By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.12.0.
+By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.12.1.
 
 Build interactive diagrams, simulations and editable visualization videos with React Three Fiber, reusable scenes, shaders and sound. By Lex from SigmaStudioz.
 
@@ -225,6 +225,10 @@ are scene summaries, with no narration. The source includes runtime 0.5.0, licen
 and an app-specific frame adapter. Its selected effects demonstrate actual reuse;
 this does not imply every effect supports seeking or establish fresh agent efficacy.
 [Reproduction and timing limits](../../assets/README.md#ui-foundation-reuse-upgrade-film).
+
+## Changes in 1.12.1
+
+Motion vocabulary: kinetic scatter-and-re-gather row and odometer optional RGB dispersion.
 
 ## Install
 
