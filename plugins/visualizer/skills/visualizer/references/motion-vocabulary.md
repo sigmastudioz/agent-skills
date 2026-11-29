@@ -40,6 +40,7 @@ right in a live preview is not done until it appears correctly in the decoded ex
 | Effect (aliases) | Code construction | Reuse first | Review target |
 | --- | --- | --- | --- |
 | Kinetic type: per-word or per-letter reveal (blur-in, rise, scale-pop, stagger) | Split into word/glyph spans or SVG text runs; per-unit transform, opacity and blur keyed to frame; stagger offsets from a motion token | `/kinetic-text` | A readable hold per phrase; no clipped glyphs; real font metrics |
+| Kinetic type: scatter and re-gather | letters drift to seeded positions across the frame, then return to the baseline | `/kinetic-text` | Letters land on exact kerning; drift positions are seeded |
 | Word-highlight captions (karaoke chips) | Word timestamps from an aligned, approved transcript → highlight box or colour swap per word; separate from display type | none | Each word lands within one frame of its speech onset ([timing maps](timing-maps.md)) |
 | Beat-synced cuts and words | Measured onsets/downbeats → `beatmap.json` on the master clock → snap cut and reveal frames; minor accents on off-beats | the sound-design cue sheet | Listen at normal speed; drift under one frame |
 | Text mask (type as a window) | Text as clip path or mask (SVG `<clipPath>`, canvas `globalCompositeOperation`, shader alpha) revealing image or video | the type-behind-subject row in [montage and compositing](montage-and-compositing.md) | Edge anti-aliasing; legible at phone size |
@@ -56,7 +57,7 @@ right in a live preview is not done until it appears correctly in the decoded ex
 | Paper and print props (polaroid, tape, stamp, sticker) | Layered PNG/SVG with drop shadow and slight rotation; slide in with overshoot | `/paper-motion` | Consistent shadow scale |
 | Cut-out rig from a still | Separate a still into pieces (head, limbs, props) on their own layers, then pivot and offset them | [motion and sound direction](motion-and-sound.md) layered illustration | Joints hidden; no gaps at the extremes of motion |
 | Halftone, dither or dot-matrix type | Shader or glyph grid sampled from a text raster | `/halftone`, `/glyph-grid`, `/geometric` | Text still legible |
-| Rolling number counter (odometer) | Tween the value per frame with formatting, or per-digit vertical reels; tabular figures | none | The final value is exact and sourced |
+| Rolling number counter (odometer) | Tween the value per frame with formatting, or per-digit vertical reels; tabular figures | none | The final value is exact and sourced; optional dispersion: blur the digit's crossing band and offset R/G/B along the roll axis near the mask edge only |
 | UI-mock choreography (cursor path, click ripple, card stack, device frame) | UI rebuilt in HTML/SVG; scripted cursor Bézier; press scale plus ripple; parallax card stacks | none | No fabricated product claims or results |
 | Mascot or blob character (squash and stretch) | SVG or 2D rig; scale and squash on contact; a blink loop | [character and world consistency](character-and-world-consistency.md) | Identity stable across shots |
 | Melt or drip | Metaball/SDF or a downward path morph | `/moving-blobs` | The silhouette still reads |
