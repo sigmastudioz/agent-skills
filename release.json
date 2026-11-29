@@ -207,16 +207,16 @@
       }
     },
     "app-retention": {
-      "version": "1.2.1",
+      "version": "1.2.2",
       "files": {
-        ".antigravity-plugin/plugin.json": "ce5f2585cd41e2e90315ac1bb9d0e59bc13aae2b12ad47142376ea51200ebd38",
-        ".claude-plugin/plugin.json": "8ab63c914696fe7f36529bcaf9795101e895dc955d9751b7a75029cb2bad8e0b",
-        ".codex-plugin/plugin.json": "d27a9ce51f210755bfc0cb9ffdbc756fefbf172dab2f6c729b070f636f58bc37",
-        ".cursor-plugin/plugin.json": "26fce4c0dca332b3da74244ba29b2eadbba7ff07e2855ac85862263805aab94f",
+        ".antigravity-plugin/plugin.json": "2ba481a7cf0197beee53bd9e59aebe410ffb5423b6cde50fcfa9b82455ecbb24",
+        ".claude-plugin/plugin.json": "b33d6ca19bff12a295ceb2851a864bae518e11e3a274586ee66e8808c29716b3",
+        ".codex-plugin/plugin.json": "0449070b4171b8eb2c3e3a8e3d295f3a324bf6651b25335cab6363f8c75e7e60",
+        ".cursor-plugin/plugin.json": "c3c0c444b94bdb66b56038d2bb2abb5c95c262a65e529670bbb98b28148406bb",
         "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
-        "README.md": "d663b390b8b6b507063133a1650bc1221ef4b747414d0549d45f919af328d9e8",
+        "README.md": "0d86c0307849d56767143c94a2fac0771a1112bea625c488f426bf8bb3be189c",
         "assets/icon.svg": "103f2ef83916648dbbf56f1bdd6cffd7c48d2bf3b2928ced4b8789bd0aef7d32",
-        "plugin.json": "e7803c0d5680be33089316757b7eb47eeb57385736c1ea1d20066efe8079ca12",
+        "plugin.json": "49842ae5485912155466cac3c024ea37c5fa97a4cdee2bbfecea6706b6a78f01",
         "skills/app-retention/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
         "skills/app-retention/SKILL.md": "6aa7023a052db030744302b4c8ceb3596cbf1b788172f3440daf8e3f04d38ff6",
         "skills/app-retention/agents/openai.yaml": "056e8a4aa36f5de0e2d0b264e46bd24bf9836b1a39bde71d4426db14c42da5d7",
