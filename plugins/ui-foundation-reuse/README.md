@@ -1,11 +1,20 @@
 # UI Foundation Reuse
 
-By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · plugin version 1.6.2.
+By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · plugin version 1.6.3.
 
 Reuse compatible React effects and scene infrastructure without a library download. This
 plugin includes the complete `ui-foundation-reuse` skill and the bundled
 `@sigmastudioz/ui-foundation` 0.14.3 runtime: CJS/ESM modules, TypeScript declarations,
 original source and license notices. React and optional rendering peers are external.
+
+## Changes in 1.6.3
+
+Document the staging helper's exact local reads, writes and credential boundary in
+[data handling](skills/ui-foundation-reuse/references/data-handling.md), with source links.
+Distinguish optional maintainer synchronization from use in an application. No credential
+input or server is needed. The staging program and complete runtime archive are unchanged;
+all 104 exports, source, types and license notices remain available offline. This disclosure
+does not claim that Anthropic's credential, archive or organization findings have cleared.
 
 ## Changes in 1.6.0
 
@@ -142,7 +151,12 @@ baseline limitations and portable inputs; no new native or visual rendering clai
 npx skills add sigmastudioz/agent-skills --skill ui-foundation-reuse
 ```
 
-For Claude Code, register this repository and select `ui-foundation-reuse@sigmastudioz`.
+For Claude Code:
+
+```text
+/plugin install ui-foundation-reuse --marketplace sigmastudioz/agent-skills
+```
+
 Claude, Cursor and Codex manifests are included. This repository distribution does not
 establish approval or activation in an official directory. Do not create a duplicate
 submission when updating an existing entry.
@@ -178,8 +192,12 @@ Existing app-vendored versions remain pinned until deliberately upgraded.
 
 ## Data and licenses
 
-The helper reads its local bundle and chosen app manifest, then stores a local vendored
-archive. There is no publisher service, telemetry or credential store. Host-authorized
+See [data handling](skills/ui-foundation-reuse/references/data-handling.md) for the actual
+local read/write flow, optional app asset loading and the separate maintainer setup. Neither
+staging nor reading this guide needs an API key, token, account credential or MCP server.
+
+The helper reads its local bundle, checks that the chosen app manifest exists, then stores
+a local vendored archive. There is no publisher service, telemetry or credential store. Host-authorized
 package managers or other external tools use their own provider policies; this plugin
 has no required external service. See [Privacy](../../PRIVACY.md).
 
