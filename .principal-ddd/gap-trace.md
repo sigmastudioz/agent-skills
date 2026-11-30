@@ -1,3 +1,21 @@
+# Slipstream PNG comparison graphics
+
+SLIPSTREAM-ASSET-01 (directory integration gap): the Claude source validator blocked
+assets/before-after.svg under its Verified-organization file policy. Both non-icon
+SVG graphics are exported to 2x-resolution PNGs; original editable SVGs are retained
+under docs/assets/slipstream outside the submitted plugin folder. README image and
+its existing accessible alt text remain connected. The declared icon stays unchanged.
+Trace: README image -> contained PNG -> generated release inventory -> full ZIP ->
+existing browser-local Claude source form. Skill, tools, hooks and references are
+byte-identical to the base revision; this is an asset-format patch, version 1.1.1.
+Verification: both PNGs visually inspected at 2x resolution; 20 catalog tests, catalog
+staleness check and local native validator pass. All24 skill/tool/hook/reference files
+are byte-identical; other12 plugin inventories and both retained SVG originals match base.
+The policy may separately block real scripts, and
+credential findings require their own evidence; no native clearance is assumed.
+
+---
+
 # Returncraft submitted identifier correction
 
 CLAUDE-NAME-01 reopened by direct provider evidence: the 1.2.1 namespace candidate
