@@ -1,10 +1,10 @@
 # Slipstream
 
-By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.1.0.
+By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.1.1.
 
 *S.L.I.P.: Skills Loaded In Precisely. Go further on less fuel.*
 
-![Without vs with Slipstream: startup context 119K to 42K tokens, input per task 207K to 88K, right skill 7 of 8 to 8 of 8, and real-call replays cutting Claude Code input 66% and Codex 46%](assets/before-after.svg)
+![Without vs with Slipstream: startup context 119K to 42K tokens, input per task 207K to 88K, right skill 7 of 8 to 8 of 8, and real-call replays cutting Claude Code input 66% and Codex 46%](assets/before-after.png)
 
 Most "save tokens" advice shortens what the model writes. In measured Claude Code and Codex logs,
 output was under 0.3% of tokens. Nearly all spend is **context re-sent on every call**: the
