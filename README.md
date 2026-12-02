@@ -94,7 +94,7 @@ await reviewer activation. Cursor, Codex and Antigravity publication is not yet 
 | [Delegating to Agents](plugins/delegating-to-agents/README.md) | Hand work to Codex, Cursor, Pi or other agent CLIs with a full brief, isolation, watchable progress and results reported back | 1.2.1 |
 | [Slipstream](plugins/slipstream/README.md) | Cut AI coding token spend by shrinking per-call context, with measured before/after evidence and every skill still reachable | 1.1.1 |
 | [Follow-Through](plugins/follow-through/README.md) | Stop agents losing unfinished work: a task tree on disk that survives pivots and compaction, with evidence-gated closing and opt-in hooks | 1.1.0 |
-| [Harness Hygiene](plugins/harness-hygiene/README.md) | Audit skill/plugin/MCP context cost; propose a per-project keep-list; vet new skill packs; check deny rules for actions that cannot be undone | 1.1.0 |
+| [Harness Hygiene](plugins/harness-hygiene/README.md) | Audit skill/plugin/MCP context cost; propose a per-project keep-list; vet new skill packs; check deny rules for actions that cannot be undone; mine session history for skill candidates | 1.2.0 |
 
 ### Visual creation and analysis
 

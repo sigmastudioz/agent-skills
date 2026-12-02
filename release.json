@@ -322,22 +322,23 @@
       }
     },
     "harness-hygiene": {
-      "version": "1.1.0",
+      "version": "1.2.0",
       "files": {
-        ".antigravity-plugin/plugin.json": "dfb753618a8695e9cc046c40c8ce70ea7c6719ad112d2194211889dfa33335cf",
-        ".claude-plugin/plugin.json": "df8d4d93ed5e5a63c5686243998a1149ef57e108ff2f5463e28817459f9b683a",
-        ".codex-plugin/plugin.json": "d64aaf2260eecfc9f89e5b5f18a76e19d57e454fe968cb469b9acaf8bfa8b2b6",
-        ".cursor-plugin/plugin.json": "9c40e2d37225a8acb357cc4cadacd1502ae4213a1bbb07380dc8253f967c299f",
+        ".antigravity-plugin/plugin.json": "e806837f24ba718146cd3173827ab1e9de2d5704b5f57c3c593b8f2f9f1e8cb3",
+        ".claude-plugin/plugin.json": "6694f7eea9a7096255d07ae2fc5fd5cc19e1b695b24e6d81835a587ce343f645",
+        ".codex-plugin/plugin.json": "699dfe5f5bf135660894eeabf8b6525423029ab2eb931251f3c724e2c34a5d4a",
+        ".cursor-plugin/plugin.json": "b9ee710295a9cabf80fa51cff4e9eadb195ef9ddb9e94321d2c30d7c4013c391",
         "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
-        "README.md": "b106bd5d57b16fd69e561a8846e1c975483ac03e276dce02d978d97c2f39ed92",
+        "README.md": "9e227105693d77f80129d72028b9a40f95d8077af38a0ee268edf9c305186f84",
         "assets/icon.svg": "ed0209e01869b11391608b0068aae524bd2f1c1c2b5955dd624dd7ff7762a5fb",
-        "plugin.json": "280c39ddd0ca84381ddb039e29009f6bf10d908cf35239f7dc78434999dc9402",
+        "plugin.json": "d5faa57a80cedcc71dfa8b2aa59d5308a61f72c252e627fc6fe70df61318eace",
         "skills/harness-hygiene/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
-        "skills/harness-hygiene/SKILL.md": "704bc07d6d6aedb80cfc1852fa84b756b5f55dc1df60ab2d412e53428844b1ab",
+        "skills/harness-hygiene/SKILL.md": "6f3a235d8267a3781a9ca909fb181734f0979d9bdb3674eea65b4edf1d1e54b8",
         "skills/harness-hygiene/agents/openai.yaml": "781ed277c4bb7500b8cae07479e7138c2a753e19fb725be44ce9a1b5d6d40c5e",
         "skills/harness-hygiene/references/evidence.md": "3f2aaafc0d7a8615a43e4be22bb77cd7d74135195541ba5777db535f4a4eb53b",
         "skills/harness-hygiene/references/permission-rules.md": "b4465531feca1ad1017411734402d31d1ff0e38a5110dd1260eab81b4881c1f3",
         "skills/harness-hygiene/references/skill-intake.md": "307f7b3c8fa42d40b31c7d51902e961d919124afc2b7fbfc71b1e76a45d16b23",
+        "skills/harness-hygiene/references/skill-mining.md": "636096db45b1cffdc7cb2b34ddd621b4d15c5f0de2320bf378c387c33e41b39f",
         "skills/harness-hygiene/scripts/audit_harness.py": "4bd979a0ae7f6fd0f70d665b36c60ed1fab9b79be81f59605f5f053540c75f0b"
       }
     }
