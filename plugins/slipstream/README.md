@@ -1,6 +1,6 @@
 # Slipstream
 
-By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.1.1.
+By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.1.2.
 
 *S.L.I.P.: Skills Loaded In Precisely. Go further on less fuel.*
 
@@ -11,7 +11,7 @@ output was under 0.3% of tokens. Nearly all spend is **context re-sent on every 
 startup listing of skills, plugins and tools, plus the conversation so far. Slipstream shrinks
 that per-call context while keeping every skill reachable, so work quality does not drop.
 
-![Where AI coding tokens go: input re-sent every call is over 99.7%, output under 0.3%](assets/where-tokens-go.svg)
+![Where AI coding tokens go: input re-sent every call is over 99.7%, output under 0.3%](assets/where-tokens-go.png)
 
 ## How it differs from typical token savers
 
