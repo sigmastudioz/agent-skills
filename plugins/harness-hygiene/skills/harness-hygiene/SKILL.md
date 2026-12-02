@@ -1,6 +1,6 @@
 ---
 name: harness-hygiene
-description: Audit installed skills, plugins and MCP servers for context cost on every prompt; propose a per-project keep-list and apply only owner-approved enablement changes. Use when the harness feels crowded, skill selection dilutes on long runs, or the owner wants to measure and trim what loads into context. Also vets new skill packs before enabling and checks deny rules for actions that cannot be undone. Read-only by default; never disable or delete without explicit per-item approval.
+description: Audit installed skills, plugins and MCP servers for context cost on every prompt; propose a per-project keep-list and apply only owner-approved enablement changes. Use when the harness feels crowded, skill selection dilutes on long runs, or the owner wants to measure and trim what loads into context. Also vets new skill packs before enabling, checks deny rules for actions that cannot be undone, and mines local session history for repeated requests to propose as new skills. Read-only by default; never disable or delete without explicit per-item approval.
 license: MIT
 ---
 
@@ -56,8 +56,11 @@ folders and configs directly, and label token figures as estimates.
   per-prompt cost, prerequisites and keys, files read and written, outside actions, overlap.
 - **Permission rules:** check that every action that cannot be taken back (permanent delete, secret
   read, outbound send) has an explicit rule; see [permission rules](references/permission-rules.md).
+- **Skill mining:** on request or on an owner schedule, mine local agent session history for
+  recurring multi-step work and propose single-purpose skills; see
+  [skill mining](references/skill-mining.md).
 
-Both are read-only until the owner approves a change, per item.
+All three are read-only until the owner approves a change, per item.
 
 ## Script
 
