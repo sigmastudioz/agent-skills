@@ -61,6 +61,25 @@ extremes, keyboard interaction, reset, rapid changes, empty/error cases, resize 
 Add numeric invariants and meaningful regression cases where calculation or integration is at risk.
 Do not substitute a static screenshot test for behavioral verification.
 
+## Recipe: generative tool shell
+
+Ship a code-art loop as a reusable single-file tool, not only as one fixed render. Pair it with the
+[export and offline behavior](#export-and-offline-behavior) rules above for PNG and MP4 export:
+capture the current settings, ratio and loop length; do not duplicate codec or licence detail here.
+
+- **Layout:** centred canvas; one side panel grouped by concern (for example screen ratio, subject or
+  form, per-subject shape parameters). Each group has its own reset beside the group title.
+- **Loop-locked parameters:** express repeating motion as whole cycles per loop (integer), so a chosen
+  loop duration still seams cleanly at export. Fractional cycles belong only when the brief allows a
+  visible loop break.
+- **Timeline:** play/pause, step, scrub, undo and redo tied to the same clock as the canvas.
+- **Defaults:** sensible starting values and a global reset that restores time, parameters and view.
+
+Verify before delivery: scrubbing back to the same time redraws the same picture; undo reverses the
+last parameter change; export at the stated ratio matches the on-screen frame; one full loop at the
+chosen cycles-per-loop setting returns to the start pose without a pop.
+*Seen in a saved example; untested here.*
+
 ## Recipe: explainer controls for a 3D subject
 For a spatial explanation that someone presents or studies: a section through the object, named
 camera shots, a rewind to the current beat, and notes pinned to parts. These sit on top of

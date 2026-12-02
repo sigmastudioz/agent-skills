@@ -82,6 +82,7 @@ name into decisions the build can verify, then confirm it against the brief and 
 | Watercolour brush | Wet edges, paper grain, pigment pooling; brush fills (for example a p5 brush library) | Soft holds; slow dissolves | Limited washes; little or no outline | Gentle push-ins |
 | Crayon picture book | Waxy strokes, paper tooth, visible hatching | On 2s; small boil | Primary-leaning; thick uneven line | Flat, side-on |
 | 16-bit pixel RPG | Integer-scaled pixels, dithered shading, tile grid | Stepped sprite frames; no sub-pixel drift | Restricted palette; 1 px outline | Fixed or tile-snapped pans |
+| Isometric pixel diorama | Integer-scaled tiles on pale ground, flat 2–3 tone fills, one landmark per cell | Tiles appear one by one; held beat per tile; then a captioned close-up tour; same board relit as night | Day: restrained hues; night: deep ground, window and sign lights | Isometric pans, tile-snapped; close-ups per cell; end on full boards |
 | Mid-century cartoon | Flat shapes, textured fills, limited animation | Held poses; smears on fast moves | Spot colours; geometric line | Lateral pans over flat layers |
 | Ukiyo-e print | Woodblock grain, flat gradients (bokashi) | Slow, layered parallax | Indigo, vermilion, ochre; strong keyline | Wide, high horizon |
 | Tilt-shift miniature | Shallow focus band, toy saturation | Slightly sped-up motion | Saturated, bright | High angle, looking down |

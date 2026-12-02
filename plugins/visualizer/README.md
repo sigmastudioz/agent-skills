@@ -1,8 +1,19 @@
 # SigmaStudioz Visualizer
 
-By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.12.1.
+By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.13.0.
 
 Build interactive diagrams, simulations and editable visualization videos with React Three Fiber, reusable scenes, shaders and sound. By Lex from SigmaStudioz.
+
+## Changes in 1.13.0
+
+- Three new film structures in `explainer-structures.md`: a same-input race (two panels, one clock,
+  every figure source-tagged), simulation as ambient data art (one business number drives one
+  property), and a code-drawn tile city tour (tiles build, captioned tour, night pass).
+- `data.md`: a source-tag rule for every on-screen figure and an ambient-data recipe.
+- `interactive.md`: a generative tool shell recipe (grouped panel with resets, loop-locked
+  parameters, timeline scrub, undo, PNG/MP4 export).
+- `video.md`: a same-beat bake-off for choosing a renderer by look against measured cost.
+- `art-direction.md`: an isometric pixel diorama look preset.
 
 ## Changes in 1.12.0
 
