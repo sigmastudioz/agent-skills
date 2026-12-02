@@ -1,6 +1,6 @@
 # Harness Hygiene
 
-By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.1.0.
+By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.2.0.
 
 Audit installed skills, plugins and MCP servers for the context cost they add on every prompt.
 Propose a per-project keep-list and change enablement only with the owner's explicit yes per
@@ -21,6 +21,13 @@ claude plugin install harness-hygiene@sigmastudioz
 
 Claude, Cursor and Codex manifests are included. Native marketplace review is separate from
 repository availability.
+
+## Skill mining
+
+On request, [skill mining](skills/harness-hygiene/references/skill-mining.md) reads recent local agent
+sessions read-only, lists multi-step requests that recur, and proposes each as a small
+single-purpose skill. Nothing is created without the owner's yes per item; transcripts and the
+candidate list stay on the machine.
 
 ## Audit script
 
