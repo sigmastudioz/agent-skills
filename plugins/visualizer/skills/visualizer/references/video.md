@@ -98,6 +98,16 @@ candidates include Remotion (React; check its licence terms for company use), Hy
 [rendering](rendering.md#optional-browser-renderer-hyperframes)) and GSAP timelines driven by `seek`/`progress`. Verify the engine's seek
 and export contract on a short clip first. Do not install an engine by default, and do not treat
 a launch demo or a tool's own claims as evidence of its export quality.
+
+**Same-beat bake-off.** When the look target or cost is uncertain, render the same 2–3 s beat from
+one scene brief in two to four candidate renderers or pipelines (for example the bundled Python
+renderer, a 2D motion-code engine, a browser 3D stack, or Blender EEVEE or Cycles). Place the
+results side by side as labelled strips on matching frames; burn each strip with the renderer name
+and measured seconds per frame (or frames per second, stated consistently). Choose by visible look
+against cost, not reputation alone. Vendor-only viewport upscalers or denoisers are not portable
+candidates unless the delivery machine can run them; test an in-tool realtime engine first when
+one exists. *Seen in a saved example; untested here.*
+
 For textured illustration, create or use authorized assets and animate distinct layers.
 Do not stretch the bundled primitives into a generic video framework or claim it
 implements a reference's organic illustration style. Keep renderer changes cohesive.
