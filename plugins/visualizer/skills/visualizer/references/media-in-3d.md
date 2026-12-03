@@ -144,7 +144,7 @@ appropriate scene adapter.
 
 This helper measures 40 ms FFT windows ending at `frame/fps` (no lookahead), uses an offline
 per-band 95th-percentile ceiling and a shared leakage floor, then 40 ms attack/180 ms release.
-Positive change of the **unsmoothed normalized** low band adds an 80 ms-release onset envelope;
+Positive change of the **unsmoothed normalized** low band adds a span-based (rate-independent) 80 ms-release onset envelope;
 do not derive the transient from an already attack-smoothed display meter. Low energy changes depth and trail
 extent; high energy changes point radius; mid energy and onsets add local emissive bloom.
 Premultiply the accumulated subject field by alpha before blurring, then add one bounded

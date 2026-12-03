@@ -98,12 +98,27 @@ def read_audio(path, duration):
     return samples.reshape(-1, channels).astype(np.float64) / 32768, rate
 
 
+ONSET_RISE_SPAN_S = 1 / 30
+ONSET_RISE_GAIN = 3.5
+
+
 def audio_onsets(features, fps=30):
-    """Positive low-band change with an 80 ms release; never anticipate a beat."""
-    delta = np.maximum(0, np.diff(features[:, 0], prepend=features[0, 0]))
+    """Positive low-band rise over a fixed span, with an 80 ms release; never anticipate a beat.
+
+    Rise is ``max(0, f[n] - f[n - k])`` with ``k = max(1, round(ONSET_RISE_SPAN_S * fps))`` so the
+    same transient is compared across feature rates (ONSET_RISE_SPAN_S matches the 1/30 s window where
+    ONSET_RISE_GAIN was chosen). Instantaneous strength is ``1 - exp(-ONSET_RISE_GAIN * delta)``; thresholds
+    chosen at 30 fps; span-based, so valid at any rate.
+    """
+    low = features[:, 0]
+    k = max(1, round(ONSET_RISE_SPAN_S * fps))
+    idx = np.arange(len(low))
+    delta = np.maximum(0, low - low[np.maximum(0, idx - k)])
     result = np.zeros(len(features))
+    decay = math.exp(-1 / fps / .08)
     for n in range(1, len(features)):
-        result[n] = max(min(1., 3.5 * delta[n]), result[n-1] * math.exp(-1 / fps / .08))
+        instant = 1 - math.exp(-ONSET_RISE_GAIN * delta[n])
+        result[n] = max(instant, result[n - 1] * decay)
     return result
 
 
@@ -145,7 +160,8 @@ class MediaStudy:
         self.duration, self.factor = duration, self.width / 720
         self.font_path, self.fonts = str(font), {}
         self.source_start, self.matte, self.depth = source_start, matte, depth
-        self.onsets = audio_onsets(features) if onsets is None else np.asarray(onsets)
+        feature_fps = len(features) / duration
+        self.onsets = audio_onsets(features, feature_fps) if onsets is None else np.asarray(onsets)
         if self.onsets.shape != (len(features),) or not np.isfinite(self.onsets).all():
             raise ValueError("Onset envelope must be finite and match the output frame count")
         self.grid = (128, 228)

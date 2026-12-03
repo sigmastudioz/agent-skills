@@ -31,8 +31,51 @@ class AudioBindingTests(unittest.TestCase):
         features=audio_features(pcm,48000,30,60)
         self.assertEqual(features[:16].max(),0)  # Frame15 at.5s cannot see samples after.5s.
         self.assertGreater(features[16:20,0].max(),.7)
-        self.assertEqual(audio_onsets(features)[:16].max(),0)
-        self.assertGreater(audio_onsets(features)[16:19].max(),.5)
+        self.assertEqual(audio_onsets(features, 30)[:16].max(),0)
+        self.assertGreater(audio_onsets(features, 30)[16:19].max(),.5)
+
+    def _synthetic_kick_pcm(self, sample_rate=48000, duration=3.0):
+        n = int(duration * sample_rate)
+        pcm = np.zeros(n)
+        kick_times = (.6, 1.8)
+        amplitudes = (.25, .55)
+        burst = int(.15 * sample_rate)
+        for start_s, amp in zip(kick_times, amplitudes):
+            start = int(start_s * sample_rate)
+            t = np.arange(burst) / sample_rate
+            pcm[start:start + burst] = amp * np.sin(2 * np.pi * 80 * t) * np.hanning(burst)
+        return pcm
+
+    def _kick_peak_frame(self, onsets, fps, kick_time_s):
+        center = round(kick_time_s * fps)
+        window = max(3, round(fps / 30) + 1)
+        lo, hi = max(0, center - window), min(len(onsets), center + window + 1)
+        return lo + int(np.argmax(onsets[lo:hi]))
+
+    def _kick_peak_value(self, onsets, fps, kick_time_s):
+        center = round(kick_time_s * fps)
+        window = max(3, round(fps / 30) + 1)
+        lo, hi = max(0, center - window), min(len(onsets), center + window + 1)
+        return float(onsets[lo:hi].max())
+
+    def test_onset_strength_independent_of_feature_rate(self):
+        pcm = self._synthetic_kick_pcm()
+        rate = 48000
+        duration = 3.0
+        _, onsets_30 = audio_signals(pcm, rate, 30, round(duration * 30))
+        _, onsets_240 = audio_signals(pcm, rate, 240, round(duration * 240))
+        p90_30, p90_240 = np.percentile(onsets_30, 90), np.percentile(onsets_240, 90)
+        self.assertGreater(p90_30, 0.1)
+        self.assertLess(abs(p90_30 - p90_240) / p90_30, 0.10)
+        frame_tol = 1 / 30
+        for kick_t in (.6, 1.8):
+            t30 = self._kick_peak_frame(onsets_30, 30, kick_t) / 30
+            t240 = self._kick_peak_frame(onsets_240, 240, kick_t) / 240
+            self.assertLess(abs(t30 - t240), frame_tol)
+        s_small = self._kick_peak_value(onsets_30, 30, .6)
+        s_large = self._kick_peak_value(onsets_30, 30, 1.8)
+        self.assertGreater(abs(s_large - s_small), 0.03)
+        self.assertLess(max(s_small, s_large), 0.995)
 
     def test_audio_changes_artwork_without_meters_or_camera_fit(self):
         from pathlib import Path
