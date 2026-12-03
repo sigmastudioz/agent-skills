@@ -1,7 +1,7 @@
 # Delegating to Agents
 
 Adapted by **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** from
-[davidondrej/skills](https://github.com/davidondrej/skills) · MIT · version 1.2.1.
+[davidondrej/skills](https://github.com/davidondrej/skills) · MIT · version 1.2.2.
 
 Hand bounded work to another AI agent CLI or TUI (Codex, Cursor, Pi, Claude Code, Hermes) and
 keep control of it: a complete brief, an isolated git worktree when others have uncommitted
@@ -11,6 +11,10 @@ decision, and results reviewed before they are reported back up the chain.
 What a brief must contain comes from the
 [bundled handoff contract](skills/delegating-to-agents/references/handoff-contract.md);
 this skill covers the mechanics of driving each agent.
+
+## Changes in 1.2.2
+
+Research citations removed from the skill text; no behaviour change.
 
 ## Changes in 1.1.0
 

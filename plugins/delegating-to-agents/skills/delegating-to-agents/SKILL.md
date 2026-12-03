@@ -91,8 +91,8 @@ After a Claude Code worker finishes it may prefill a predicted next user message
 - **Many lenses, one synthesis.** For a readiness review, fan out one agent per lens (security,
   legal, cost, user experience…) and finish with one agent that merges them into a single ranked
   list.
-*Evidence:* creator posts, round 20 (a security-audit workflow and a multi-lens readiness workflow);
-coverage figures there are claimed.
+*Evidence:* observed in a security-audit workflow and a multi-lens readiness workflow; coverage
+figures are claimed.
 
 ## Isolating a worker that writes code
 

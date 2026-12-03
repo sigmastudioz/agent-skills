@@ -31,6 +31,9 @@ Do not invent an import because a name appears here.
 
 Every entry is a pure function of frame time `f` (or normalized progress) on the shot timeline:
 no `Date.now()`, no free-running `requestAnimationFrame` during export, and seeded randomness.
+Discrete states (a badge, a cut, a caption on or off) switch on the nearest frame: frame `n` shows
+the state at `(n + 0.5) / fps`. Continuous motion is evaluated at the frame's presentation time
+`n / fps`. A move that arrives on beat `b` is at rest from frame `ceil(b × fps)`.
 Await image/video decode at each explicit seek ([montage and compositing](montage-and-compositing.md))
 and follow the shader timing rules in [shader direction](shaders.md). An effect that only looks
 right in a live preview is not done until it appears correctly in the decoded export.
@@ -58,7 +61,7 @@ right in a live preview is not done until it appears correctly in the decoded ex
 | Cut-out rig from a still | Separate a still into pieces (head, limbs, props) on their own layers, then pivot and offset them | [motion and sound direction](motion-and-sound.md) layered illustration | Joints hidden; no gaps at the extremes of motion |
 | Halftone, dither or dot-matrix type | Shader or glyph grid sampled from a text raster | `/halftone`, `/glyph-grid`, `/geometric` | Text still legible |
 | Rolling number counter (odometer) | Tween the value per frame with formatting, or per-digit vertical reels; tabular figures | none | The final value is exact and sourced; optional dispersion: blur the digit's crossing band and offset R/G/B along the roll axis near the mask edge only |
-| UI-mock choreography (cursor path, click ripple, card stack, device frame) | UI rebuilt in HTML/SVG; scripted cursor Bézier; press scale plus ripple; parallax card stacks | none | No fabricated product claims or results |
+| UI-mock choreography (cursor path, click ripple, card stack, device frame, floating proof cards) | UI rebuilt in HTML/SVG; scripted cursor Bézier; press scale plus ripple; parallax card stacks | none | No fabricated product claims or results; a proof card shows a real product screen or is labelled concept |
 | Mascot or blob character (squash and stretch) | SVG or 2D rig; scale and squash on contact; a blink loop | [character and world consistency](character-and-world-consistency.md) | Identity stable across shots |
 | Melt or drip | Metaball/SDF or a downward path morph | `/moving-blobs` | The silhouette still reads |
 | Particle orbs and flow lines | Seeded particle field; curl-noise flow lines; brush-rendered fills | `/particles`, `/luminous-trails`, `/particle-form` | Temporally stable at the export frame rate |
@@ -140,6 +143,85 @@ footage stays the anchor: open and close on the speaker, and return to them betw
 stretches longer than about 10 s. The diagram's facts must match what is said; never draw a region
 the speaker does not name. Not yet verified in an encoded export, so it stays out of the entries
 table. *Evidence:* a reviewed lecture edit (diagram rebuilt one region per sentence). **Shown.**
+
+## Diagram tour (spotlight, dim the rest)
+
+Tour one source figure (a paper diagram, an architecture chart, a flow) while the narration names
+its parts. The figure is one still layer under a virtual camera that pans and zooms about the named
+part, one eased move per spoken phrase. The named part gets a glow box (a rounded outline plus a
+soft outer blur) in a layer above the figure; everything outside the box dims, or blurs slightly,
+through an inverse mask of the same box. Dim by blending toward the page background colour (about
+0.33 of the way from background to figure), not by scaling toward black, which darkens the figure's
+own background below the page colour and exposes the viewport edge. Author each part's box once in
+the figure's own pixel coordinates (`{ id, x, y, w, h }`) and key it to word timestamps, or to the
+beat map when the tour runs on music, so camera, glow and dim read one record and stay registered
+after a seek. State whether each move arrives on the phrase onset (the move occupies the beat before
+it, per the [timing contract](#timing-contract)) or leaves on it. Hold each spotlight long enough to
+read its label at [phone review](video-export.md#phone-review-and-flashing) size, and pull back to
+the whole figure once before leaving it so the viewer sees where the parts sit. A number the
+narration quotes gets a count-up beat: reuse the rolling number counter row, end on the exact
+sourced value, and grow any bars from a zero baseline in step. Place the count-up in a backed chip
+positioned from the same part record (for example the gap under the part), never loose in the
+viewport where it can land on the next part's text. Clear rights for the source figure; redraw it
+when it is too low-resolution to zoom.
+Review: the glow box stays on its part at peak zoom; the dimmed surround still reads as context and
+no viewport edge shows; the count-up chip covers no other part's text.
+Verified in one test build: an encoded export keyed to the beat map, with moves arriving on the
+downbeat. Keying to word timestamps is untested. *Evidence:* observed in one example (a research
+explainer touring its figures with glow boxes and a dimmed surround, then a percentage count-up).
+**Shown.**
+
+## Selection-box keyword caption
+
+The term being defined sits inside a design-tool selection rectangle: an accent outline
+`max(1, round(W / 540))` px thick for a frame `W` px wide (2 px at 1080 wide), square handles at
+least 12 px at 1080 wide at the corners (optionally at the edge midpoints) and, if wanted, a size or
+layer-name tag. The box snaps open a frame before the word, then the word types or pops in; the box
+hands over to the next keyword rather than stacking. Size it from the measured text bounds of the
+real font plus fixed padding, so handles never touch glyphs, and snap it to whole pixels so the thin
+lines survive encoding. It is a second caption register beside speech subtitles: use it for one
+key term per phrase, not every word. Review: outline and handles stay crisp at
+[phone review](video-export.md#phone-review-and-flashing) size after compression.
+Partly verified in one test build: in an encoded export the box opened one frame before each word
+and handed over without stacking. That build used a 1 px outline, which read as a faint, soft grey
+line at phone review size; the scaled outline above is not yet confirmed in an encoded export.
+*Evidence:* observed in one example (keywords framed in selection boxes with handles throughout a
+concept explainer). **Shown.**
+
+## Live-signal HUD
+
+When a signal drives something on screen (a brain or muscle sensor, audio stems, MIDI, a game
+controller), show the signal, what was decoded from it and the decoder's score.
+- **Rolling multi-channel trace:** one lane per channel with a fixed vertical scale, newest sample
+  at the right edge, scrolling at a constant rate; state the window ("last 4 s"). A spectrogram is
+  one more lane type (time across, frequency up, energy as shade) with its frequency range labelled.
+- **Decoded-state badge:** the current class or event ("LEFT", "LOW-BAND HIT", "C#3") changes
+  only when the decoder's output changes, with a stated hold so it does not flicker; idle or
+  no-signal is its own visible state. Name the badge for what the detector measures ("low-band
+  hit") unless a drum stem or MIDI supplies the instrument, and check the events' phase against the
+  beat map before naming an instrument.
+- **Score bar:** the decoder's actual score from 0 to 1 with its threshold marked. Call it
+  confidence only when the decoder gives a calibrated probability; otherwise name it for what it is
+  (for example "onset strength"). During the stated hold the badge stays lit even if the score
+  falls; it greys once the hold has ended and the score is below the threshold. If the source gives
+  no score, omit the bar rather than invent one.
+- **Layout:** keep the lanes, badge and bar out of the platform's bottom and side UI (see
+  [phone review](video-export.md#phone-review-and-flashing)); a full-height lane stack can sit
+  under it.
+- **Recorded, then replayed:** the film reads a timestamped session file (sensor CSV, MIDI file,
+  stems) aligned to the film clock by a stated offset, so a seek reproduces the frame. Audio-stem
+  features follow the binding rules in [media in 3D](media-in-3d.md#bind-motion-to-the-soundtrack);
+  MIDI notes are exact events, so label them as such and not as measured audio. A picture-in-picture
+  of the operator's reaction is optional. Label simulated traces as simulated.
+Review: at three times the trace equals the recorded samples; the badge changes within one frame
+of the decoded event (discrete states per the [timing contract](#timing-contract)); silence or idle
+rests. That check compares the badge with the decoder, not the decoder with the music: report the
+detector's latency against the beat map or MIDI separately, since a causal window and attack add
+latency it never catches.
+Verified in one test build: audio-band traces and an onset badge in an encoded export. Sensor, stem
+and MIDI inputs are untested. *Evidence:* observed in two examples (a sensor-controlled game with
+live traces, a decoded-class badge and a reaction cam; a spectrogram of background audio used as
+evidence). **Shown.**
 
 ## Adding an entry
 

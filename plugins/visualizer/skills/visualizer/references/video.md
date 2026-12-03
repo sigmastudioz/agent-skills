@@ -64,6 +64,22 @@ Mark simulations, reconstructions, and illustrative code visibly. Show actual ca
 when claiming a live session; do not fabricate terminals, tests, testimonials, or results.
 Tie numbers and claims to evidence. Brand authored work consistently with the brief.
 
+### Arc: product launch film
+
+A short launch film for a device or app (about 15–40 s) can run: hero product on a plinth (slow
+push-in or orbit, rim light, clean floor) → the product in one environment that shows where it is
+used → kinetic keywords, one benefit word per beat → floating UI proof cards → one big type line
+held long enough to read → wordmark end card. Grade every shot to one brand colour: one accent hue
+plus neutrals, carried by the light, the type and the UI, so separate shots read as one film.
+Each beat has one job. Keywords and the type line must be claims the product supports, and proof
+cards show real product screens or say "concept" (the UI-mock row in
+[motion vocabulary](motion-vocabulary.md)). Keep the product's shape, proportions and logo identical
+in every shot ([character and world consistency](character-and-world-consistency.md)); hero shots
+from a 3D scene go to `3d-animator`, and hard cuts on the beats go to `video-editor`. Review: one
+hue throughout, the product unchanged between shots, the wordmark readable at phone size for at
+least a second. *Evidence:* observed in one example (a generated launch film with these beats in one
+brand colour; its production-speed claim is unverified). **Shown.**
+
 ## Choose the smallest renderer that fits
 
 When a brief or reference names an effect, read [motion vocabulary](motion-vocabulary.md) to turn the
@@ -163,9 +179,10 @@ Use readable on-screen language and provide timed captions for narration. A capt
 silent edit is acceptable when voice tools are unavailable; disclose that choice.
 
 Recompose for each aspect ratio; do not crop away code, labels, or attribution.
-Keep important text inside conservative safe margins and check a phone-sized preview.
+Keep important text inside conservative safe margins and check the
+[phone review](video-export.md#phone-review-and-flashing) size.
 Use clear contrast and actual font metrics. Do not rely on color alone for state.
-Avoid flashing and frantic cuts. Offer a slower or static companion when useful.
+Avoid flashing (measured as in [video export](video-export.md#phone-review-and-flashing)) and frantic cuts. Offer a slower or static companion when useful.
 
 ## Trace and verify the complete deliverable
 

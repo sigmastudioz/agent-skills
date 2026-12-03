@@ -16,13 +16,27 @@ Use a compatible codec/container and color pipeline for the destination. Keep hi
 and delivery derivatives distinct. Copy encoded audio when appropriate to avoid unnecessary loss.
 For social delivery, export H.264 High in MP4, 4:2:0 8-bit, video (limited) range, with explicit
 Rec.709 primaries, transfer and matrix tags; never force full range on a delivery file, since many
-players ignore the flag and crush or wash the tones. Platforms re-encode every upload: match the
+players ignore the flag and crush or wash the tones. End the video filter chain with
+`setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv`, then confirm all four
+fields (`color_primaries`, `color_transfer`, `color_space`, `color_range`) with ffprobe: on FFmpeg
+9.0.2 the `-color_primaries`/`-color_trc` output flags behind a filter graph failed silently and left
+primaries and transfer `unknown`. Platforms re-encode every upload: match the
 source resolution and frame rate, don't upscale only to claim "4K", and judge the result in the
 platform's own playback at phone size, not the local file.
 
 Decode the complete export, then verify dimensions, duration, FPS, frame count, audio, captions,
 orientation, safe areas and representative transitions. Inspect rich textures after compression.
 Retain reproduction commands, dependency versions, asset licenses and editable scene/timeline data.
+
+## Phone review and flashing
+Phone review means the frame scaled to 390 px wide (one phone width in points). Text cap height
+there is at least about 10 px (about 28 px at 1080 wide); check labels, thin outlines and handles
+at that size after compression. Keep text and live overlays out of the platform's bottom and side
+UI (caption, buttons, account row); check the destination's safe area, not only the frame edge.
+Flashing is measured, not judged: between consecutive frames, take the share of pixels whose
+luminance changes by more than 10%. More than 25% counts as a flash; allow no more than 3 flashes
+in any one second ([WCAG 2.3.1](https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html)).
+Report the highest share found.
 
 ## Inline playback and public delivery
 Check the actual destination renderer: a Markdown image linking to an MP4 is a poster link.

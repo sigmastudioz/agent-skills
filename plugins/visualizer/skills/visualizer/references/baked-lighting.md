@@ -5,8 +5,7 @@ By [Lex from SigmaStudioz](https://github.com/sigmastudioz).
 Read this when a React Three Fiber or Three.js scene should look softly lit (bounce light, glowing
 surfaces, shafts of light) inside a browser or artifact budget. Baking moves that lighting into
 textures offline, so the page draws it for almost nothing. The idea is common in browser 3D demos;
-it reached this skill from a creator's video on browser 3D game demos, whose stated per-demo costs
-are his own claims and whose prompts were not used.
+per-demo costs stated alongside such demos are claimed, unverified.
 
 Checked 2026-11-13 on a small room (five walls, three boxes, an emissive ceiling panel and wall
 strip): Blender 5.2.3 Cycles, a 1024 px lightmap, glTF export, Three.js 0.186, React Three Fiber

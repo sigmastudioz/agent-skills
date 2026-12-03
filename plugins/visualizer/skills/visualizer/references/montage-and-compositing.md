@@ -49,34 +49,43 @@ A font or tracking option does not establish a helper's temporal segmentation ca
 
 Alternate full-bleed collage and a fake lyric-share UI on a fixed ~1.3 s cadence. Keep each panel's
 matte, type and shadow scale consistent across the swap. Hard-cut timing follows `video-editor`
-(signature-moves #58). *Evidence:* kiuzr DYFVxkpJZuF. **Shown.**
+(signature-moves #58). *Evidence:* observed in one example. **Shown.**
 
 ## OS-UI lyric vocabulary
 
 Map each lyric metaphor to one recognizable OS screen (location / time / camera / messages); cut
 ≥80% on-beat. Beyond collage↔lyric-UI: the screens are the vocabulary, not collage swaps. Beat-lock
 ownership: `video-editor` rhythm. Hold messaging/play screens ~2× type boards:
-`video-editor` structure. *Evidence:* kiuzr DfXekYuJMFd 90% on-beat p=0.0005. **Shown.**
+`video-editor` structure. *Evidence:* one measured example, 90% on-beat (p=0.0005). **Shown.**
 
 ## Environmental letterforms
 
 End a type reel by dropping the same letterforms onto real street objects or signs so type leaves
-the canvas. Prefer this montage subsection until more posts repeat (no new plugin). *Evidence:*
-kiuzr DbN22ZWprEr 14.25–16.95. **Shown.**
+the canvas. Prefer this montage subsection until more examples repeat it (no new plugin). *Evidence:*
+observed in one example. **Shown.**
 
 ## Persistent title; stack rig + final
 
 Carry one persistent title over a thrash montage, or composite controller/rig over the final look
 for the whole clip with zero cuts (simultaneous stack — not hard-cutting stage passes; see
-`3d-animator` social-reveal). *Evidence:* qaisicle DcVg-lfIAUM; DeOWhFkIOAt. **Shown.**
+`3d-animator` social-reveal). *Evidence:* observed in two examples. **Shown.**
+
+## Backdrop projection
+
+Composite referenced media (images, logos, a live screen) into the backdrop of a dark, lit set, so
+it reads as projected behind the subjects. Matte the subjects and keep them in front; match the
+backdrop's light falloff (brightest where the set light hits, fading to the edges), its grade and
+its softness, so the media sits in the set instead of on top of it. Packaging and on-screen text for
+the social cut stay with the Social Media Curator ("Backdrop projection" row in its edit styles).
+Use only media the user may show. *Evidence:* observed in one series; no reach data. **Shown.**
 
 ## Mixed-media collage editor
 
 Torn mattes, stamp type and intra-shot collage animation: detectors that only score full-frame cuts
 miss the motion inside a held collage plate. Author independent cutout motion on one anchor frame
 ([paper collage](#specify-motion-and-layers) row); verify at normal speed, not only on cut lists.
-Nearest ownership stays here; timeline cutting stays with `video-editor`. *Evidence:* kiuzr
-Daa9CEeJNpL: the full-frame detector found 3 hard cuts where a dense-event rule found 32. **Shown.**
+Nearest ownership stays here; timeline cutting stays with `video-editor`. *Evidence:* in one
+measured example the full-frame detector found 3 hard cuts where a dense-event rule found 32. **Shown.**
 
 ## Living album cover
 
@@ -93,12 +102,10 @@ Bring a finished cover to life without changing its design:
 - **Companion post.** Plan a "how it was animated" breakdown of the same cover: cut-out, rig, loops.
 
 Verify: every layer is back at its start pose on the loop frame; the end frame differs from the still
-cover only by the sleeve staging; the hook entry lands on a downbeat. *Evidence:* round 21, post 99
-(about 40 cut-out figures, pin rigs, idle loops, then the cover on a vinyl sleeve); discoggraphic
-profile, observed views against his median: of four covers posted both plain and as a breakdown,
-three favoured the breakdown (2.3× plain vs 80.5×, 2.1× vs 32.2×, 1.0× vs 1.6×) and one went the
-other way (8.1× plain vs 1.8× breakdown). One creator's pairs: a lead to test, not a rule. His
-52.9× post was a compilation, not a breakdown. **Shown.**
+cover only by the sleeve staging; the hook entry lands on a downbeat. *Evidence:* observed
+in one example (about 40 cut-out figures, pin rigs, idle loops, then the cover on a vinyl sleeve).
+For the companion post: of four covers posted both plain and as a breakdown, three favoured the
+breakdown and one went the other way; one source's pairs, a lead to test, not a rule. **Shown.**
 
 ## Prove the difficult passage
 
