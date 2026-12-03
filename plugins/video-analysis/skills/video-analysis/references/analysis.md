@@ -25,7 +25,7 @@ source project, permission to copy media, or proof that the suggested renderer p
 For screen-recorded NLEs or letterboxed / dark teasers, score cuts inside the picture region or
 top band, not only full-frame differences; optionally build luma-state maps for letterbox and dark
 teaser bands. Full-frame cut lists under-count nested panel edits (`video-editor` evidence method
-note). *Evidence:* yuyenwng DWhibelDJqE; hanzbeats thr=0.04 mid-band. **Shown.**
+note). *Evidence:* observed in several examples; working threshold 0.04 on the mid band. **Shown.**
 
 ## Report contract
 Include a concise answer, useful time citations, evidence versus interpretation, coverage/method,

@@ -135,8 +135,8 @@ timestamped records, so viewers watch it unfold.
   determined" until it has, and condolences. Never speculate past the records.
 Verify before delivery: the clock maps to record times without drift; the counter equals a recount
 of the records at three checkpoints; every interpolated stretch is labelled.
-*Evidence:* a spatial-AI creator's data replays at 4.2M and 2.9M views (26× and 18× his median),
-round 20. **Shown.**
+*Evidence:* observed in two examples that far outperformed their source's usual reach; shown, not
+causal. **Shown.**
 
 ## Recipe: ambient data from a simulated process
 
@@ -159,8 +159,8 @@ units and the distribution shape appears as they land.
 - **Recolour in place** for a second dimension (category, niche): particles keep their positions and
   only change colour, so the shape stays comparable. Show the colour key.
 Verify: each settled column count equals an independently computed histogram of the same snapshot.
-*Evidence:* round 21, post 0 (a particle bell curve of viral videos, recoloured by niche). The
-creator's counts (6,128 videos) are his claim in a product promotion and unverified. **Shown.**
+*Evidence:* observed in one example (a particle bell curve of videos, recoloured by niche); its
+counts are claimed, unverified. **Shown.**
 
 ## Recipe: relationship network over time
 
@@ -174,5 +174,50 @@ Show how links between entities (donors and recipients, accounts, services) chan
 - **Entering and leaving nodes** fade in or out at their position; edge width or colour encodes the
   amount, with a legend. Label association, not causation.
 Verify: edge totals per window equal a recount of the source records; ids and colours match across
-windows. *Evidence:* round 21, post 86 (political money shown as a network over time, the layout
-morphing from geographic to clustered). **Shown.**
+windows. *Evidence:* observed in one example (political money shown as a network over time,
+the layout morphing from geographic to clustered). **Shown.**
+
+## Recipe: concept space (2D map → 3D cloud → N-D rays)
+
+Explain an abstract representation (embeddings, a feature space, a model's hidden state) as a place
+where similar things land close together.
+- **Grow the space in three steps.** Start with a 2D map: two axes and a few points named by example
+  ("a cooking question", "a coding question"). Lift to 3D by tilting the camera as each point gains a
+  third coordinate. For "thousands of dimensions", draw a fan of many short rays from the origin and
+  say it cannot be pictured; never present a 3D picture as the full space.
+- **Real or illustrative, said on screen.** When real vectors exist, the points come from a named
+  projection (PCA, UMAP, t-SNE) and the label says distances in it are approximate. Otherwise label
+  the cloud illustrative. A point keeps its id through 2D → 3D, so points move rather than swap.
+- **One labelled direction arrow.** Draw an arrow from one group's centroid to another's and name
+  what it means; with real data it is the difference of the two means. When the narration turns the
+  map so the direction points up, rotate the view, and colour points by their position along it.
+- **A plane that flattens it.** Show a plane perpendicular to the arrow and slide every point onto
+  it: removing that component is what "taking the direction out" means geometrically. Say this is a
+  picture of the operation, not proof of how the edited model behaves.
+- Caption the terms with the selection-box keyword caption in [motion vocabulary](motion-vocabulary.md).
+Verify: ids persist through the lift; the arrow joins the two drawn centroids; after flattening
+every point's coordinate along the arrow is zero; the real/illustrative label matches the data.
+*Evidence:* observed in one example (a model-editing explainer: 2D map, 3D cloud, labelled
+direction). **Shown.**
+
+## Recipe: footage with a synced top-down panel
+
+Beside or under real footage (a match, a race, a drill, a walk-through), a 2D map of the pitch,
+track or floor shows the same moment from above.
+- **The footage is the clock.** Tracking records `{ t, id, group, x, y }` are in map units (metres on
+  a pitch of stated size) and are sampled at the footage's presentation time, interpolating between
+  samples up to a stated gap; longer gaps are drawn as gaps. Name the tracking source (hand
+  annotation, a detector with a ground-plane mapping) and its rate.
+- **Map units are world units**, as in the floor-plan recipe in [interactive](interactive.md): the
+  SVG `viewBox` is the pitch in metres, so markers need no screen maths.
+- **Team-shape hull:** per frame, the convex hull of a group's included positions (say who is left
+  out, for example a goalkeeper), a translucent fill in the group's colour, optionally with width and
+  depth in metres. Recompute it from the sampled positions every frame; never tween hull vertices.
+- **Per-person stats** (distance, top speed, heat) come from the same track up to the current time;
+  smooth speed over a stated window, and build the heat map from occupancy so far.
+- One id and colour per person in both the footage overlay and the map. Get consent for identifiable
+  people and prefer numbers to names unless naming is authorized.
+Verify: at three times a hand-located person's map position matches the panel; distance equals the
+sum of track segment lengths; each hull contains every included point; seeking reproduces the frame.
+*Evidence:* observed in one example (match footage with a live top-down pitch map, team hull and
+per-player distance and speed on one timeline). **Shown.**

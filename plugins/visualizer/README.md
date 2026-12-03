@@ -1,8 +1,19 @@
 # SigmaStudioz Visualizer
 
-By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.13.0.
+By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.14.0.
 
 Build interactive diagrams, simulations and editable visualization videos with React Three Fiber, reusable scenes, shaders and sound. By Lex from SigmaStudioz.
+
+## Changes in 1.14.0
+
+- Motion vocabulary: diagram tour (spotlight the named part, dim the rest, count-up chip),
+  selection-box keyword caption, and a live-signal HUD (rolling traces, decoded-state badge,
+  confidence bar, recorded-then-replayed sessions).
+- `data.md`: concept space (2D map → 3D cloud → N-D rays) and footage with a synced top-down panel.
+- `video.md`: a product launch film arc. `montage-and-compositing.md`: backdrop projection.
+- `video-export.md`: phone review and flashing checks, and BT.709 colour tags confirmed with ffprobe.
+  `motion-vocabulary.md`: a timing contract for moves that arrive on or leave from a beat.
+- Fixes from test renders, and research citations removed from the skill text.
 
 ## Changes in 1.13.0
 
@@ -27,19 +38,19 @@ Motion vocabulary: progressive diagram build synced to speech (one region per se
 - Data: particle-histogram and relationship-network-over-time recipes with recount checks.
 - Montage: OS-UI lyric vocabulary, environmental letterforms and the living album cover (bar-length
   idle loops, sleeve staging, end on the still).
-- Motion vocabulary: new entries from round 21 posts. Shaders: thin-film iridescence with Snell's law
+- Motion vocabulary: new entries. Shaders: thin-film iridescence with Snell's law
   and the half-wave phase shift. Sound design: synthetic narration uses a local open-licence voice,
   never the operating system's voices.
 
 ## Changes in 1.10.0
 
-Music-teaser and collage motion from a study of 15 creators' public posts (50 measured posts):
+Music-teaser and collage motion, each rule measured on examples:
 a [hit / gap motif gate](skills/visualizer/references/timing-maps.md#hit--gap-motif-gate) for
 producer teasers (live picture on the hits, one reused motif in every regular silence hole),
 [collage ↔ lyric-UI cadence](skills/visualizer/references/montage-and-compositing.md#collage--lyric-ui-cadence),
 a persistent title or rig-over-final stack with zero cuts, mixed-media collage that full-frame cut
 detectors miss, and a [wordmark → type-only](skills/visualizer/references/motion-vocabulary.md#wordmark--type-only-05-s)
-beat within 0.5 s. Each rule cites the measured post. Hard cutting of existing shots hands to a
+beat within 0.5 s. Each rule states its evidence strength. Hard cutting of existing shots hands to a
 video-editing skill.
 
 ## Changes in 1.9.0

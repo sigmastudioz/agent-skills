@@ -43,6 +43,19 @@ output clock. Record window, normalization/noise floor, smoothing, sensitivity, 
 Keep silence at rest; do not amplify numerical leakage into activity. Clamp controls and use
 attack/release or another explicit smoothing rule rather than flashing at arbitrary thresholds.
 
+For music visuals, separated stems, MIDI and sensor data are often better drivers than one mixed
+band: a drum stem's onsets can drive cuts while the vocal stem's level drives glow. Record how stems
+were separated (model or the owner's multitracks), since a separation model leaks between stems.
+MIDI notes and controller values are exact authored events: map them directly and label them as
+such, not as measured audio. Sensor feeds need their sample rate, units and clock offset recorded,
+then the same smoothing and silence rules. Name a driver for what the detector measures: on a mixed
+track a low-band onset is a "low-band hit", not a kick, unless a drum stem or MIDI supplies the
+instrument; check the events' phase against the beat map before naming an instrument (on one mixed
+hook the low-band onsets fell mostly on the offbeat bass while the 2–8 kHz band peaked on the beat).
+To show the driving signal on screen, use the live-signal HUD in
+[motion vocabulary](motion-vocabulary.md#live-signal-hud). *Evidence:* observed in one example.
+**Shown.**
+
 Map a few purposeful controls, for example low-band energy to relief amplitude or slice spacing,
 and high-band energy to point radius. Label keyframed accents as synchronized animation; they are
 not measured audio reactivity. Separate source-video playback speed from camera and effect speed.
@@ -50,7 +63,7 @@ For live playback, user input starts audio; mute/pause/seek must reach every dep
 For film, precompute features and evaluate at frame/sample time; do not record wall-clock RAF.
 
 Compare a quiet and accented interval. Verify the encoded audio at the same times, including
-codec offset and tails. Retain the unmodulated state for diagnosis. More bass activity is not
+codec offset and tails, and measure its placement as in [beat maps](timing-maps.md#verification). Retain the unmodulated state for diagnosis. More bass activity is not
 proof of a better film. Follow the existing [sound pass](sound-design.md) for rights and mix review.
 
 ## Choose an execution path

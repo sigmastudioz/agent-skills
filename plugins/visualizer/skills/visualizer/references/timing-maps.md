@@ -17,7 +17,8 @@ actually heard audio. A guessed BPM is an assumption and must be labelled as one
 2. Record `bpm`, first-downbeat `offset` in seconds, time signature if known, a confidence value
    and the method in `beatmap.json` next to the scene source, on the master timeline.
 3. Snap hard cuts and hero reveals to downbeats, quantised to the nearest frame (evaluate each
-   frame at its centre), not the next frame. Put minor accents (type pops, small transforms)
+   frame at its centre), not the next frame. Continuous motion follows the frame-time rule in the
+   [timing contract](motion-vocabulary.md#timing-contract). Put minor accents (type pops, small transforms)
    on off-beats or subdivisions. Leave some beats unmarked: not every beat needs an event.
 4. When the track's tempo drifts, store measured beat times instead of a constant grid.
 5. Review at normal speed with sound. Report drift in frames; under one frame is the target.
@@ -66,7 +67,7 @@ On producer teasers: live picture on hits; one reused abstract motif on every si
 1.8 s when regular). Irregular gaps weaken the brand more than trough inserts alone. Cut timing
 and brightest-on-hit placement stay with `video-editor` (see signature-moves #3); campaign
 packaging with `record-label`. Motif design stays here.
-*Evidence:* hanzbeats Dd_IJtjgOZf vs DdyXRbsAEyS. **Shown.**
+*Evidence:* observed in a comparison of two examples. **Shown.**
 
 ## Verification
 
@@ -75,5 +76,7 @@ hero reveal and the last cut against the decoded audio. Report which checks were
 which were structural.
 
 A check of picture against the cue sheet cannot detect shifted audio: also measure the
-soundtrack's placement in the file, with a control shifted by FFmpeg `adelay` (an `-itsoffset`
-control on a copied video stream under-shifted in testing).
+soundtrack's placement in the file by cross-correlating the decoded audio with the source segment,
+with a control shifted by FFmpeg `adelay` that must read back its shift. In one test build
+cross-correlation recovered a 100 ms `adelay` control exactly, while per-beat onset matching within
+±150 ms did not; an `-itsoffset` control on a copied video stream under-shifted in testing.

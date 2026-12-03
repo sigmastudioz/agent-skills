@@ -85,5 +85,5 @@ and φ = 0 when both or neither do (a low-index coating on glass). Without it, t
 bright instead of the black it should.
 Vary film thickness `d` with seeded noise or along a strand, driven by the media time uniform.
 Review: colour moves with view angle, not as a fixed rainbow texture; no banding; stable at the
-export frame rate. *Evidence:* round 21, post 27 (an iridescent strand torus with waving
-parameters). The look was shown; the construction above is our method, not the creator's.
+export frame rate. *Evidence:* observed in one example (an iridescent strand torus with
+waving parameters). The look was shown; the construction above is our method.

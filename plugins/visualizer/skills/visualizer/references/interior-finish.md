@@ -342,7 +342,7 @@ What three critique rounds on four traced apartments found, and the rule each on
 - **First impressions.** Start each layout facing its best view (the windows), not a wall or a
   picture at arm's length; shrink plan labels to fit their room; size buttons consistently.
 
-Remaining after round 3, the budget for one pass:
+Remaining after the third round, the budget for one pass:
 - the stair head, mirrors, the loft B toilet and vanity, and furniture spacing in loft B and
   three-bed came back after a fix, so they need a different construction, not more tuning;
 - panelling edges still catch light as if detached, and the inlaid rug border still aliases;
