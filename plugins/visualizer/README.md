@@ -1,8 +1,14 @@
 # SigmaStudioz Visualizer
 
-By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.14.0.
+By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.14.1.
 
 Build interactive diagrams, simulations and editable visualization videos with React Three Fiber, reusable scenes, shaders and sound. By Lex from SigmaStudioz.
+
+## Changes in 1.14.1
+
+- Audio onsets in `media_in_3d.py` are measured over a fixed 1/30 s span with a soft knee, so the same
+  audio gives the same onset strength at any feature rate (30 fps or 240 Hz), and strong hits no longer
+  all clip to the same value.
 
 ## Changes in 1.14.0
 
