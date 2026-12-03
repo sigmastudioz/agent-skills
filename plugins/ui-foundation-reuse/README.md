@@ -1,11 +1,28 @@
 # UI Foundation Reuse
 
-By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · plugin version 1.6.3.
+By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · plugin version 1.7.0.
 
 Reuse compatible React effects and scene infrastructure without a library download. This
 plugin includes the complete `ui-foundation-reuse` skill and the bundled
-`@sigmastudioz/ui-foundation` 0.14.3 runtime: CJS/ESM modules, TypeScript declarations,
+`@sigmastudioz/ui-foundation` 0.15.0 runtime: CJS/ESM modules, TypeScript declarations,
 original source and license notices. React and optional rendering peers are external.
+
+## Changes in 1.7.0
+
+Refresh the bundled runtime to 0.15.0 (3,141 files) and its checksum metadata and API guide.
+
+New in 0.15.0:
+
+- `/aura`: `AuraControl` draws a CSS-only glowing band behind a real control (no canvas or
+  WebGL context, so many can share a page); its energy follows `level`, hover and keyboard focus.
+  `useHoldToConfirm` adds pointer and keyboard (Space/Enter) hold-to-confirm progress.
+- `/core`: `contrastRatio`, `readableInk`, `dominantColor` and `useCoverColor` sample cover art for
+  a page ground and an ink that meets WCAG AA 4.5:1. Cover images need CORS headers; otherwise
+  the caller's `fallback` is used.
+
+The capability map gains rows for both, and the style dictionary gains three rows (hero-object
+dashboard, scroll product film, brand-system bento). The staging helper and its credential
+boundary are unchanged.
 
 ## Changes in 1.6.3
 

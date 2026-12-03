@@ -132,6 +132,9 @@ means compose app-owned CSS, type, layout or artwork; do not claim an effect exi
 | Fluted / ripple glass | figure seen through reeded or wet glass, broken into droplets | `/fluted-glass`; `RefractiveGlass` over media |
 | Grain gradient | soft blurred multi-colour field, film grain, brand-mark centred | `/gradient` plus `Grain`; the brand mark and type are app-owned |
 | Editorial lookbook commerce | large model imagery, thin serif or grotesk, wide margins, product rail | No export; app-owned layout, type and product grid |
+| Hero-object dashboard | one dimensional object of the domain at the centre (court, globe, product), data cards placed around it and linked to it | `/three` staging for the object; cards, charts and layout are app-owned |
+| Scroll product film | dark stage, one lit hero object, scroll moves it through scenes, short text beats between | `/scroll-3d`, `/camera-journey` or `/scroll-scrub`; copy and scene order are app-owned |
+| Brand-system bento | logo, palette strip, app tile, photo, UI widget and type sample in one tiled sheet | No export; app-owned grid (brand boards themselves belong to `brandkit`) |
 
 ## UX-laws critique pass
 

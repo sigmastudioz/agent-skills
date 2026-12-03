@@ -409,6 +409,39 @@ pointer handlers for a new draggable surface. Keyboard control stays with the co
 
 The playground's `scene-input.html` shows all of these together.
 
+### Cover-matched colour
+
+- **`contrastRatio` / `readableInk`.** `/core` WCAG 2.x contrast helpers for `#rgb` and
+  `#rrggbb`. Invalid input yields `NaN`. `readableInk(ground, { dark, light })` picks `dark`
+  (`#171717`) or `light` (`#ffffff`) by higher contrast and, only when that pick is under 4.5:1,
+  falls back to pure `#000000`/`#ffffff`, so the result always meets WCAG AA for text.
+- **`dominantColor(pixels)`.** Pure histogram on RGBA bytes (alpha < 128 ignored), so it also
+  runs at build time to precompute colours. Saturated,
+  mid-luminance pixels win over black borders and white mats; near-grey covers use a plain mean.
+- **`useCoverColor(src, { crossOrigin, fallback, size })`.** Loads and samples the cover once
+  per `src`+`crossOrigin`+`size` (module cache shared by a whole list of covers). Returns
+  `{ ground, ink }` or `null`. Tainted canvases and load failures use this caller's hex `fallback`.
+  Cover images must send CORS headers. While a new `src` loads the previous colours stay, so set
+  them as CSS custom properties with your own `transition`; when to apply (deliberate selection)
+  and the page layout stay in the app.
+
+### Aura controls
+
+- **`AuraControl`.** Wraps a real control; the child keeps focus and semantics. Props: `level`
+  0–1 (default 0), `color` (default `currentColor`), optional `accentColor`, `spread` (px, 14),
+  `radius` (px, 12), `speed` 0–3 (1), `hoverBoost` (.25), `className`, `style`. A decorative ring (`aria-hidden`,
+  `pointer-events: none`, behind the control) is a conic-gradient band in the `spread` padding
+  around the control's box, blurred, with no canvas or WebGL context, so any number can share a
+  page. `--aura-level` exposes the displayed level. Pointer hover and keyboard focus add
+  `hoverBoost`. The colours orbit through a registered `@property` angle (static where
+  unsupported). Reduced motion: static ring at the current level; off-screen: animation paused.
+  `color`/`accentColor` take any CSS colour; `radius` (px, 12) is the control's corner radius,
+  so a pill uses a large value.
+- **`useHoldToConfirm({ durationMs, onConfirm, disabled })`.** Returns `{ progress, holding,
+  handlers }` for pointer and keyboard (Space/Enter) hold; Escape, blur and early release cancel.
+  Reduced motion still fires `onConfirm` after `durationMs`. Demos: playground `aura.html` (aura,
+  hold-to-confirm, cover-matched page and list colours); `examples/aura-demo.html` (plain DOM ring).
+
 ### Product configurator
 
 A product page that spins a 3D model, recolours it per option and keeps the price current is

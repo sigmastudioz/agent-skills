@@ -45,6 +45,8 @@ Subpaths below are relative to `@sigmastudioz/ui-foundation`. Confirm availabili
 | Camera lens in mm, first-person walk/look, lighting moods (morning, sunset, storm, night), device tilt | `/three`: `lensToFov`, `fovToLens`, `LENS_PRESETS`, `WalkControls`, `LightingMood`; `/weather` `SceneEnvironment mood`; `/core`: `useDeviceTilt`, `resolveLightingMood`, `LIGHTING_MOODS` |
 | Rigid-body scene content | `/physics`: `BallPit` loads `@react-three/rapier` on mount and accepts `onError`. `/physics/rapier`: `Physics`, `RigidBody`, `CuboidCollider`, `BallCollider`, `CapsuleCollider` (this subpath evaluates the peer at import). |
 | Shared lifecycle, visibility, interaction and quality policy | `/core`: `EffectsProvider`, `useEffectsSettings`, `useRafLoop`, `useReducedMotion`, `useInView`, `usePageVisible`, `useWebGLEffect`, `useScrollProgress`, `useInteraction`, `useAdaptiveQuality`, `useDragGesture` |
+| Cover-matched page colour from artwork | `/core`: `useCoverColor`, `dominantColor`, `readableInk`, `contrastRatio` (images need CORS headers; otherwise `fallback` is used) |
+| State-driven CSS aura around native controls | `/aura`: `AuraControl`, `useHoldToConfirm` |
 
 Every `/native` subpath (`/visualizer/native`, `/foil-surface/native`, `/frosted-blur/native`, `/remote-image/native`) requires the optional `react-native` peer (>=0.77) and the host app's native build; `/visualizer/native` and `/foil-surface/native` also lazy-load the optional `@shopify/react-native-skia` peer and keep a static fallback without it. The remaining subpaths are web React DOM entries that need no native or Three peers unless their row says so.
 
