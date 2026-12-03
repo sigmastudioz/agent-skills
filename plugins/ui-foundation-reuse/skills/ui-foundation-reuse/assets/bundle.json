@@ -1,10 +1,10 @@
 {
   "package": "@sigmastudioz/ui-foundation",
-  "version": "0.14.3",
+  "version": "0.15.0",
   "archive": "ui-foundation.tgz",
-  "sha256": "69415ab195aece68b8c44390a0439777a8d34c82c3edcd53ae3e2fb2a1676d58",
-  "contentSha256": "6d73175713a5438ac20ebab18b63c0dc189e823cc26933d323714d28a4dc27c9",
-  "fileCount": 3106,
+  "sha256": "4bd9849b14edefe1b727a26b2ec85d793e068d0b0eb3e8013fa77600e803f592",
+  "contentSha256": "95c59b6024311039247a50059d58811e64c361da9c4f33be5815a0f147b6832f",
+  "fileCount": 3141,
   "includes": [
     "CommonJS",
     "ESM",

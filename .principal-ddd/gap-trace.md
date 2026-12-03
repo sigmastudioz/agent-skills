@@ -1028,3 +1028,14 @@ Checks: archive sha256 matches bundle.json (0.14.3, 3,106 files); `tools/build_c
 `tests/test_catalogs.py` (10 passed); `claude plugin validate .` passed.
 Unverified: this bundle matches 0.14.3 as built from the library branch; if that PR changes before
 merge, re-copy. Not published until the library PR merges and the owner agrees.
+
+## ui-foundation-reuse 1.7.0: bundled runtime 0.15.0 (2026-12-03)
+
+- Source: ui-foundation main 37b1bdc (PR #12 merge of 4b212ec), `skills/ui-foundation-reuse/`.
+- Merged, not copied: this plugin's SKILL.md keeps its own prerequisite and data-handling sections and
+  `references/capability-map.md` split (1.6.1–1.6.3). Brought over: map rows for `/core` cover colour
+  and `/aura`; style rows hero-object dashboard, scroll product film, brand-system bento (library PR #10,
+  never synced); `references/effect-api.md` (library is a superset); bundle.json + ui-foundation.tgz.
+- Checks: `tools/build_catalogs.py` and `--check` (17 files), `tests/test_catalogs.py` (20 OK),
+  `claude plugin validate .` passed (pre-existing follow-through README install-line warning).
+- Unverified: plugin install from the marketplace after merge.
