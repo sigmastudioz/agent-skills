@@ -102,6 +102,11 @@
       "name": "harness-hygiene",
       "path": "./plugins/harness-hygiene",
       "category": "Developer Tools"
+    },
+    {
+      "name": "tutor-modes",
+      "path": "./plugins/tutor-modes",
+      "category": "Productivity"
     }
   ]
 }

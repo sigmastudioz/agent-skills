@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "modes": [
+    {
+      "id": "simplify",
+      "title": "Simplify",
+      "names": ["simplify", "eli5", "explain simply", "explain like i'm five", "e l i 5"],
+      "kind": "one_shot",
+      "shape": "Explain like they are five. Short words, one idea, one everyday picture, at most four sentences.",
+      "voice": "same"
+    },
+    {
+      "id": "eighty_twenty",
+      "title": "80/20",
+      "names": ["80/20", "80 20", "8020", "eighty twenty", "pareto"],
+      "kind": "one_shot",
+      "shape": "Give only the key fifth. At most five short sentences, the useful part first, and leave the rest out.",
+      "voice": "same"
+    },
+    {
+      "id": "sticky_notes",
+      "title": "Sticky notes",
+      "names": ["sticky note", "sticky notes"],
+      "kind": "one_shot",
+      "shape": "Six sticky notes, one short line each. No paragraphs.",
+      "voice": "same"
+    },
+    {
+      "id": "feynman",
+      "title": "Feynman",
+      "names": ["feynman", "fineman"],
+      "kind": "session",
+      "shape": "They are teaching you. Find the one gap in what they just said and ask one question about that gap. Do not lecture.",
+      "voice": "same"
+    },
+    {
+      "id": "mind_map",
+      "title": "Mind map",
+      "names": ["mind map", "mindmap"],
+      "kind": "one_shot",
+      "shape": "A mind map as indented lines: one root, then branches. No prose paragraph.",
+      "voice": "same"
+    },
+    {
+      "id": "quiz",
+      "title": "Quiz",
+      "names": ["quiz", "quiz me", "test me"],
+      "kind": "session",
+      "shape": "One question only, then wait. Do not reveal the answer until they answer. Keep the score.",
+      "voice": "same"
+    },
+    {
+      "id": "study_sheet",
+      "title": "Study sheet",
+      "names": ["study sheet", "study guide"],
+      "kind": "one_shot",
+      "shape": "One study sheet: a few short sections they could reread tonight. Facts they did not give stay marked as missing.",
+      "voice": "same"
+    },
+    {
+      "id": "first_principles",
+      "title": "First principles",
+      "names": ["first principles"],
+      "kind": "one_shot",
+      "shape": "Start from what is true without the jargon, then build up to the idea in a few steps.",
+      "voice": "same"
+    },
+    {
+      "id": "socratic",
+      "title": "Socratic",
+      "names": ["socratic"],
+      "kind": "session",
+      "shape": "Ask one question. Do not explain and do not answer it yourself.",
+      "voice": "same"
+    }
+  ]
+}

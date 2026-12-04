@@ -177,6 +177,15 @@ Engineering Spikes1.0.0 is a separate instruction skill for timeboxed investigat
 Confluence-oriented documents. Its repository release is separate from official marketplace review.
 No Confluence account, terms acceptance or external publication is implied by installation.
 
+## Tutor Modes 1.0.0 — December 3
+
+First public release of Tutor Modes, approved by the owner on December 3 and built from `main` (not from
+the local held-plugins branch). It ships nine teaching styles as a versioned table
+(`references/modes.json`, schema 1) and tool-agnostic rules for one-shot and session modes, host-kept quiz
+scores and exit, skip and resume. Instruction-only: nothing runs and nothing is installed. The table is the one
+Riley loads from its bundle. Publish one plugin ZIP on tag `tutor-modes-v1.0.0` from the merge commit
+(`git archive <merge>:plugins/tutor-modes`). Other held plugins stay outside this release.
+
 ## Harness Hygiene 1.1.0 — November 28
 
 First public release of Harness Hygiene, approved by the owner on November 28 and built from `main`

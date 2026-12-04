@@ -71,6 +71,11 @@
       "name": "harness-hygiene",
       "source": "./plugins/harness-hygiene",
       "description": "Audit installed skills, plugins and MCP servers for context cost; propose a per-project keep-list and apply only owner-approved enablement changes. By Lex from SigmaStudioz."
+    },
+    {
+      "name": "tutor-modes",
+      "source": "./plugins/tutor-modes",
+      "description": "Nine teaching styles for learning, review and quizzing on any topic, with a versioned mode table and tool-agnostic session rules. By Lex from SigmaStudioz."
     }
   ]
 }

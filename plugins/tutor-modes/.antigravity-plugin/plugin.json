@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "tutor-modes",
+  "version": "1.0.0",
+  "description": "Nine teaching styles for learning, review and quizzing on any topic, with a versioned mode table and tool-agnostic session rules. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "license": "MIT",
+  "displayName": "Tutor Modes",
+  "logo": "./assets/icon.svg",
+  "suggestedPrompts": [
+    "Quiz me on photosynthesis, one question at a time.",
+    "Explain recursion to me Feynman-style.",
+    "Which tutor mode fits reviewing for an exam?"
+  ],
+  "keywords": []
+}
