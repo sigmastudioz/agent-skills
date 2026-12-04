@@ -1,0 +1,6 @@
+interface:
+  display_name: "Tutor Modes"
+  short_description: "Nine ways to learn a topic"
+  default_prompt: "Use $tutor-modes when someone asks to learn, review or be quizzed in a named teaching style; load references/modes.json for exact mode shapes."
+policy:
+  allow_implicit_invocation: true

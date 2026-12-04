@@ -1,0 +1,23 @@
+{
+  "license": "MIT",
+  "name": "tutor-modes",
+  "version": "1.0.0",
+  "description": "Nine teaching styles for learning, review and quizzing on any topic, with a versioned mode table and tool-agnostic session rules. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "displayName": "Tutor Modes",
+  "publisher": "SigmaStudioz",
+  "keywords": [
+    "tutoring",
+    "quiz",
+    "feynman",
+    "socratic",
+    "study",
+    "learning-styles"
+  ],
+  "logo": "assets/icon.svg",
+  "category": "Productivity"
+}
