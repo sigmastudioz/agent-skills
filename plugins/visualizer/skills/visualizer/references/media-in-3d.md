@@ -11,6 +11,7 @@ owners. A reference application's controls are evidence, not a requirement to in
 | --- | --- | --- |
 | Screen/surface effect | Image/video texture and a mapping | A visual filter; it does not recover depth |
 | Depth relief | Aligned depth or an explicitly authored/photometric proxy | One visible surface with limited camera travel; label a proxy as illustrative |
+| Scan-line relief | The same depth or proxy as depth relief, plus a line spacing | Draws the relief as evenly spaced horizontal lines, each row displaced by depth; gaps that open on steep edges are separation, not data. Label a luminance proxy as illustrative. Untested here: orbit the camera so the lines fold into the form, and take numeric readouts from the tracking HUD overlay |
 | Point/glyph field | Source colors/alpha, sample grid, positions and mark size | Marks occupy actual projected positions; more points alone do not supply geometry |
 | Time stack | Selected decoded frames and source timestamps | Space represents time, not simultaneous people or a recovered world |
 | Image collection field | One record per image: stable ID, file, source metadata and the field each layout encodes | Each card is one catalogued item at a layout position; arrangement shows the chosen field, not similarity unless measured. Untested here: pack thumbnails into a texture atlas or array, draw instanced quads with per-instance UV offsets, and load full resolution only for a revealed hero card |
