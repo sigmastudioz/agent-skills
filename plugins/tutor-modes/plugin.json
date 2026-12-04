@@ -1,0 +1,39 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "license": "MIT",
+  "name": "tutor-modes",
+  "version": "1.0.0",
+  "description": "Nine teaching styles for learning, review and quizzing on any topic, with a versioned mode table and tool-agnostic session rules. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Tutor Modes",
+        "shortDescription": "Nine ways to learn a topic",
+        "longDescription": "Nine teaching styles for learning, review and quizzing on any topic, with a versioned mode table and tool-agnostic session rules. By Lex from SigmaStudioz. Instruction-only: hosts load references/modes.json and apply their own parsers, graders and timers. Repository availability is separate from native marketplace review.",
+        "developerName": "Lex from SigmaStudioz",
+        "websiteURL": "https://github.com/sigmastudioz",
+        "supportURL": "https://github.com/sigmastudioz/agent-skills/issues",
+        "privacyPolicyURL": "https://github.com/sigmastudioz/agent-skills/blob/main/PRIVACY.md",
+        "category": "Productivity",
+        "capabilities": [],
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg",
+        "termsOfServiceURL": "https://github.com/sigmastudioz/agent-skills/blob/main/LICENSE",
+        "defaultPrompt": [
+          "Quiz me on photosynthesis, one question at a time.",
+          "Explain recursion to me Feynman-style.",
+          "Which tutor mode fits reviewing for an exam?"
+        ]
+      },
+      "publication": {
+        "release_notes": "First public release: nine teaching styles (one-shot and session) with a versioned mode table in references/modes.json, plus tool-agnostic rules for quiz sessions, host-kept scoring and exit, skip and resume. Instruction-only; nothing runs."
+      }
+    }
+  }
+}

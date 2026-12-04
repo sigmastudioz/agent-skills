@@ -341,6 +341,24 @@
         "skills/harness-hygiene/references/skill-mining.md": "636096db45b1cffdc7cb2b34ddd621b4d15c5f0de2320bf378c387c33e41b39f",
         "skills/harness-hygiene/scripts/audit_harness.py": "4bd979a0ae7f6fd0f70d665b36c60ed1fab9b79be81f59605f5f053540c75f0b"
       }
+    },
+    "tutor-modes": {
+      "version": "1.0.0",
+      "files": {
+        ".antigravity-plugin/plugin.json": "56901ff54a57ee8ce3a0098dc309a91064c97a121dee312cf719092693a0084c",
+        ".claude-plugin/plugin.json": "468fd99f8668b0cc20b0c6f13a6d129b8f82cd546b1d0f566e58a64eb07b17eb",
+        ".codex-plugin/plugin.json": "9952bc55f56a4f21b11a6c7a50861c08196936d3f0221b2d8cf94b985f6ac959",
+        ".cursor-plugin/plugin.json": "679e61f6ce77a5b883a2cb833d7854c92053c10e7a061b9e847af3f65caae7a2",
+        "LICENSE": "1d83947e15a3818847d5116d14c136bf7096372665e14bf2275f25318c4fde71",
+        "README.md": "3a4b9d189bc4e418448cbcdf578f779b94687c390e169083079a889a45e74d26",
+        "assets/icon.svg": "c4c57fe25a653e0ddcc53b18a0719284a2eb8c4e682d53cbffd9a9c4a84c27b9",
+        "plugin.json": "3c274e8d8f35862e7457ad48ad1c15ac2373e06c6b5f87f5bae1a3e8ef07f37a",
+        "skills/tutor-modes/LICENSE": "1d83947e15a3818847d5116d14c136bf7096372665e14bf2275f25318c4fde71",
+        "skills/tutor-modes/SKILL.md": "e8ea6d335d9e04fa843b3082fafe99fa80976f6fb75789dafcf7eb3fdb0f6b19",
+        "skills/tutor-modes/agents/openai.yaml": "1b7db0733da0458d47632857b707e8b4abe66475c078e08a32dde278a4024df2",
+        "skills/tutor-modes/references/modes.json": "1116f1b7b1e960208758ed1feead93884bca3a528ce6910aade7299e0e045e7c",
+        "skills/tutor-modes/tests/README.md": "6a133b479f7d615cbeddf3b419c17304c755dc501c41ab9cc49788cc870010f2"
+      }
     }
   }
 }
