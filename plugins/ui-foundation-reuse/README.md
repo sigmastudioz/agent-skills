@@ -1,11 +1,27 @@
 # UI Foundation Reuse
 
-By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · plugin version 1.7.0.
+By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · plugin version 1.8.0.
 
 Reuse compatible React effects and scene infrastructure without a library download. This
 plugin includes the complete `ui-foundation-reuse` skill and the bundled
-`@sigmastudioz/ui-foundation` 0.15.0 runtime: CJS/ESM modules, TypeScript declarations,
+`@sigmastudioz/ui-foundation` 0.16.0 runtime: CJS/ESM modules, TypeScript declarations,
 original source and license notices. React and optional rendering peers are external.
+
+## Changes in 1.8.0
+
+Refresh the bundled runtime to 0.16.0 (3,176 files) and its checksum metadata and API guide.
+
+New in 0.16.0:
+
+- `/glyph-skeleton`: `GlyphSkeleton` shows a loading placeholder drawn from the mounted content's
+  own layout (images, text blocks, buttons) through `GlyphGrid`. Content stays in the DOM with
+  `aria-busy`; it crossfades on reveal, or swaps instantly under reduced motion.
+- `/particle-form`: `shape: 'mask'` targets a text (`maskText`) or image (`maskImage`) mask,
+  sampled once with stable particle identity; `pointerForce` adds pointer attract or repel
+  (off under reduced motion).
+
+The capability map gains a `/glyph-skeleton` row and the particle-form mask and pointer options.
+The staging helper and its credential boundary are unchanged.
 
 ## Changes in 1.7.0
 

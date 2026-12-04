@@ -1039,3 +1039,12 @@ merge, re-copy. Not published until the library PR merges and the owner agrees.
 - Checks: `tools/build_catalogs.py` and `--check` (17 files), `tests/test_catalogs.py` (20 OK),
   `claude plugin validate .` passed (pre-existing follow-through README install-line warning).
 - Unverified: plugin install from the marketplace after merge.
+
+## ui-foundation-reuse 1.8.0: bundled runtime 0.16.0 (2026-12-03)
+
+- Source: ui-foundation PR #11 head e7eced7 (merge of main 37b1bdc + 0.16.0 bump), `skills/ui-foundation-reuse/`.
+  main is an ancestor, so the PR merge commit has the same tree.
+- Merged into this plugin's layout: capability-map gains the `/glyph-skeleton` row and the `/particle-form`
+  mask/pointer text; `references/effect-api.md`, bundle.json and ui-foundation.tgz copied (plugin copies
+  were byte-identical to library 0.15.0 before the copy, so nothing plugin-only was overwritten).
+- Unverified: plugin install from the marketplace after merge.
