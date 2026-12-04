@@ -215,6 +215,15 @@ catalogs and history. Publish one complete plugin ZIP per version (`git archive`
 folder) on tags `visualizer-v1.11.0` and `delegating-to-agents-v1.1.0`; preserve earlier tags and
 assets. GitHub availability does not establish native directory review or a refreshed index snapshot.
 
+## Visualizer 1.14.2 — December 4
+
+Visualizer 1.14.2 adds a scan-line relief mechanism to Media in 3D: a depth or luminance relief drawn
+as evenly spaced horizontal lines, each row displaced by depth, with a luminance proxy labelled
+illustrative. Held local plugins are outside this release's files, catalogs and history. One complete
+plugin ZIP (`git archive cc5c8cb:plugins/visualizer`) and its SHA-256 are published on tag
+`visualizer-v1.14.2` (merge of PR #82); earlier tags and assets are preserved. GitHub availability
+does not establish native directory review or a refreshed index snapshot.
+
 ## License comparison — checked 2026-10-17
 
 **Recommendation: MIT** for this instruction/script skill when the goal is straightforward reuse
