@@ -99,6 +99,51 @@ center-cropped cover fit. None process video: pass still images or poster frames
   `pixelateTransitionFrame(progress, { from, steps, direction })` is pure. `Pixelate`
   stays static.
 
+### Glyph skeleton loading and morphable particle forms
+
+- `/glyph-skeleton` `GlyphSkeleton`: wraps children while `loading` is true. Content stays
+  mounted with `visibility`/`opacity` hidden (not `display: none`) so layout rects are
+  real; the host sets `aria-busy` and does not remove children from the accessibility
+  tree. Leaf boxes (images, text blocks, buttons) are collected with `ResizeObserver`,
+  painted to an offscreen mask, and shown through `/glyph-grid` `GlyphGrid` on a generated
+  data URL (no `GlyphGrid` prop changes). `glyphs` is typed as `GlyphGridPreset` only
+  (`terminal` | `cobalt` | `paper`; default `terminal`). `revealMs` (default 300) crossfades to content; reduced
+  motion swaps instantly with no glyph shimmer. Pure helpers: `isSkeletonLeafTag`,
+  `collectContentSkeletonRects`, `filterSkeletonRects`, `paintSkeletonMask`.
+  Example:
+
+  ```tsx
+  import { GlyphSkeleton } from '@sigmastudioz/ui-foundation/glyph-skeleton';
+
+  <GlyphSkeleton loading={pending} revealMs={300} glyphs="terminal">
+    <img src={hero} alt="" />
+    <p>{title}</p>
+  </GlyphSkeleton>
+  ```
+
+- `/particle-form` `ParticleForm`: WebGL point cloud, seeded `count` (default 28000) and
+  `seed`, morphing between `shape` and `morphTo` with `morph` 0–1. Shapes include
+  `head`, `brain`, `sphere`, `torus`, `wave`, and `mask`. For `mask`, supply
+  `maskText` (omit `maskFont` to auto-scale text to ~90% canvas width) or `maskImage`
+  (URL or element); targets sample once
+  from raster alpha above `maskThreshold` (default 32) with stable particle identity.
+  `pointerForce` `{ mode: 'attract' | 'repel', radius, strength? }` reads pointer motion on
+  the host (canvas stays `pointer-events: none`); disabled when unset or under reduced
+  motion. Canvas artwork is decorative unless `label` is set. Example:
+
+  ```tsx
+  import { ParticleForm } from '@sigmastudioz/ui-foundation/particle-form';
+
+  <ParticleForm
+    shape="sphere"
+    morphTo="mask"
+    maskText="HELLO"
+    morph={progress}
+    pointerForce={{ mode: 'attract', radius: 0.4, strength: 1.2 }}
+    style={{ height: 320 }}
+  />
+  ```
+
 ### Blob tracking, gooey reveal, flip cards, dot matrix, zoom blur and reaction-diffusion
 
 - `/blob-track` `BlobTrack`: `src`, `alt`, `media` `image` (default) or `video` (muted,

@@ -10,7 +10,8 @@ Subpaths below are relative to `@sigmastudioz/ui-foundation`. Confirm availabili
 | Scroll entrance reveals, split text, typewriter, count-up, text fill | `/scroll-reveal`: `Reveal` (fade/slide/blur/clip/scale + `stagger`), `SplitReveal`, `Typewriter`, `CountUp`, `TextFill`, `useRevealTrigger`; low level: `/core` `useInView` (`inView` starts `true` until observed), `useScrollProgress` |
 | Landing-page scroll layouts | `/scroll-layout`: `StackingCards`, `HorizontalScroll`, `VelocityMarquee`, `ScrollColor` |
 | Scroll-aware navigation | `/scroll-nav`: `HideOnScroll`, `useScrollDirection`, `useScrollSpy` |
-| Pointer attraction, particles, fluid motion, text effects | `/magnetic`, `/particle-form`, `/particles`, `/fluid-field`, `/kinetic-text`; `/luminous-trails`: `LuminousTrails`, `TRAIL_PATHS` (glowing parametric ribbons) |
+| Pointer attraction, particles, fluid motion, text effects | `/magnetic`, `/particle-form` (text or image mask target `shape: 'mask'`, pointer attract/repel `pointerForce`), `/particles`, `/fluid-field`, `/kinetic-text`; `/luminous-trails`: `LuminousTrails`, `TRAIL_PATHS` (glowing parametric ribbons) |
+| Loading placeholder shaped like the content | `/glyph-skeleton`: `GlyphSkeleton` |
 | Procedural GPU volumes without Three: dust nebula, plasma ribbon, tree-to-brain fibers | `/particle-nebula`: `ParticleNebula`; `/plasma-vortex`: `PlasmaVortex`; `/neural-field`: `NeuralField`, `NEURAL_COLORS` |
 | Headless 2D spring/collision simulation for app-drawn bodies | `/force-2d`: `useForceSim`, `stepForceSim`, `syncForceBodies`, `DEFAULT_FORCE_SIM_CONFIG` (paints through `onFrame`; reduced motion paints rest poses) |
 | Image transitions, filters and material treatments | `/image-transition`, `/image-filter`, `/heatmap`, `/foil-surface`, `/light-glow`, `/text-portrait` |
