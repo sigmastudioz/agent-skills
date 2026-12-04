@@ -1,8 +1,13 @@
 # SigmaStudioz Visualizer
 
-By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.14.1.
+By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.14.2.
 
 Build interactive diagrams, simulations and editable visualization videos with React Three Fiber, reusable scenes, shaders and sound. By Lex from SigmaStudioz.
+
+## Changes in 1.14.2
+
+- Media in 3D: a scan-line relief mechanism row. It draws a depth or luminance relief as evenly spaced
+  horizontal lines, each row displaced by depth, and labels a luminance proxy as illustrative. Untested.
 
 ## Changes in 1.14.1
 
