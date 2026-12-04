@@ -9,7 +9,8 @@ original source and license notices. React and optional rendering peers are exte
 
 ## Changes in 1.8.0
 
-Refresh the bundled runtime to 0.16.0 (3,176 files) and its checksum metadata and API guide.
+Refresh the bundled runtime to 0.16.0 (106 public export entries, 3,176 files) and its checksum
+metadata and API guide.
 
 New in 0.16.0:
 

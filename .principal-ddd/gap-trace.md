@@ -1048,3 +1048,7 @@ merge, re-copy. Not published until the library PR merges and the owner agrees.
   mask/pointer text; `references/effect-api.md`, bundle.json and ui-foundation.tgz copied (plugin copies
   were byte-identical to library 0.15.0 before the copy, so nothing plugin-only was overwritten).
 - Unverified: plugin install from the marketplace after merge.
+- Found while checking 1.8.0: `tests/test_ui_foundation_bundle.py` (README must state "N public export
+  entries, M files" for the bundled version) was failing on main since 1.7.0, whose sync ran only the
+  catalog tests. Fixed for 1.8.0 (106 exports, 3,176 files). Run the whole `tests/` set, not only
+  test_catalogs, on future syncs.
