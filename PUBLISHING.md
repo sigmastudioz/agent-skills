@@ -224,6 +224,23 @@ plugin ZIP (`git archive cc5c8cb:plugins/visualizer`) and its SHA-256 are publis
 `visualizer-v1.14.2` (merge of PR #82); earlier tags and assets are preserved. GitHub availability
 does not establish native directory review or a refreshed index snapshot.
 
+## Visualizer 1.14.3 — December 7
+
+Visualizer 1.14.3 adds a clip-to-shader matching loop to Shaders (per-frame measurement, the static
+scene scored alone, motion layered with one key per reference frame, reference / shader / difference
+side by side with error per frame) and a checklist panel and recent-reads strip to the Live-signal HUD.
+Held local plugins are outside this release's files, catalogs and history. One complete plugin ZIP
+(`git archive 39dc4d7:plugins/visualizer`) and its SHA-256 are published on tag `visualizer-v1.14.3`
+(merge of PR #84); earlier tags and assets are preserved. GitHub availability does not establish
+native directory review or a refreshed index snapshot.
+
+## UI Foundation Reuse 1.8.1 — December 7
+
+UI Foundation Reuse 1.8.1 adds two style-dictionary rows (tinted near-black grounds; transit
+wayfinding signs), matching the library's maintained skill. The bundled runtime stays at 0.16.0.
+One complete plugin ZIP (`git archive` of `plugins/ui-foundation-reuse` at the release merge) and its
+SHA-256 are published on tag `ui-foundation-reuse-v1.8.1`; earlier tags and assets are preserved.
+
 ## License comparison — checked 2026-10-17
 
 **Recommendation: MIT** for this instruction/script skill when the goal is straightforward reuse

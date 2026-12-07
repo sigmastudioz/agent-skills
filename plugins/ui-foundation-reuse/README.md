@@ -1,11 +1,18 @@
 # UI Foundation Reuse
 
-By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · plugin version 1.8.0.
+By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · plugin version 1.8.1.
 
 Reuse compatible React effects and scene infrastructure without a library download. This
 plugin includes the complete `ui-foundation-reuse` skill and the bundled
 `@sigmastudioz/ui-foundation` 0.16.0 runtime: CJS/ESM modules, TypeScript declarations,
 original source and license notices. React and optional rendering peers are external.
+
+## Changes in 1.8.1
+
+Two style-dictionary rows: tinted near-black (a dark ground tinted toward the brand hue, never
+pure black; check text with `contrastRatio` or `readableInk`) and transit wayfinding (colour-block
+signs, route bullets, departure-board rows; `DotMatrix` for an LED board). The bundled runtime is
+unchanged at 0.16.0.
 
 ## Changes in 1.8.0
 
