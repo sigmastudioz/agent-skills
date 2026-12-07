@@ -135,6 +135,8 @@ means compose app-owned CSS, type, layout or artwork; do not claim an effect exi
 | Hero-object dashboard | one dimensional object of the domain at the centre (court, globe, product), data cards placed around it and linked to it | `/three` staging for the object; cards, charts and layout are app-owned |
 | Scroll product film | dark stage, one lit hero object, scroll moves it through scenes, short text beats between | `/scroll-3d`, `/camera-journey` or `/scroll-scrub`; copy and scene order are app-owned |
 | Brand-system bento | logo, palette strip, app tile, photo, UI widget and type sample in one tiled sheet | No export; app-owned grid (brand boards themselves belong to `brandkit`) |
+| Tinted near-black | dark ground tinted toward the brand hue (blue-black, green-black, brown-black), never pure `#000`; raised surfaces a step lighter in the same hue | No export; app-owned colour tokens. Check text on the ground with `/core` `contrastRatio` or pick it with `readableInk` |
+| Transit wayfinding | subway-sign vocabulary: bold neo-grotesque white type on full colour-block grounds, round letter or number route bullets, arrow glyphs, a large tabular clock, departure-board rows | `DotMatrix` for an LED departure board; signs, bullets, type and layout are app-owned |
 
 ## UX-laws critique pass
 
