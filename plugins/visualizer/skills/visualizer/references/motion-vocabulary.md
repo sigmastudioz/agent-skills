@@ -205,6 +205,13 @@ controller), show the signal, what was decoded from it and the decoder's score.
   (for example "onset strength"). During the stated hold the badge stays lit even if the score
   falls; it greys once the hold has ended and the score is below the threshold. If the source gives
   no score, omit the bar rather than invent one.
+- **Checklist panel:** for a recogniser that matches in stages, list the cues it checks (for an
+  object: colour, part shapes, counts) as rows that tick in the order the decoder confirmed them,
+  each with its timestamp, beside the score bar; the final label locks only when the decoder locks.
+  Rows come from the decoder's own outputs, never typed in to fit the reveal.
+- **Recent-reads strip:** a row of small cards under the score bar, one per earlier decoded result
+  (thumbnail or crop, label, time), newest first, with a fixed card count so the strip never
+  reflows. Keep recognition to objects and events; numbers that are decorative are labelled or masked.
 - **Layout:** keep the lanes, badge and bar out of the platform's bottom and side UI (see
   [phone review](video-export.md#phone-review-and-flashing)); a full-height lane stack can sit
   under it.

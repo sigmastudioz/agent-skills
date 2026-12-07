@@ -87,3 +87,23 @@ Vary film thickness `d` with seeded noise or along a strand, driven by the media
 Review: colour moves with view angle, not as a fixed rainbow texture; no banding; stable at the
 export frame rate. *Evidence:* observed in one example (an iridescent strand torus with
 waving parameters). The look was shown; the construction above is our method.
+
+## Rebuild a reference clip as a shader: measure, then diff
+
+When a shader must match a short reference clip (a looped effect, a GIF, a few seconds of footage),
+work in four steps and end each with a number or a side-by-side, not a judgement by eye:
+1. **Measure the reference per frame.** Turn per-frame exposure into a key table; sample colour at
+   fixed pixel probes (same coordinates in the reference and the shader, compared in sRGB); compute the
+   per-pixel range over all frames, which shows what moves and what is static.
+2. **Paint the static scene alone.** Trace landmarks, take colours from the probes and fit a coarse
+   grid of colour gains to the calmest frame; score the error against that frame before adding motion.
+3. **Rebuild motion as layers** (light sweeps, dashes, particles, camera shake), one key per reference
+   frame joined by a spline, driven by the media time uniform so a seek reproduces the frame.
+4. **Check side by side:** reference, shader and an amplified difference at matched times, plus an
+   error-per-frame chart and one mean error per clip. Reuse an existing side-by-side or still-compare
+   tool (`scripts/compare_render.py` compares stills) rather than writing a new one; name what still
+   misses (painted texture usually does), since a low mean error can hide it.
+Review: probes agree within the stated tolerance; the worst frame is named; the difference view shows
+no structure that the error figure averages away. *Evidence:* observed in one example (a short effect
+clip rebuilt as one fragment shader with per-frame error); the figures were the author's and are not
+reproduced here. Untested in this skill.
