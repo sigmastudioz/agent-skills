@@ -1,8 +1,16 @@
 # SigmaStudioz Visualizer
 
-By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.14.2.
+By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.14.3.
 
 Build interactive diagrams, simulations and editable visualization videos with React Three Fiber, reusable scenes, shaders and sound. By Lex from SigmaStudioz.
+
+## Changes in 1.14.3
+
+- Shaders: rebuild a reference clip as a shader by measuring it per frame (exposure keys, colour
+  probes, per-pixel range), painting the static scene first, layering the motion with one key per
+  reference frame, and ending with reference, shader and difference side by side plus error per frame.
+- Motion vocabulary, Live-signal HUD: a checklist panel of staged recognition cues and a recent-reads
+  strip under the score bar. Untested.
 
 ## Changes in 1.14.2
 
