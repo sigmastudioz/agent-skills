@@ -1,6 +1,6 @@
 # What If Tony Stark Built This
 
-By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 2.3.0.
+By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 2.4.0.
 
 Engineering invention for a consequential constraint: challenge the inherited approach, find a
 better mechanism, and prove a working slice. The name supplies ambition; a useful breakthrough
@@ -65,7 +65,9 @@ Load the short [entrypoint](skills/what-if-tony-stark-built-this/SKILL.md) and r
 Other references load only for a consequential uncertainty: [experiments](skills/what-if-tony-stark-built-this/references/counterexamples-and-experiments.md),
 [assumption changes](skills/what-if-tony-stark-built-this/references/adaptive-decisions.md),
 [evidence](skills/what-if-tony-stark-built-this/references/system-model-and-evidence.md),
-[adoption/recovery](skills/what-if-tony-stark-built-this/references/repair-and-delivery.md), and
+[adoption/recovery](skills/what-if-tony-stark-built-this/references/repair-and-delivery.md),
+[experiment registration checks](skills/what-if-tony-stark-built-this/references/experiment-registration-checks.md),
+[backtest evidence traps](skills/what-if-tony-stark-built-this/references/backtest-evidence-traps.md), and
 [workflow composition](skills/what-if-tony-stark-built-this/references/tech-entry-points.md).
 The old [coding support link](skills/what-if-tony-stark-built-this/references/coding-loop.md) is retained
 as an adoption note. It is no longer a default general coding workflow.
