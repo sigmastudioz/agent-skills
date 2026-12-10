@@ -63,6 +63,14 @@ before repeating it. For failures or losses, group them by cause with evidence a
 smallest experiment that would distinguish the causes. For "what next", rank by enabled outcome
 and risk, and give one recommendation.
 
+Before registering, approving or proposing a challenger-versus-control experiment that runs under
+guardrails (a trading rule, a pricing change or a ranking tweak), run the
+[experiment registration checks](references/experiment-registration-checks.md): ceiling,
+break-even, survival to the planned read, lane isolation, two pass bars and closed families.
+Before judging a backtest, replay, shadow or paper result, or calling a strategy, filter, sizing
+rule or AI judge a pass, check the [backtest evidence traps](references/backtest-evidence-traps.md):
+luck, execution realism, data integrity and AI judges.
+
 ## Six capabilities behind the invention
 
 | Capability | Contribution |
