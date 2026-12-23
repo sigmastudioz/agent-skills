@@ -1,0 +1,4 @@
+interface:
+  display_name: "What If the Lookout Built This"
+  short_description: "Catch it early, build it cheap, ship it to one person first"
+  default_prompt: "Use $what-if-the-lookout-built-this to have the Lookout take a look: the verdict first, when the damage arrives and how much warning the signal gives, the hours sum against that date, the cheapest working version from what is at hand with its cost, the first user and what they check, the harm both ways with one guard, what to drop, and one next step."

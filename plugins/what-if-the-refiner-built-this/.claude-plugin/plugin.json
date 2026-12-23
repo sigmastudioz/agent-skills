@@ -1,0 +1,27 @@
+{
+  "license": "MIT",
+  "name": "what-if-the-refiner-built-this",
+  "version": "2.0.0",
+  "description": "Make something that already works quicker, clearer and harder to get wrong for the person who uses it, and give a plain-verdict review when asked to have the Refiner take a look: the clunky path priced in your own numbers against the better option, fewer steps with a sensible default and clear feedback, each old check kept or dropped on its record, scattered tools folded into one, and a short trial with the real user. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "displayName": "What If the Refiner Built This",
+  "keywords": [
+    "ux",
+    "workflow",
+    "process-improvement",
+    "legacy",
+    "prototyping",
+    "consolidation",
+    "defaults"
+  ],
+  "icon": "./assets/icon.svg",
+  "documentationUrl": "https://github.com/sigmastudioz/agent-skills/blob/main/plugins/what-if-the-refiner-built-this/README.md",
+  "privacyPolicyUrl": "https://github.com/sigmastudioz/agent-skills/blob/main/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/sigmastudioz/agent-skills/blob/main/LICENSE",
+  "supportUrl": "https://github.com/sigmastudioz/agent-skills/issues"
+}

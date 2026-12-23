@@ -361,6 +361,210 @@
         "skills/tutor-modes/references/modes.json": "1116f1b7b1e960208758ed1feead93884bca3a528ce6910aade7299e0e045e7c",
         "skills/tutor-modes/tests/README.md": "6a133b479f7d615cbeddf3b419c17304c755dc501c41ab9cc49788cc870010f2"
       }
+    },
+    "what-if-the-inventor-built-this": {
+      "version": "3.0.1",
+      "files": {
+        ".antigravity-plugin/plugin.json": "e3eb0b5ae01254f3801b71da5e96ebbcf934aaa3853aa3267eea8362cef3b11c",
+        ".claude-plugin/plugin.json": "642e746394073eb22da4b2e56c4c4a84fb181856f6466ed1a414e24e6be55781",
+        ".codex-plugin/plugin.json": "55ac772d60e32bbf3b45f7ac537619b0cde4d83e5e66bad3a94a0dbf57e42fb3",
+        ".cursor-plugin/plugin.json": "cf87ce521b50f960069b4f636a66cb501de8c843b17bd0d554344336440019b2",
+        "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "README.md": "25be886ee4307d3dcf9a7b44f4d3c87108637851ed4d4a90acdf0624038759de",
+        "assets/icon.svg": "5fe07caf36896a8261f6794eaf593fb067fa5fb75c2bb812c7ed29b9028b2894",
+        "plugin.json": "13d6d08fe4f4c3a04037725990e67ef92b7a66d354437184a0d3385ca166837e",
+        "skills/what-if-the-inventor-built-this/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "skills/what-if-the-inventor-built-this/SKILL.md": "5ccf73d9c28d6c18d81424a1f8bc7f0a06fe88b6091b0810079e3b9bd97d474c",
+        "skills/what-if-the-inventor-built-this/agents/openai.yaml": "b85624bac7d417825dfb6d5b42c4fb388abfc042b2eb280f49397ff0dfad4fd6",
+        "skills/what-if-the-inventor-built-this/assets/comparison-example/README.md": "ae3d0e318dccd7942017861cb51696ceb44a59d54d5fe71afa7a2f30b6dd89cf",
+        "skills/what-if-the-inventor-built-this/assets/comparison-example/base.py": "26497d8d0ac349b099369db72a5c10a66aef67e13d9b4396457f13120458b302",
+        "skills/what-if-the-inventor-built-this/assets/comparison-example/candidate.py": "8b2a3519baedf8ce795f1b05bc3e9e7892d94a3ebb25f18caa2f233a0bf5f5a6",
+        "skills/what-if-the-inventor-built-this/assets/comparison-example/experiment.json": "dd9e503c580e0cd87822bcedeb9ba82a36cb18ed33ed532fc2e0d285baa276dd",
+        "skills/what-if-the-inventor-built-this/assets/experiment-packet.template.md": "972e1519f25f1f11f2a8af298c3a10f5d4d55f79bd1feb7ce0d92fdefbea9a49",
+        "skills/what-if-the-inventor-built-this/references/adaptive-decisions.md": "13549d61bf369f1895595bfa29e93efeff2277147cc701bdcc3949df7564ab75",
+        "skills/what-if-the-inventor-built-this/references/backtest-evidence-traps.md": "a81bc9e0f282320b0a7f3d2bcc8fdaa0f44a46f6ca8088016b02fcf190ae5524",
+        "skills/what-if-the-inventor-built-this/references/coding-loop.md": "a95915f81c38d8eca2b87efdc3dd7a7dc2d010376ba827a6067d6fdda2a36ced",
+        "skills/what-if-the-inventor-built-this/references/comparison-runner.md": "05c4a762cd51ae69e4bf90b88589e6d6f8b9f9f2e9d7acab3db88598f18043a8",
+        "skills/what-if-the-inventor-built-this/references/counterexamples-and-experiments.md": "cd833bb141de1e286a8ae0a2f3ed8502501b3d2aadb738afcf7a01e935bf985d",
+        "skills/what-if-the-inventor-built-this/references/experiment-registration-checks.md": "eb61b05f815362567bdc3c8149f9a60e459260dd08b82cf9db36300b602c9fc2",
+        "skills/what-if-the-inventor-built-this/references/invention-methods.md": "d88118b93499f357584ca20c87b2e7009ddf57db6f1cc8a9eb2acb100edb70fc",
+        "skills/what-if-the-inventor-built-this/references/repair-and-delivery.md": "2666479f96fcce0af1e5d6f8c928710f68f256bbc740fb198a56fa3cd9dc27d1",
+        "skills/what-if-the-inventor-built-this/references/system-model-and-evidence.md": "773963735c75cb5806c06829b764440c9049e84f8ae0259e618b9c4faa84839e",
+        "skills/what-if-the-inventor-built-this/references/tech-entry-points.md": "daef95971fdd6a8ca498aac8399fd2e6710f4fe2eff7cf28ef5dd9e4fe35cbd7",
+        "skills/what-if-the-inventor-built-this/scripts/compare_designs.py": "c29747bef2200475cb20ba3d09f36f0b6dfdba3baa51ec22a393cefd67d10e87",
+        "skills/what-if-the-inventor-built-this/scripts/variant_worker.py": "05fc3d3a5e6d2c42d015b953d9b5287b37e293cc81b483b1da85972080d0c454",
+        "skills/what-if-the-inventor-built-this/tests/README.md": "3de765c22444490e9bffddc9fdea68bd7f935289588be3edb73209589aaa2a53"
+      }
+    },
+    "what-if-the-theorist-built-this": {
+      "version": "2.0.0",
+      "files": {
+        ".antigravity-plugin/plugin.json": "bed5cf59aeb92c28bd44a01643c9a64986430e6573eb5e5b04e8d99c7d203107",
+        ".claude-plugin/plugin.json": "7b8435cb7dafaafc2be29830220d1d928ac396a5799a3601c68d66597dffe9e8",
+        ".codex-plugin/plugin.json": "5e78364516d7cdfe46cd3efc3372c5bf0868267ddc91b77d4fadc72c68d9d5c3",
+        ".cursor-plugin/plugin.json": "49e4b29d85f03aed8a1d0a0737dc75e0a2c6489af60ca02b63d9152fcec436d5",
+        "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "README.md": "8f53ad0622249e458c1cacfdc90985930c9238645919f5630f7acd94469be683",
+        "assets/icon.svg": "78c08ea00b5f772baef646452d689d35af894506cf059dfbd37dcaa8a3f3fe1b",
+        "plugin.json": "ac374fe0557f85ecad401442e8d6c67ecd46628a11f0bd8d93172b80928df8bc",
+        "skills/what-if-the-theorist-built-this/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "skills/what-if-the-theorist-built-this/SKILL.md": "1f8f4d1526b20f25bbdcfd774218409146d4a263818ea28a74eb18d6f52a99ab",
+        "skills/what-if-the-theorist-built-this/agents/openai.yaml": "71dfbb695d43d692bf44104fa6205d8a9f3ce24c4ea265a5b1905c40255b8522",
+        "skills/what-if-the-theorist-built-this/tests/README.md": "be96b8d458013dfaa9e70a9278de67a0a659477f3ffa61421771208055f44339"
+      }
+    },
+    "what-if-the-odds-maker-built-this": {
+      "version": "2.0.2",
+      "files": {
+        ".antigravity-plugin/plugin.json": "143528d944489cc82a205ec212b1739c024d47b152527622c731c82cbd90f659",
+        ".claude-plugin/plugin.json": "783a25ab0b495a146400bc66a77d906b1e6dc3d1f5dda890a012601caa32ebe7",
+        ".codex-plugin/plugin.json": "e2011efd943f927dd3213573b62ebf308b54ce6f90fc3f17c1cf0d7f8d598fab",
+        ".cursor-plugin/plugin.json": "762cbc24968e18d832f2f90db577942e520e81faf58074801631cbb6e9a99640",
+        "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "README.md": "10617797f77a975a407bc7b5481af4ef81ea34d5a824f6ae07dfdf51ab0573e4",
+        "assets/icon.svg": "8684f98a02af5d8daf6cb8b0bb358a59551ca76646de63a987fad8461fddd72b",
+        "plugin.json": "00c7f13734df300b609d2524794acdada58e7bee48ae0c78d61f455e9d83751a",
+        "skills/what-if-the-odds-maker-built-this/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "skills/what-if-the-odds-maker-built-this/SKILL.md": "20f7e938d8781d625dcca8426c461cbdfe3991dcfd4fc5149f525121165614e9",
+        "skills/what-if-the-odds-maker-built-this/agents/openai.yaml": "77b1583c14e25b84a1be2f7e90cd39d38e71918d79b903d1355a3351be2244c0",
+        "skills/what-if-the-odds-maker-built-this/tests/README.md": "4661ed7da692aba94f39306e1df11f894312be7c7d4fc395412d785db1c534c9"
+      }
+    },
+    "what-if-the-scaler-built-this": {
+      "version": "2.0.0",
+      "files": {
+        ".antigravity-plugin/plugin.json": "0055b233a0076798c3547797dcaf21216b0e11ecc2514b102b2be051e136f8ae",
+        ".claude-plugin/plugin.json": "fc68dcd72b9928bd89e4c10b3ea28de2e255abb51082d565863b7abeded49f89",
+        ".codex-plugin/plugin.json": "5b27334d4c048825d56a205fd0426f64fa8c31b93a210b8d831f566adf40d69d",
+        ".cursor-plugin/plugin.json": "f732b6c38c8d152ae6199a969c943f9afb06863fe09be235fa81ba7ab760a8dc",
+        "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "README.md": "87327d82ebec0b59e82b7a00c42c0e7ab3cbd60be36721cc1f1a42558343ce6d",
+        "assets/icon.svg": "b7aaa0b0e489f2913943ff77e74b9f6c1672af652bc368396f4cf63d505830a0",
+        "plugin.json": "b3f6072072c5ee4b71bb670ab746594b0980b92e9e8e0e34ac6d8021acdfbe95",
+        "skills/what-if-the-scaler-built-this/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "skills/what-if-the-scaler-built-this/SKILL.md": "ecfa8bcc5aed9f450d30a81e69b6a83991590bfbc90f22b7f038a4941dc09de2",
+        "skills/what-if-the-scaler-built-this/agents/openai.yaml": "fe03d78e22fe930cb9cf4cf11ba54da62dcd418ff4d8ad3dbcb921e7c17dcae7",
+        "skills/what-if-the-scaler-built-this/tests/README.md": "d561c7c14c06d3fc3e06e8b516e81722872a2a7838a6ef931ed13008d0412895"
+      }
+    },
+    "what-if-the-stress-tester-built-this": {
+      "version": "2.0.1",
+      "files": {
+        ".antigravity-plugin/plugin.json": "62443484cf8c93ef0998b3849fa9818b71c1473bf16a03cb0d54470677fc3638",
+        ".claude-plugin/plugin.json": "5ca49cf7a33b6d5ebe441271536e4bd5da4911180c6dba92f498afd62e4a1528",
+        ".codex-plugin/plugin.json": "0750fb416872a1739f30ac0b0b78e6035155dff060251394a6cc379ef01168f8",
+        ".cursor-plugin/plugin.json": "2a3d87c80cf157dd8b06607b73a5dc5660e81dea93cc357015c06afe6b0bf9ad",
+        "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "README.md": "5341f72ab355a9c03edcf1541eac6806fca6153808a8831bbf666ae6ab633db5",
+        "assets/icon.svg": "aa40870381b20e2890ab1ce780ba926e030153a642a1ff6e3301874fce0b5c6e",
+        "plugin.json": "bef8d205be0393f5a730ed26c4070ef81cfa81057d4b85b9641dd149e436d8e5",
+        "skills/what-if-the-stress-tester-built-this/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "skills/what-if-the-stress-tester-built-this/SKILL.md": "0882297cf375821af163086c015f6b8a99345d1a902f68478da205b6459b4149",
+        "skills/what-if-the-stress-tester-built-this/agents/openai.yaml": "92bd4d20371afc21f3a79f643b932280ea49e02260f0c4b08b8843c54da64ff3",
+        "skills/what-if-the-stress-tester-built-this/tests/README.md": "9788f6c5b0017c4039ddcde3896e7d6d182a3fd1a0dcd143626366a3ab3daccb"
+      }
+    },
+    "what-if-the-steward-built-this": {
+      "version": "2.0.1",
+      "files": {
+        ".antigravity-plugin/plugin.json": "fb9faeab8b19d0052f3e8c3a9af89568829953da3dfe8c1f3f6fa2ad24899b94",
+        ".claude-plugin/plugin.json": "cc4cb8173094d7c32008270e21711a24ec4bed3c726d2ff32c1509fcf047d167",
+        ".codex-plugin/plugin.json": "5d8eb6500842d0eac8d8140112375793f42b6437d37654c16f66ffb6485424dc",
+        ".cursor-plugin/plugin.json": "a09dace1c712c81dc512694066024da73dc78e084351c5bf9321c475cf352690",
+        "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "README.md": "12b6bb1bbc315d583fd6d9149a21fe948105d1b76821d0d4024d66626bc4922c",
+        "assets/icon.svg": "5d04f658726283d7da47ee84d9899af2b53e61a6ad26a6775a0eca1f725d4714",
+        "plugin.json": "df95750c9e080ec33c3f6abdd141b664e2647f5381a0a57cd5a672275af6f783",
+        "skills/what-if-the-steward-built-this/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "skills/what-if-the-steward-built-this/SKILL.md": "9e60abe81e6eb90f12ded8ee525ab4751c6afc1eb8f7ac3fa36116204cee4adf",
+        "skills/what-if-the-steward-built-this/agents/openai.yaml": "e89422be37fc2ba067b5953177de9bf065ae9d52b0f649d081b9c18329296599",
+        "skills/what-if-the-steward-built-this/tests/README.md": "2903fe591a6edb4a463b82409045aa817cdf29c5ae5175c1a978c91a3dc0fda8"
+      }
+    },
+    "what-if-the-refiner-built-this": {
+      "version": "2.0.0",
+      "files": {
+        ".antigravity-plugin/plugin.json": "a69fd552810906cb58742508eaaf629a28a19bb55b4aa4498b9fc179288b25c5",
+        ".claude-plugin/plugin.json": "b61219bf19256e4166f82c95fae31f3589a0a5ffcf7553a46cd0522ca8a1defe",
+        ".codex-plugin/plugin.json": "5552f8c314e1f0ee199029779c47c4aefd9789cea3654e23106f9edc0fd5b6e9",
+        ".cursor-plugin/plugin.json": "8abf7e767bb8c2dcc4ede2b16c89227b6368e1f78c7ec9b672268d5589d742c6",
+        "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "README.md": "10ce5f0767494ba1d2381fdaa0f380f09aff8ee69e49e8eda7e5fc1e9746109b",
+        "assets/icon.svg": "e52c6315677e3b930837330378c4f315f098385b536bc16da711cf711f81fc6d",
+        "plugin.json": "37f272ac8e922e5adf8484e6b9f80b6927aeef5d9a9c5fdf98c3b8a41b8220fc",
+        "skills/what-if-the-refiner-built-this/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "skills/what-if-the-refiner-built-this/SKILL.md": "a622e8cd5933b6219a57609872392016136ca07c6b78cc4607caa9edc96ac034",
+        "skills/what-if-the-refiner-built-this/agents/openai.yaml": "bf6bb55eefc5807921bc9fe9cc3404b9d81815220aa015f831a3554ecddaf161",
+        "skills/what-if-the-refiner-built-this/tests/README.md": "e2ed76fafe68e6b5f0942276f7bf77b5cdd48f049d4924d0c724270ee06f1489"
+      }
+    },
+    "what-if-the-detective-built-this": {
+      "version": "2.0.1",
+      "files": {
+        ".antigravity-plugin/plugin.json": "1728bf3b2dee43ef4da16a0598201b05bffb1df89516a515c365661cefd3a97b",
+        ".claude-plugin/plugin.json": "431908e986a5c4b64ad7cc9d5f26a068eedb1f29e5c84f195a6c5b6b9e8ab6ce",
+        ".codex-plugin/plugin.json": "3924174563f002074fcbb07dc150bd44d284e015e107b09aa32cc945af7eef70",
+        ".cursor-plugin/plugin.json": "3a2473a3a3d9b8318f84793c225dc8a63a92c8c7623f533c78c0fd8fe3cd7af1",
+        "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "README.md": "c6e5f364f80f67e203e4696d8729c13e5dde387fd7aec1dc24aa7198769ea0b4",
+        "assets/icon.svg": "31fe437e6fe617db399d984e556ed84487836c73cabb582bf9a7dd86c877db4a",
+        "plugin.json": "e27e8f307422c8ee4a5cd73022bedc4108d410f5a70874fcd620eb214e8e893f",
+        "skills/what-if-the-detective-built-this/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "skills/what-if-the-detective-built-this/SKILL.md": "989fd0d69bb69e7df0e16ef4aa7e6a3689acae0b646db015dbd247f11fbf7122",
+        "skills/what-if-the-detective-built-this/agents/openai.yaml": "00c17babbfbf925c4b6fc9b2eac2a480a47a990366138bb42f53a8c4b36a989a",
+        "skills/what-if-the-detective-built-this/tests/README.md": "09870679d068d99832d17167cae7a72f0ed740ba93314d80676978783ac00d7c"
+      }
+    },
+    "what-if-the-tactician-built-this": {
+      "version": "2.0.1",
+      "files": {
+        ".antigravity-plugin/plugin.json": "24c6a1a56035ac31cedd5d69494b82c35a206571a89a3cc8d6266f38fe48a354",
+        ".claude-plugin/plugin.json": "9acd2cf15f691f4e3c3d406ce76505b508c1c76a5f12639bb1d1525ef9e67b4b",
+        ".codex-plugin/plugin.json": "ae166e93707ea3e9b17ccd1ae9c48f1c11f7c7c76104abb2881f9ecdc8fbb309",
+        ".cursor-plugin/plugin.json": "ee3176a612cadfffa6012b213f04dc28ae824b6a5bd01a9e4af1ee9b82cf34b0",
+        "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "README.md": "a312740188cc3269655295cabb9126aa8fbc6a68be8c92307de173aef29b66dc",
+        "assets/icon.svg": "e411c58cda1e994094be0f197c7bb9fbfe15eac36de5590f315a386b338ff5be",
+        "plugin.json": "bbe67eba99f455e73940a5ea0761b37be827320554b42232a35b2f0f0a68911f",
+        "skills/what-if-the-tactician-built-this/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "skills/what-if-the-tactician-built-this/SKILL.md": "e1de9551281d9384fc66170029afd717c2babae6d9a83e716357e0e20a882b7c",
+        "skills/what-if-the-tactician-built-this/agents/openai.yaml": "f2b530b772ee2a24bf1cce43a5a199e16e08024ff35cab22570318a9acc9f868",
+        "skills/what-if-the-tactician-built-this/tests/README.md": "18741a9b119c9ac1cd80577310bcfd218ede5c8c38885b91ef4d85d144890f8e"
+      }
+    },
+    "what-if-the-lookout-built-this": {
+      "version": "2.0.0",
+      "files": {
+        ".antigravity-plugin/plugin.json": "ff629d272f57220e8cd32617783a201455c6300b50f958dde55b65ecb9d38cb3",
+        ".claude-plugin/plugin.json": "0c26ce832a33b34275dfdb4736af1638d2ab8531a549cc36c1c8867ef8bb8fa0",
+        ".codex-plugin/plugin.json": "40988b8c25e836ff196580f7544f13055c7f59bc8f3d98c6eaba883deed3f87e",
+        ".cursor-plugin/plugin.json": "98bcab9243a4bd001daa7b89851306945d432b99f21d8edbab0db825aea2b613",
+        "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "README.md": "72dc785998874f222ff98b7afa3ee9ba6703fca7008fc792977fec9a074b12e6",
+        "assets/icon.svg": "1b3fbe3ab6677176880c4e1acb9a7df0fe226e07a9e462a86617fcc05cfdd1ea",
+        "plugin.json": "59335990df35ffa5f632895920c4bdf6c1b3e11b6c99be9229f20b42bd8447c0",
+        "skills/what-if-the-lookout-built-this/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "skills/what-if-the-lookout-built-this/SKILL.md": "d288eb335c89737b444636f3c5ce36ee3d1aa6783e5e5b470aef8118fd0e5a32",
+        "skills/what-if-the-lookout-built-this/agents/openai.yaml": "6fcd1e3056a4fb8f727548e08d9d5486f19e7d5d1e95d8348a4ec151ecbdd487",
+        "skills/what-if-the-lookout-built-this/tests/README.md": "d6387eebbe74c2aa6e3b3229bef77973d17cf566005700368df0fb67de3f5580"
+      }
+    },
+    "genius-council": {
+      "version": "2.0.0",
+      "files": {
+        ".antigravity-plugin/plugin.json": "5d01c9e0bcb893d3e6475be9d795b75136b51929643397f724cabe988ac4759b",
+        ".claude-plugin/plugin.json": "f7fd16869f2c86d72fbaf6781fdb0a42fa866b32c02f6fff603086a2413eee1f",
+        ".codex-plugin/plugin.json": "7fe9d37f568eacee61a51f7e4b68291b920a3fc519a6f88f1e2e9d88ca11a056",
+        ".cursor-plugin/plugin.json": "e37621e4f5b8608ee8e4102a5a905f1936fa2698b91d8c8f9cc6982d8048a991",
+        "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "README.md": "a42eab10c5f23c0420c18c40a2a5e4b25eb2a563ef0500004e33137b68d10969",
+        "assets/icon.svg": "d832c09902af1ac78c9cb2cfb9c11265e257749d9ff0b96a31d7ff78c491b0ed",
+        "plugin.json": "020416f534dc0b2e273c5b6ef80f95dcb237a9f9f54542513344bed5e72bca5c",
+        "skills/genius-council/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "skills/genius-council/SKILL.md": "85af192863339102468bf52c8a420512c437ae6a93f775f865ae1d9a927bfeb4",
+        "skills/genius-council/agents/openai.yaml": "9c58ec9b04222851f2fb74143724264d205c19aba74d8e8d0235fb5701a17d0a",
+        "skills/genius-council/tests/README.md": "fddc57edab6276bd6f80d4865e9137f469d0dfaad00b4a996fc864bb477b34bb"
+      }
     }
   }
 }

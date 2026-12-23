@@ -76,6 +76,61 @@
       "name": "tutor-modes",
       "source": "./plugins/tutor-modes",
       "description": "Nine teaching styles for learning, review and quizzing on any topic, with a versioned mode table and tool-agnostic session rules. By Lex from SigmaStudioz."
+    },
+    {
+      "name": "what-if-the-inventor-built-this",
+      "source": "./plugins/what-if-the-inventor-built-this",
+      "description": "Invent and prove better engineering mechanisms when the existing approach hits a consequential constraint. By Lex from SigmaStudioz."
+    },
+    {
+      "name": "what-if-the-theorist-built-this",
+      "source": "./plugins/what-if-the-theorist-built-this",
+      "description": "Find the rule behind a family of results, predict the next case before building, and pick where the rule says success is possible. By Lex from SigmaStudioz."
+    },
+    {
+      "name": "what-if-the-odds-maker-built-this",
+      "source": "./plugins/what-if-the-odds-maker-built-this",
+      "description": "Run the numbers before the opinion: expected value, break-even, how much the sample can tell, and the one variable that flips the decision. By Lex from SigmaStudioz."
+    },
+    {
+      "name": "what-if-the-scaler-built-this",
+      "source": "./plugins/what-if-the-scaler-built-this",
+      "description": "Change the scale before committing: the smallest real test, the multiple where it breaks, isolated parts rolled out in waves, and the runaway check on automation that acts alone. By Lex from SigmaStudioz."
+    },
+    {
+      "name": "what-if-the-stress-tester-built-this",
+      "source": "./plugins/what-if-the-stress-tester-built-this",
+      "description": "Run the worst day before trusting a plan, and give a plain-verdict review when asked to have the Stress-Tester take a look: the damage in numbers, the feedback loop that grows it and a circuit breaker with a trip point, bad-day rules written while calm, the plain honest check first, and who holds the stop. By Lex from SigmaStudioz."
+    },
+    {
+      "name": "what-if-the-steward-built-this",
+      "source": "./plugins/what-if-the-steward-built-this",
+      "description": "Build on what only the team has, guard the core and make the work outlive any one person, vendor or copy, and give a plain-verdict review when asked to have the Steward take a look: the asset with its numbers, what stays protected and who may touch it, the team's own past rule, a runbook a second person has performed, and a fallback for every single point of failure. By Lex from SigmaStudioz."
+    },
+    {
+      "name": "what-if-the-refiner-built-this",
+      "source": "./plugins/what-if-the-refiner-built-this",
+      "description": "Make something that already works quicker, clearer and harder to get wrong for the person who uses it, and give a plain-verdict review when asked to have the Refiner take a look: the clunky path priced in your own numbers against the better option, fewer steps with a sensible default and clear feedback, each old check kept or dropped on its record, scattered tools folded into one, and a short trial with the real user. By Lex from SigmaStudioz."
+    },
+    {
+      "name": "what-if-the-detective-built-this",
+      "source": "./plugins/what-if-the-detective-built-this",
+      "description": "Find out what actually happened before anyone acts, and give a plain-verdict review when asked to have the Detective take a look: the evidence chain rebuilt from your own records, every party that could cause or hide the problem checked against a record it does not control (your own monitors, dashboards and vendors included), plain means you can inspect and undo instead of a black box, one small prepared check per known threat, and the standing rules held under the deadline. By Lex from SigmaStudioz."
+    },
+    {
+      "name": "what-if-the-tactician-built-this",
+      "source": "./plugins/what-if-the-tactician-built-this",
+      "description": "Play each real option forward to its end state, including how the other side will answer, and give a plain-verdict review when asked to have the Tactician take a look: the one narrow path that still wins with its deliberate sacrifice named, reversible steps first with the risky one rehearsed, the loop changed when a party will not move, and the exact execution with the point where a specialist takes over. By Lex from SigmaStudioz."
+    },
+    {
+      "name": "what-if-the-lookout-built-this",
+      "source": "./plugins/what-if-the-lookout-built-this",
+      "description": "Find the early-warning signal before the damage lands and give a plain-verdict review when asked to have the Lookout take a look: the leading indicator with its lead time and a trigger that reaches a named person, the cheapest working version from what is already at hand, the first version shipped to one real person nearby, the harm of shipping carelessly weighed against the harm of waiting, and the work fitted to one person's hours. By Lex from SigmaStudioz."
+    },
+    {
+      "name": "genius-council",
+      "source": "./plugins/genius-council",
+      "description": "Put a real decision to ten named problem-solving habits and get one call: only the members whose habit changes the answer are seated, each take is built on the supplied numbers, one member argues the other side, the disagreements come with what would settle them, and the answer ends with one recommendation, its first step and a tripwire. By Lex from SigmaStudioz."
     }
   ]
 }

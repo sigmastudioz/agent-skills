@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "what-if-the-tactician-built-this",
+  "version": "2.0.1",
+  "description": "Play each real option forward to its end state, including how the other side will answer, and give a plain-verdict review when asked to have the Tactician take a look: the one narrow path that still wins with its deliberate sacrifice named, reversible steps first with the risky one rehearsed, the loop changed when a party will not move, and the exact execution with the point where a specialist takes over. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "license": "MIT",
+  "displayName": "What If the Tactician Built This",
+  "logo": "./assets/icon.svg",
+  "suggestedPrompts": [
+    "Have the Tactician play each option forward, including how the other side responds."
+  ],
+  "keywords": []
+}

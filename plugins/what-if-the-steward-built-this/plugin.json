@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "license": "MIT",
+  "name": "what-if-the-steward-built-this",
+  "version": "2.0.1",
+  "description": "Build on what only the team has, guard the core and make the work outlive any one person, vendor or copy, and give a plain-verdict review when asked to have the Steward take a look: the asset with its numbers, what stays protected and who may touch it, the team's own past rule, a runbook a second person has performed, and a fallback for every single point of failure. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "What If: the Steward",
+        "shortDescription": "Guard and build on your asset",
+        "longDescription": "For teams weighing a copy of someone else's approach, a vendor or partner offer that wants their data, secrets or exclusive rights, or a plan that depends on one person: dropping a profitable book to copy a newsletter, a free tool that needs the production secrets, a CRM discount paid for with training rights, or free scanning in exchange for exclusive rights to an archive. Most requests are reviews (\"have the Steward take a look\"), answered verdict first. The skill names the resource only the team has with its numbers and builds on it, lists what stays protected and who may touch it beside what is safe to share, applies the team's own past decisions as stated (or marks a rule as inferred), turns what one person knows into a runbook that a second person performs before the deadline, and gives one fallback line per single point of failure, ending with one next step. Every number is supplied or computed with the arithmetic shown. No external service is required.",
+        "developerName": "Lex from SigmaStudioz",
+        "websiteURL": "https://github.com/sigmastudioz",
+        "supportURL": "https://github.com/sigmastudioz/agent-skills/issues",
+        "privacyPolicyURL": "https://github.com/sigmastudioz/agent-skills/blob/main/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/sigmastudioz/agent-skills/blob/main/LICENSE",
+        "category": "Developer Tools",
+        "capabilities": [],
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}

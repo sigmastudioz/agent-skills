@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="What If the Scaler Built This by Lex from SigmaStudioz">
+  <rect width="256" height="256" rx="44" fill="#1d1630"/>
+  <rect x="44" y="44" width="168" height="168" rx="10" fill="none" stroke="#6b5aa6" stroke-width="6" stroke-dasharray="12 10"/>
+  <rect x="96" y="96" width="64" height="64" rx="8" fill="none" stroke="#c9b8ff" stroke-width="8"/>
+  <rect x="120" y="120" width="16" height="16" rx="3" fill="#f2c14e"/>
+  <path d="M60 196L96 160M196 60L160 96" stroke="#c9b8ff" stroke-width="6" stroke-linecap="round"/>
+</svg>

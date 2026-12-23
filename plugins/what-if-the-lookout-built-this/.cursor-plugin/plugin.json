@@ -1,0 +1,24 @@
+{
+  "license": "MIT",
+  "name": "what-if-the-lookout-built-this",
+  "version": "2.0.0",
+  "description": "Find the early-warning signal before the damage lands and give a plain-verdict review when asked to have the Lookout take a look: the leading indicator with its lead time and a trigger that reaches a named person, the cheapest working version from what is already at hand, the first version shipped to one real person nearby, the harm of shipping carelessly weighed against the harm of waiting, and the work fitted to one person's hours. By Lex from SigmaStudioz.",
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "author": {
+    "name": "Lex from SigmaStudioz"
+  },
+  "displayName": "What If the Lookout Built This",
+  "publisher": "SigmaStudioz",
+  "keywords": [
+    "early-warning",
+    "monitoring",
+    "prioritization",
+    "mvp",
+    "small-teams",
+    "risk",
+    "planning"
+  ],
+  "logo": "assets/icon.svg",
+  "category": "Developer Tools"
+}

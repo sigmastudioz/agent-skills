@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "genius-council",
+  "version": "2.0.0",
+  "description": "Put a real decision to ten named problem-solving habits and get one call: only the members whose habit changes the answer are seated, each take is built on the supplied numbers, one member argues the other side, the disagreements come with what would settle them, and the answer ends with one recommendation, its first step and a tripwire. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "license": "MIT",
+  "displayName": "Genius Council",
+  "logo": "./assets/icon.svg",
+  "suggestedPrompts": [
+    "Put this decision to the Genius Council and end with one call."
+  ],
+  "keywords": []
+}

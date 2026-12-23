@@ -1,0 +1,24 @@
+{
+  "license": "MIT",
+  "name": "what-if-the-odds-maker-built-this",
+  "version": "2.0.2",
+  "description": "Run the numbers before the opinion: expected value, break-even, how much the sample can tell, and the one variable that flips the decision. By Lex from SigmaStudioz.",
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "author": {
+    "name": "Lex from SigmaStudioz"
+  },
+  "displayName": "What If the Odds-Maker Built This",
+  "publisher": "SigmaStudioz",
+  "keywords": [
+    "expected-value",
+    "break-even",
+    "decision-analysis",
+    "statistics",
+    "base-rates",
+    "sensitivity-analysis",
+    "build-vs-buy"
+  ],
+  "logo": "assets/icon.svg",
+  "category": "Developer Tools"
+}

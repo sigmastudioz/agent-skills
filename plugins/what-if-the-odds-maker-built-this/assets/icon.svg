@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="What If the Odds-Maker Built This by Lex from SigmaStudioz">
+  <rect width="256" height="256" rx="44" fill="#13241d"/>
+  <path d="M36 200H220" stroke="#3f6b58" stroke-width="6" stroke-linecap="round"/>
+  <path d="M36 196C76 196 92 72 128 72s52 124 92 124" fill="none" stroke="#9fe0c0" stroke-width="9" stroke-linecap="round"/>
+  <path d="M150 52V212" stroke="#f2c14e" stroke-width="8" stroke-linecap="round" stroke-dasharray="14 12"/>
+  <circle cx="150" cy="92" r="11" fill="#f2c14e"/>
+</svg>

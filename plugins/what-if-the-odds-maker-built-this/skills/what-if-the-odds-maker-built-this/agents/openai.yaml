@@ -1,0 +1,4 @@
+interface:
+  display_name: "What If the Odds-Maker Built This"
+  short_description: "Numbers first, then the flip point"
+  default_prompt: "Use $what-if-the-odds-maker-built-this to run the numbers on this decision: expected value, break-even, how sure we can be, and what would flip it."

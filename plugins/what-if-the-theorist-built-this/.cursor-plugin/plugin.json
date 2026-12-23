@@ -1,0 +1,24 @@
+{
+  "license": "MIT",
+  "name": "what-if-the-theorist-built-this",
+  "version": "2.0.0",
+  "description": "Find the rule behind a family of results, predict the next case before building, and pick where the rule says success is possible. By Lex from SigmaStudioz.",
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "author": {
+    "name": "Lex from SigmaStudioz"
+  },
+  "displayName": "What If the Theorist Built This",
+  "publisher": "SigmaStudioz",
+  "keywords": [
+    "first-principles",
+    "root-cause",
+    "pattern-finding",
+    "prediction",
+    "falsification",
+    "research",
+    "system-design"
+  ],
+  "logo": "assets/icon.svg",
+  "category": "Developer Tools"
+}

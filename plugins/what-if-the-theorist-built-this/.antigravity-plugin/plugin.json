@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "what-if-the-theorist-built-this",
+  "version": "2.0.0",
+  "description": "Find the rule behind a family of results, predict the next case before building, and pick where the rule says success is possible. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "license": "MIT",
+  "displayName": "What If the Theorist Built This",
+  "logo": "./assets/icon.svg",
+  "suggestedPrompts": [
+    "Have the Theorist find the rule behind these results and predict the next case."
+  ],
+  "keywords": []
+}

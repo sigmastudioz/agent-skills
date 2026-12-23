@@ -1,0 +1,4 @@
+interface:
+  display_name: "What If the Detective Built This"
+  short_description: "Investigate first, check every party, hold the line"
+  default_prompt: "Use $what-if-the-detective-built-this to have the Detective take a look: the verdict first, what happened rebuilt from the records, the missed clue and what is not yet shown, one check per party against a record it does not control, the plain fix over the black box, one prepared check per known threat, the standing rules held, and one next step."

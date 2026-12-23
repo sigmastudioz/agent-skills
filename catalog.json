@@ -107,6 +107,94 @@
       "name": "tutor-modes",
       "path": "./plugins/tutor-modes",
       "category": "Productivity"
+    },
+    {
+      "name": "what-if-the-inventor-built-this",
+      "path": "./plugins/what-if-the-inventor-built-this",
+      "category": "Developer Tools",
+      "antigravityPrompts": [
+        "Have the Inventor propose and test a better mechanism for this constraint."
+      ]
+    },
+    {
+      "name": "what-if-the-theorist-built-this",
+      "path": "./plugins/what-if-the-theorist-built-this",
+      "category": "Productivity",
+      "antigravityPrompts": [
+        "Have the Theorist find the rule behind these results and predict the next case."
+      ]
+    },
+    {
+      "name": "what-if-the-odds-maker-built-this",
+      "path": "./plugins/what-if-the-odds-maker-built-this",
+      "category": "Productivity",
+      "antigravityPrompts": [
+        "Have the Odds-Maker run the numbers and name what would flip this decision."
+      ]
+    },
+    {
+      "name": "what-if-the-scaler-built-this",
+      "path": "./plugins/what-if-the-scaler-built-this",
+      "category": "Productivity",
+      "antigravityPrompts": [
+        "Have the Scaler find the smallest real test and the size where this breaks."
+      ]
+    },
+    {
+      "name": "what-if-the-stress-tester-built-this",
+      "path": "./plugins/what-if-the-stress-tester-built-this",
+      "category": "Productivity",
+      "antigravityPrompts": [
+        "Have the Stress-Tester run the worst realistic day through this plan."
+      ]
+    },
+    {
+      "name": "what-if-the-steward-built-this",
+      "path": "./plugins/what-if-the-steward-built-this",
+      "category": "Productivity",
+      "antigravityPrompts": [
+        "Have the Steward review what this plan protects and who it depends on."
+      ]
+    },
+    {
+      "name": "what-if-the-refiner-built-this",
+      "path": "./plugins/what-if-the-refiner-built-this",
+      "category": "Productivity",
+      "antigravityPrompts": [
+        "Have the Refiner make this working process quicker and harder to get wrong."
+      ]
+    },
+    {
+      "name": "what-if-the-detective-built-this",
+      "path": "./plugins/what-if-the-detective-built-this",
+      "category": "Productivity",
+      "antigravityPrompts": [
+        "Have the Detective work out what actually happened from these records."
+      ]
+    },
+    {
+      "name": "what-if-the-tactician-built-this",
+      "path": "./plugins/what-if-the-tactician-built-this",
+      "category": "Productivity",
+      "antigravityPrompts": [
+        "Have the Tactician play each option forward, including how the other side responds."
+      ]
+    },
+    {
+      "name": "what-if-the-lookout-built-this",
+      "path": "./plugins/what-if-the-lookout-built-this",
+      "category": "Productivity",
+      "antigravityPrompts": [
+        "Have the Lookout find the early-warning signal and the cheapest useful first version."
+      ]
+    },
+    {
+      "name": "genius-council",
+      "path": "./plugins/genius-council",
+      "category": "Productivity",
+      "antigravityPrompts": [
+        "Put this decision to the Genius Council and end with one call."
+      ]
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "license": "MIT",
+  "name": "what-if-the-refiner-built-this",
+  "version": "2.0.0",
+  "description": "Make something that already works quicker, clearer and harder to get wrong for the person who uses it, and give a plain-verdict review when asked to have the Refiner take a look: the clunky path priced in your own numbers against the better option, fewer steps with a sensible default and clear feedback, each old check kept or dropped on its record, scattered tools folded into one, and a short trial with the real user. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "What If: the Refiner",
+    "shortDescription": "Polish what already works",
+    "longDescription": "For teams whose process already works but is slow, spread across several tools or full of old checks nobody can explain: a 9-step order ticket next to the broker's bracket templates, refunds copied across three tools, backtests run by request through seven scripts and slides, or a clinic front desk retyping paper forms and phoning every patient. Most requests are reviews (\"have the Refiner take a look\"), answered verdict first. The skill prices today's path in the user's own minutes and errors against the better option the material names (a demo figure stays a claim until timed), designs for the person who does it most (which steps go, a default from a record instead of the last value typed, a hard block on the known error, what they see when it worked or failed), keeps or drops each old check, limit or habit on its own record, folds the scattered tools into the one where the work happens with that system confirming it, and ends with a short trial by the named person beside the old way, its measures and a rule for dropping what does not help. Every number is supplied or computed with the arithmetic shown. No external service is required.",
+    "developerName": "Lex from SigmaStudioz",
+    "websiteURL": "https://github.com/sigmastudioz",
+    "supportURL": "https://github.com/sigmastudioz/agent-skills/issues",
+    "privacyPolicyURL": "https://github.com/sigmastudioz/agent-skills/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/sigmastudioz/agent-skills/blob/main/LICENSE",
+    "category": "Developer Tools",
+    "capabilities": [],
+    "logo": "./assets/icon.svg",
+    "composerIcon": "./assets/icon.svg"
+  }
+}

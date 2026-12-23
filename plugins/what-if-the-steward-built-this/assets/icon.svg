@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="What If the Steward Built This by Lex from SigmaStudioz">
+  <rect width="256" height="256" rx="44" fill="#141420"/>
+  <path d="M128 40L200 72V128C200 170 170 204 128 218C86 204 56 170 56 128V72Z" fill="none" stroke="#9b8cf2" stroke-width="8" stroke-linejoin="round"/>
+  <rect x="104" y="112" width="48" height="40" rx="6" fill="none" stroke="#e6e2f7" stroke-width="6"/>
+  <path d="M112 112V100C112 91 119 84 128 84C137 84 144 91 144 100V112" fill="none" stroke="#e6e2f7" stroke-width="6" stroke-linecap="round"/>
+  <path d="M76 186H112M144 186H180" stroke="#5fc4a8" stroke-width="6" stroke-linecap="round"/>
+</svg>

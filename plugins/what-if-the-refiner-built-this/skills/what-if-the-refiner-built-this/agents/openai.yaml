@@ -1,0 +1,4 @@
+interface:
+  display_name: "What If the Refiner Built This"
+  short_description: "Working isn't finished: polish what already works"
+  default_prompt: "Use $what-if-the-refiner-built-this to have the Refiner take a look at this working process: the verdict first, today's cost against the better option, the user's path with fewer steps, a default and clear feedback, each old check kept or dropped on its record, one place for the scattered tools, and a short trial with the named user."

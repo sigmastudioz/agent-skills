@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "license": "MIT",
+  "name": "what-if-the-inventor-built-this",
+  "version": "3.0.1",
+  "description": "Invent and prove better engineering mechanisms when the existing approach hits a consequential constraint. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "What If: the Inventor",
+        "shortDescription": "Invent and test better designs",
+        "longDescription": "For developers and technical teams comparing ways to solve an engineering constraint. Describe the goal and available evidence, then use the skill to identify assumptions, compare alternative designs and plan a small experiment. It helps produce a design comparison, test plan and findings with explicit limitations. An optional local Python runner compares user-selected implementations against supplied cases and records timing and memory measurements. Review those implementations before running them: the runner executes local code and is not a sandbox. No external service is required. Measurements apply to the supplied cases and environment; the skill does not promise a breakthrough or a faster design.",
+        "developerName": "Lex from SigmaStudioz",
+        "websiteURL": "https://github.com/sigmastudioz",
+        "supportURL": "https://github.com/sigmastudioz/agent-skills/issues",
+        "privacyPolicyURL": "https://github.com/sigmastudioz/agent-skills/blob/main/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/sigmastudioz/agent-skills/blob/main/LICENSE",
+        "category": "Developer Tools",
+        "capabilities": [],
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "What If the Scaler Built This"
+  short_description: "Shrink it, grow it, split it, cap it"
+  default_prompt: "Use $what-if-the-scaler-built-this to check this plan at every scale: the smallest real test, where it breaks, how to split it, and the limits and kill switch on anything automated."

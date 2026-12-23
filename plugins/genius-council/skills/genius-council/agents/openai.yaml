@@ -1,0 +1,4 @@
+interface:
+  display_name: "Genius Council"
+  short_description: "Seat the right minds, keep a dissent, make one call"
+  default_prompt: "Use $genius-council to put this decision to the Genius Council: the verdict first, the seated members and why, one member arguing the other side, where they disagree and what settles it, and one call with its first step and a tripwire."
