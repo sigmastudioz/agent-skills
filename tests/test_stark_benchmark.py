@@ -25,7 +25,7 @@ class PilotChecks(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / "pilot"
             manifest = pilot.prepare(output, ["grok-test", "fable-test"])
-            payload, _ = pilot.runtime_payload(pilot.PLUGIN_ROOT / "skills/what-if-tony-stark-built-this")
+            payload, _ = pilot.runtime_payload(pilot.PLUGIN_ROOT / "skills/what-if-the-inventor-built-this")
             self.assertEqual(len(manifest["jobs"]), 16)
             for model in ("grok-test", "fable-test"):
                 for task in ("inventory", "sorting", "offline-design", "replan"):

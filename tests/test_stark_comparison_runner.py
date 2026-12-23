@@ -17,9 +17,9 @@ ROOT = Path(__file__).resolve().parents[1]
 SKILL = (
     ROOT
     / "plugins"
-    / "what-if-tony-stark-built-this"
+    / "what-if-the-inventor-built-this"
     / "skills"
-    / "what-if-tony-stark-built-this"
+    / "what-if-the-inventor-built-this"
 )
 SCRIPTS = SKILL / "scripts"
 COMPARE = SCRIPTS / "compare_designs.py"
@@ -563,7 +563,7 @@ class ComparisonRunnerIntegrationTests(unittest.TestCase):
         out=self.dir/'concurrent.json';out.write_text('other writer')
         with self.assertRaises(FileExistsError):COMPARE_MOD._write_report(out,{'ours':True})
         self.assertEqual(out.read_text(),'other writer')
-        self.assertEqual(list(self.dir.glob('.stark-report-*.tmp')),[])
+        self.assertEqual(list(self.dir.glob('.inventor-report-*.tmp')),[])
 
     def test_invalid_numeric_configuration_fails_validation(self):
         (self.dir/'base.py').write_text('def run(payload):return payload\n')

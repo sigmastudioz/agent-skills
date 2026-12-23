@@ -8,7 +8,7 @@ import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-PLUGIN = ROOT / 'plugins/what-if-tony-stark-built-this'
+PLUGIN = ROOT / 'plugins/what-if-the-inventor-built-this'
 
 
 class InstalledRunner(unittest.TestCase):
@@ -17,7 +17,7 @@ class InstalledRunner(unittest.TestCase):
             installed = Path(directory) / 'plugin'
             shutil.copytree(PLUGIN, installed)
             self.assertFalse((installed / 'evaluation').exists())
-            skill = installed / 'skills/what-if-tony-stark-built-this'
+            skill = installed / 'skills/what-if-the-inventor-built-this'
             report = Path(directory) / 'report.json'
             result = subprocess.run(
                 [sys.executable, '-I', str(skill / 'scripts/compare_designs.py'),

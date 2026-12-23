@@ -23,6 +23,7 @@ def default_roots(home: Optional[Path] = None) -> List[Path]:
         home / ".claude" / "skills",
         home / ".agents" / "skills",
         home / ".claude" / "plugins",
+        home / ".codex" / "skills",
     ]
     return [p for p in candidates if p.exists()]
 
@@ -358,7 +359,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
         "--roots",
         nargs="*",
         default=None,
-        help="Skill roots to walk (default: ~/.claude/skills, ~/.agents/skills, ~/.claude/plugins if present)",
+        help="Skill roots to walk (default: ~/.claude/skills, ~/.agents/skills, ~/.claude/plugins, ~/.codex/skills if present)",
     )
     parser.add_argument("--json", dest="json_out", default=None, help="Write full report JSON to this path")
     parser.add_argument("--top", type=int, default=30, help="Rows in the text table (default 30)")

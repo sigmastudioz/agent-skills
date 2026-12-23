@@ -178,13 +178,27 @@ Engineering Spikes1.0.0 is a separate instruction skill for timeboxed investigat
 Confluence-oriented documents. Its repository release is separate from official marketplace review.
 No Confluence account, terms acceptance or external publication is implied by installation.
 
+## What If Tony Stark Built This retired — December 23
+
+Removed from the catalogs and source tree at the owner's request. What If the Inventor Built This 3.0.1 carries the
+same method and comparison runner. Earlier tags, release assets and evaluation records are preserved. Existing
+native submissions or drafts under the old name need to be withdrawn or replaced by the publisher.
+
+## Harness Hygiene 1.2.1 and Delegating to Agents 1.2.3 — December 23
+
+Harness Hygiene's default audit also covers `~/.codex/skills`. Delegating to Agents sends terminal agents a brief
+file instead of one long line. Both were requested by the owner and built from `main`; other held plugins stay
+outside this release. Publish one plugin ZIP and SHA-256 each on tags `harness-hygiene-v1.2.1` and
+`delegating-to-agents-v1.2.3` from the merge commit.
+
 ## Genius Council 2.0.0 and its ten seats — December 23
 
 First public release of Genius Council and the ten role-named skills behind its seats, requested by the owner on
 December 23 and built from `main` (not from the local held-plugins branch): Inventor 3.0.1, Theorist 2.0.0,
 Odds-Maker 2.0.2, Scaler 2.0.0, Stress-Tester 2.0.1, Steward 2.0.1, Refiner 2.0.0, Detective 2.0.1, Tactician 2.0.1
 and Lookout 2.0.0. The Inventor carries the method of What If Tony Stark Built This 2.4.0 under a role name; the
-existing plugin stays listed until the owner retires it. The evaluation archive and held plugins stay outside this
+existing
+plugin was retired later the same day (see above). The evaluation archive and held plugins stay outside this
 release. Publish one plugin ZIP and SHA-256 per plugin on tags `<plugin>-v<version>` from the merge commit
 (`git archive <merge>:plugins/<plugin>`). None of the eleven has a native directory submission or review receipt.
 

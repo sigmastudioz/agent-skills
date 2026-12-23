@@ -40,7 +40,7 @@ folders and configs directly, and label token figures as estimates.
 ## Steps
 
 1. **Audit** — run `scripts/audit_harness.py` (optional `--roots`, `--top N`, `--json OUT`).
-   Defaults cover `~/.claude/skills`, `~/.agents/skills`, and `~/.claude/plugins` when present.
+   Defaults cover `~/.claude/skills`, `~/.agents/skills`, `~/.claude/plugins`, and `~/.codex/skills` when present.
 2. **Read the table** — largest descriptions, duplicate / near-duplicate names or descriptions,
    skills with no description, and plugins enabled globally but used by one project.
 3. **Propose a keep-list** — from the project's files (AGENTS.md, CLAUDE.md, skill pointers,
