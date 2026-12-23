@@ -1,14 +1,17 @@
 # Privacy policy and data handling
 
-Last updated: November 28, 2026. Publisher: Lex from SigmaStudioz.
+Last updated: December 23, 2026. Publisher: Lex from SigmaStudioz.
 
-This policy covers the twelve plugins currently distributed in this repository:
+This policy covers the plugins currently distributed in this repository:
 Principal Driven Domain Design (domain-driven-design), SigmaStudioz Visualizer (visualizer),
 SigmaStudioz Video Analysis (video-analysis), Engineering Spikes (engineering-spikes),
 UI Foundation Reuse (ui-foundation-reuse), Does It Make Sense? (does-it-make-sense),
-What If Tony Stark Built This (what-if-tony-stark-built-this), Returncraft (app-retention),
+Returncraft (app-retention),
 Delegating to Agents (delegating-to-agents), Senior Digital Skills Class (senior-digital-skills),
-Slipstream (slipstream) and Follow-Through (follow-through).
+Slipstream (slipstream), Follow-Through (follow-through), Harness Hygiene (harness-hygiene),
+Tutor Modes (tutor-modes), Genius Council (genius-council) and its ten seats: What If the Inventor,
+Theorist, Odds-Maker, Scaler, Stress-Tester, Steward, Refiner, Detective, Tactician and Lookout
+Built This (what-if-the-<seat>-built-this).
 
 ## Shared behavior and user control
 
@@ -80,9 +83,15 @@ them to the user's settings only when run, after a dry run, and `--undo` removes
 hint reads only the current prompt and the local catalog. The Cursor helper parses a CSV the user
 exported from their own Cursor account. No publisher service, account or network access is used.
 
-## What If Tony Stark Built This
+## Genius Council and its seats
 
-The guidance can use project requirements, source code, test cases and experiment results that
+Genius Council and nine of its ten seats are instructions only, with no executable helper. They use
+the facts, files and figures the user supplies or authorizes the host agent to read. The publisher
+receives none of it. The Inventor also includes the local comparison runner described next.
+
+## What If the Inventor Built This
+
+This section also covers earlier releases named What If Tony Stark Built This. The guidance can use project requirements, source code, test cases and experiment results that
 the user authorizes the host agent to access. Its optional Python comparison runner reads a
 local experiment manifest, selected implementation modules and JSON input cases. It starts
 local Python processes and writes measurement/error reports in the selected output location.
@@ -129,6 +138,18 @@ and print reminders to the host. The tool does not make network requests or send
 to the publisher. A host agent can still process a reminder or task content under the host's own
 privacy settings. Task files can contain confidential project information; choose titles and
 evidence accordingly and control access to the storage location.
+
+## Harness Hygiene
+
+The local audit script reads installed skill and plugin folders and MCP server names from local
+agent settings, then prints a report or writes it to a file the user names. It does not print secret
+values. On request, skill mining has the host agent read local session transcripts; the results stay
+on the user's machine. Settings change only with the owner's approval. No publisher service is used.
+
+## Tutor Modes
+
+Instructions and a local table of teaching styles only. It has no executable helper, learner account
+or publisher collection service.
 
 ## Storage, deletion and privacy questions
 

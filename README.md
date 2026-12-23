@@ -91,10 +91,10 @@ await reviewer activation. Cursor, Codex and Antigravity publication is not yet 
 | [Does It Make Sense?](plugins/does-it-make-sense/README.md) | Trace an actual build back to its end goal and recommend bounded, evidence-backed refinements | 1.0.3 |
 | [Returncraft](plugins/app-retention/README.md) | Fair onboarding, return habits, ranking, upgrade timing and measured retention experiments | 1.2.2 |
 | [Senior Digital Skills Class](plugins/senior-digital-skills/README.md) | Plan, fund, run and measure a hands-on phone-skills class for older adults, with learner-safety boundaries | 1.0.0 |
-| [Delegating to Agents](plugins/delegating-to-agents/README.md) | Hand work to Codex, Cursor, Pi or other agent CLIs with a full brief, isolation, watchable progress and results reported back | 1.2.2 |
+| [Delegating to Agents](plugins/delegating-to-agents/README.md) | Hand work to Codex, Cursor, Pi or other agent CLIs with a full brief, isolation, watchable progress and results reported back | 1.2.3 |
 | [Slipstream](plugins/slipstream/README.md) | Cut AI coding token spend by shrinking per-call context, with measured before/after evidence and every skill still reachable | 1.1.2 |
 | [Follow-Through](plugins/follow-through/README.md) | Stop agents losing unfinished work: a task tree on disk that survives pivots and compaction, with evidence-gated closing and opt-in hooks | 1.1.0 |
-| [Harness Hygiene](plugins/harness-hygiene/README.md) | Audit skill/plugin/MCP context cost; propose a per-project keep-list; vet new skill packs; check deny rules for actions that cannot be undone; mine session history for skill candidates | 1.2.0 |
+| [Harness Hygiene](plugins/harness-hygiene/README.md) | Audit skill/plugin/MCP context cost; propose a per-project keep-list; vet new skill packs; check deny rules for actions that cannot be undone; mine session history for skill candidates | 1.2.1 |
 | [Tutor Modes](plugins/tutor-modes/README.md) | Nine teaching styles for learning, review and quizzing with a versioned mode table | 1.0.0 |
 
 ### Decisions and problem-solving
@@ -116,8 +116,8 @@ Genius Council works on its own; each seat is also a separate plugin with a full
 | [What If the Lookout Built This](plugins/what-if-the-lookout-built-this/README.md) | Spot a problem before it reaches a limit and ship a low-cost fix to one person first | 2.0.0 |
 
 Install the council with `npx skills add sigmastudioz/agent-skills --skill genius-council`, or one seat with, for
-example, `npx skills add sigmastudioz/agent-skills --skill what-if-the-detective-built-this`. The Inventor carries the
-same method as What If Tony Stark Built This under a role name; install one of the two.
+example, `npx skills add sigmastudioz/agent-skills --skill what-if-the-detective-built-this`. The Inventor
+replaces What If Tony Stark Built This, which is retired; earlier releases of it stay downloadable.
 
 ### Visual creation and analysis
 
@@ -126,7 +126,6 @@ same method as What If Tony Stark Built This under a role name; install one of t
 | [SigmaStudioz Visualizer](plugins/visualizer/README.md) | React Three Fiber scenes, interactive visuals, simulations and visualization videos | 1.14.3 |
 | [SigmaStudioz Video Analysis](plugins/video-analysis/README.md) | Timestamped visual/audio evidence, adaptive frame inspection and transcript correlation | 1.1.2 |
 | [UI Foundation Reuse](plugins/ui-foundation-reuse/README.md) | Bundled React effects, lifecycle and scene helpers with local runtime staging | 1.8.1 |
-| [What If Tony Stark Built This](plugins/what-if-tony-stark-built-this/README.md) | Engineering invention and a local correctness, timing and allocation comparison runner | 2.4.0 |
 
 Install the outcome-review skill with `npx skills add sigmastudioz/agent-skills --skill does-it-make-sense`.
 
@@ -136,9 +135,9 @@ Install Follow-Through with `npx skills add sigmastudioz/agent-skills --skill fo
 
 Install UI Foundation Reuse with `npx skills add sigmastudioz/agent-skills --skill ui-foundation-reuse`.
 
-Install Tony Stark with `npx skills add sigmastudioz/agent-skills --skill what-if-tony-stark-built-this`
+Install the Inventor with `npx skills add sigmastudioz/agent-skills --skill what-if-the-inventor-built-this`
 or Returncraft with `npx skills add sigmastudioz/agent-skills --skill app-retention`.
-Tony Stark's optional comparison runner requires Python 3.10+ and inspected, authorized local code.
+The Inventor's optional comparison runner requires Python 3.10+ and inspected, authorized local code.
 Install the Senior Digital Skills Class with `npx skills add sigmastudioz/agent-skills --skill senior-digital-skills`; it is guidance only.
 Returncraft is guidance only. Official directory review and activation are separate.
 

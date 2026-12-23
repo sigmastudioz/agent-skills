@@ -117,6 +117,18 @@ class HarnessHygieneAudit(unittest.TestCase):
         self.assertEqual(report["mcp"]["count"], 1)
         self.assertEqual(report["mcp"]["names"], ["fake-mcp"])
 
+    def test_default_roots_include_codex_and_count_shared_skill_once(self):
+        shared = write_skill(self.home / ".claude/skills/shared", "shared", "Shared instructions")
+        codex = self.home / ".codex/skills"
+        write_skill(codex / "codex-only", "codex-only", "Codex instructions")
+        (codex / "shared").symlink_to(shared.parent, target_is_directory=True)
+        out = self.home / "audit.json"
+        with patch.object(sys, "stdout", io.StringIO()):
+            self.assertEqual(audit.main(["--home", str(self.home), "--json", str(out)]), 0)
+        report = json.loads(out.read_text())
+        self.assertCountEqual([s["name"] for s in report["skills"]], ["shared", "codex-only"])
+        self.assertEqual(report["totals"]["skills"], 2)
+
     def test_no_secrets_printed_from_claude_json(self):
         buf = io.StringIO()
         with patch.object(sys, "stdout", buf):

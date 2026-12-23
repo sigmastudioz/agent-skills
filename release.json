@@ -174,40 +174,6 @@
         "skills/does-it-make-sense/tests/baseline-refund-scope-authority.md": "1e5de8110a0beb5c518e44b0935e0c03ecb552945524155b741363ed998a137c"
       }
     },
-    "what-if-tony-stark-built-this": {
-      "version": "2.4.0",
-      "files": {
-        ".antigravity-plugin/plugin.json": "4d9b44a5fe3ac9399a398d12eeb7cde54b1ae2ee89ec83b33b187574d4a23dfb",
-        ".claude-plugin/plugin.json": "87405993f4f1bb5379c970c689e1cb2aa28f903e5ed3eaf3298b8e990469d8f4",
-        ".codex-plugin/plugin.json": "80fd711b458b71c57d74baec7bf2cf1a938a463a7c369ee5930882aba0dac08a",
-        ".cursor-plugin/plugin.json": "d2f08fb84ddd1ccd5164bd364b084753ed027da1771d8965b93adc76886bfa8a",
-        "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
-        "README.md": "a8e423551a1d57014141c857e5bb549a651ff2a4d3e2081f124e76b3b696a8cc",
-        "assets/icon.svg": "79b54fb10b8e4635e76262a12fedb71e437f2759cd0aa845047db7e96c6e45f0",
-        "plugin.json": "94fd35e51a8404ad072460d542a4681941c11961ce9f70717e54db449674c1bb",
-        "skills/what-if-tony-stark-built-this/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
-        "skills/what-if-tony-stark-built-this/SKILL.md": "3a7eacce09e996a30ddee40fec0118f36fbbd5f000a7d01c6d77c8bf5c5a16e5",
-        "skills/what-if-tony-stark-built-this/agents/openai.yaml": "320412290c2844f249784c0101ec7ca290f8e395f45d003272918c6700aee2c6",
-        "skills/what-if-tony-stark-built-this/assets/comparison-example/README.md": "6f2b2ebb22e6dea415c2320bc31df70f14351392a386a02ce62fe6a0617f0bca",
-        "skills/what-if-tony-stark-built-this/assets/comparison-example/base.py": "26497d8d0ac349b099369db72a5c10a66aef67e13d9b4396457f13120458b302",
-        "skills/what-if-tony-stark-built-this/assets/comparison-example/candidate.py": "8b2a3519baedf8ce795f1b05bc3e9e7892d94a3ebb25f18caa2f233a0bf5f5a6",
-        "skills/what-if-tony-stark-built-this/assets/comparison-example/experiment.json": "dd9e503c580e0cd87822bcedeb9ba82a36cb18ed33ed532fc2e0d285baa276dd",
-        "skills/what-if-tony-stark-built-this/assets/experiment-packet.template.md": "972e1519f25f1f11f2a8af298c3a10f5d4d55f79bd1feb7ce0d92fdefbea9a49",
-        "skills/what-if-tony-stark-built-this/references/adaptive-decisions.md": "13549d61bf369f1895595bfa29e93efeff2277147cc701bdcc3949df7564ab75",
-        "skills/what-if-tony-stark-built-this/references/backtest-evidence-traps.md": "a81bc9e0f282320b0a7f3d2bcc8fdaa0f44a46f6ca8088016b02fcf190ae5524",
-        "skills/what-if-tony-stark-built-this/references/coding-loop.md": "a95915f81c38d8eca2b87efdc3dd7a7dc2d010376ba827a6067d6fdda2a36ced",
-        "skills/what-if-tony-stark-built-this/references/comparison-runner.md": "f0e0d35f77e22da627cc042a92cfb7dd4cbd31d5f4bc2b2eff14dd1dd6e38ed0",
-        "skills/what-if-tony-stark-built-this/references/counterexamples-and-experiments.md": "cd833bb141de1e286a8ae0a2f3ed8502501b3d2aadb738afcf7a01e935bf985d",
-        "skills/what-if-tony-stark-built-this/references/experiment-registration-checks.md": "eb61b05f815362567bdc3c8149f9a60e459260dd08b82cf9db36300b602c9fc2",
-        "skills/what-if-tony-stark-built-this/references/invention-methods.md": "d88118b93499f357584ca20c87b2e7009ddf57db6f1cc8a9eb2acb100edb70fc",
-        "skills/what-if-tony-stark-built-this/references/repair-and-delivery.md": "2666479f96fcce0af1e5d6f8c928710f68f256bbc740fb198a56fa3cd9dc27d1",
-        "skills/what-if-tony-stark-built-this/references/system-model-and-evidence.md": "773963735c75cb5806c06829b764440c9049e84f8ae0259e618b9c4faa84839e",
-        "skills/what-if-tony-stark-built-this/references/tech-entry-points.md": "daef95971fdd6a8ca498aac8399fd2e6710f4fe2eff7cf28ef5dd9e4fe35cbd7",
-        "skills/what-if-tony-stark-built-this/scripts/compare_designs.py": "f36cff1bdde7d6e2f1985662c87e99d50d129765e4c7c7489a41b5d2d84cb20e",
-        "skills/what-if-tony-stark-built-this/scripts/variant_worker.py": "d0d0fe28798451771d21bb0269a5e69f5e043e727a5879eeb3ae5dc74224e1d6",
-        "skills/what-if-tony-stark-built-this/tests/README.md": "c02a8a55bb31b2e17f087fe886710b9951f2519e773e5c62100adb1f031ae7f4"
-      }
-    },
     "app-retention": {
       "version": "1.2.2",
       "files": {
@@ -227,18 +193,18 @@
       }
     },
     "delegating-to-agents": {
-      "version": "1.2.2",
+      "version": "1.2.3",
       "files": {
-        ".antigravity-plugin/plugin.json": "42d126fa44dd2a43c318bcbe0da7ffac90d3cc29a2ac6751de297ba777387213",
-        ".claude-plugin/plugin.json": "4422849e971b343a8d6c6ae5ee7d9ffdcaf09ee2f0c05d4031e273886cd22d6b",
-        ".codex-plugin/plugin.json": "5bbc685adbcd99ec31f4ded2d311eb85b67ce2eab3ca33224e69b6bd2f8df38a",
-        ".cursor-plugin/plugin.json": "7487860b4352a7fa06ad85f77e879264b5d12786bd96415fd7feffad5ef537a0",
+        ".antigravity-plugin/plugin.json": "d638e64262f76c9490ffc6fce88866d6df23650c81542e36ef1aff1314807b9a",
+        ".claude-plugin/plugin.json": "4fbb57417aa12fa5f615aa332ac3c6034510aa1abc653e03626315fd4e66c223",
+        ".codex-plugin/plugin.json": "efacca433527ee39f0794a91ca52bc75bf28b8b17bc8a05d0af4d8893a8a4c30",
+        ".cursor-plugin/plugin.json": "d10de111b4ea47bee42b6a440289bc36f13d9ad6d43a6b461658534fff883b69",
         "LICENSE": "857dcf318e3b2f4fa93af6cbaf93ce8b6c4245f44ffd811bb08381286dfbcf45",
-        "README.md": "614494683ccfd1e00b00c4e5f5097c1f0779e27a9ab847aea1cccb9f0cfc0aa9",
+        "README.md": "8b9bca068a46340488520598c7cd5e9c72a0f7ce10bb6fbc38c9b08c617cb6c9",
         "assets/icon.svg": "f1f048326ec85150e54e05c2a719bd066739701469667b698f7a7c1fe951ffda",
-        "plugin.json": "d4f2b15488ccd3051be4d9f4986a80366a8d45ec3c012bd7f61919b321080629",
+        "plugin.json": "20044b74ad6b68598b1aa8dd476e8a12c4fd37e2ddcecd2bc94522b1314b562f",
         "skills/delegating-to-agents/LICENSE": "857dcf318e3b2f4fa93af6cbaf93ce8b6c4245f44ffd811bb08381286dfbcf45",
-        "skills/delegating-to-agents/SKILL.md": "40330896280e62519f3d34155502d738014b4b7a65876f87b51cfcc1d251e931",
+        "skills/delegating-to-agents/SKILL.md": "d84bf467725f3ba7cd13bbec8cc774f529f96271af3f1fcf34aaaf8c8553b760",
         "skills/delegating-to-agents/agents/openai.yaml": "1ec61aa658cac7c22b43a509e076cb4975c3fa11aaa0176b7b8d3da58654d890",
         "skills/delegating-to-agents/references/handoff-contract.md": "7d230df396025818b9892c66c0eaf7922594d8af10903e1e9668720ea08f2b4a",
         "skills/delegating-to-agents/references/watching-workers.md": "b3f5e79dc5bea9011c1ee0b75aab8980286dc018e1078bf81791aeb6d7866818"
@@ -324,24 +290,24 @@
       }
     },
     "harness-hygiene": {
-      "version": "1.2.0",
+      "version": "1.2.1",
       "files": {
-        ".antigravity-plugin/plugin.json": "e806837f24ba718146cd3173827ab1e9de2d5704b5f57c3c593b8f2f9f1e8cb3",
-        ".claude-plugin/plugin.json": "6694f7eea9a7096255d07ae2fc5fd5cc19e1b695b24e6d81835a587ce343f645",
-        ".codex-plugin/plugin.json": "699dfe5f5bf135660894eeabf8b6525423029ab2eb931251f3c724e2c34a5d4a",
-        ".cursor-plugin/plugin.json": "b9ee710295a9cabf80fa51cff4e9eadb195ef9ddb9e94321d2c30d7c4013c391",
+        ".antigravity-plugin/plugin.json": "3c77d25285a72d401395c3474f70585d3ed769a489151e7eac796e7092027636",
+        ".claude-plugin/plugin.json": "f104766e501c71d3bf029b7e2ccedf522a03f7763dadd981f069b5c59bd52490",
+        ".codex-plugin/plugin.json": "6c5dc35d58189f749dafb1cee5622fbd133439dce45296a62358d7a87165250a",
+        ".cursor-plugin/plugin.json": "0d4b035485c4a9d94e53bebebb19c9c7d7f955188bad4eac1aa3e4f2401adea4",
         "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
-        "README.md": "9e227105693d77f80129d72028b9a40f95d8077af38a0ee268edf9c305186f84",
+        "README.md": "1e86e4deb70b80d31dc462c606775932d30aa505246310eff082f910794a2d0d",
         "assets/icon.svg": "ed0209e01869b11391608b0068aae524bd2f1c1c2b5955dd624dd7ff7762a5fb",
-        "plugin.json": "d5faa57a80cedcc71dfa8b2aa59d5308a61f72c252e627fc6fe70df61318eace",
+        "plugin.json": "79cd12c6a28989be5cf52d0b4a03184a4cd264ad71ce945a0292d5633d7e6d6d",
         "skills/harness-hygiene/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
-        "skills/harness-hygiene/SKILL.md": "6f3a235d8267a3781a9ca909fb181734f0979d9bdb3674eea65b4edf1d1e54b8",
+        "skills/harness-hygiene/SKILL.md": "3ba6c3abd6eeb0262d463c02b7810da292d50484e7e32a2ae343ab33862518aa",
         "skills/harness-hygiene/agents/openai.yaml": "781ed277c4bb7500b8cae07479e7138c2a753e19fb725be44ce9a1b5d6d40c5e",
         "skills/harness-hygiene/references/evidence.md": "3f2aaafc0d7a8615a43e4be22bb77cd7d74135195541ba5777db535f4a4eb53b",
         "skills/harness-hygiene/references/permission-rules.md": "b4465531feca1ad1017411734402d31d1ff0e38a5110dd1260eab81b4881c1f3",
         "skills/harness-hygiene/references/skill-intake.md": "307f7b3c8fa42d40b31c7d51902e961d919124afc2b7fbfc71b1e76a45d16b23",
         "skills/harness-hygiene/references/skill-mining.md": "636096db45b1cffdc7cb2b34ddd621b4d15c5f0de2320bf378c387c33e41b39f",
-        "skills/harness-hygiene/scripts/audit_harness.py": "4bd979a0ae7f6fd0f70d665b36c60ed1fab9b79be81f59605f5f053540c75f0b"
+        "skills/harness-hygiene/scripts/audit_harness.py": "25f08db0317dec6c6c88d622969f38811d09e950c53921523ba7d0a4c2b3a3bb"
       }
     },
     "tutor-modes": {

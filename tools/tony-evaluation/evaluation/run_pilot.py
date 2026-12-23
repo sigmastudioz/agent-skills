@@ -11,7 +11,7 @@ import time
 import uuid
 
 HERE = Path(__file__).resolve().parent
-SLUG = "what-if-tony-stark-built-this"
+SLUG = "what-if-the-inventor-built-this"
 PLUGIN_ROOT = HERE.parents[2] / "plugins" / SLUG
 COMMON = """Use only the inline synthetic task and supplied instructions. No tools, file reads,
 shell commands, global skill/plugin loading, network research, installs, extra agents or writes.

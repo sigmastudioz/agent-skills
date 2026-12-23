@@ -79,7 +79,7 @@ def prepare(output, models, profile=None):
     model_count = profile.get("model_count", 2)
     if len(models) != model_count or len(set(models)) != model_count:
         raise ValueError("Profile requires " + str(model_count) + " distinct explicit model IDs")
-    guide_paths = profile.get("guides", [shared.PLUGIN_ROOT / "skills/what-if-tony-stark-built-this/references/coding-loop.md"])
+    guide_paths = profile.get("guides", [shared.PLUGIN_ROOT / "skills/what-if-the-inventor-built-this/references/coding-loop.md"])
     guide = b"\n\n".join(path.read_bytes() for path in guide_paths)
     tickets = profile.get("tickets", TICKETS)
     fixtures = profile.get("fixtures", HERE / "tool-fixtures")

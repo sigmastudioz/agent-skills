@@ -56,14 +56,6 @@
       ]
     },
     {
-      "name": "what-if-tony-stark-built-this",
-      "path": "./plugins/what-if-tony-stark-built-this",
-      "category": "Developer Tools",
-      "antigravityPrompts": [
-        "Propose and test a better engineering mechanism for this constraint."
-      ]
-    },
-    {
       "name": "app-retention",
       "path": "./plugins/app-retention",
       "category": "Developer Tools",

@@ -1,6 +1,6 @@
 # Harness Hygiene
 
-By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.2.0.
+By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.2.1.
 
 Audit installed skills, plugins and MCP servers for the context cost they add on every prompt.
 Propose a per-project keep-list and change enablement only with the owner's explicit yes per

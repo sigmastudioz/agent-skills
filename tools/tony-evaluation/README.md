@@ -6,7 +6,7 @@ Their relocation removes development-only workloads from the marketplace package
 It does not change the skill's comparison runner, examples or engineering guidance.
 
 The harnesses resolve the current runtime from
-`plugins/what-if-tony-stark-built-this/skills/what-if-tony-stark-built-this/`.
+`plugins/what-if-the-inventor-built-this/skills/what-if-the-inventor-built-this/`.
 Run collection regressions from the repository root:
 
 ```sh

@@ -40,14 +40,19 @@ Check the user's plans and limits rather than assuming them.
 
 ## Sending prompts to a TUI agent
 
-1. **One line only.** In a TUI, a newline is Enter: a multi-line prompt submits at the first
-   line and the rest arrives as stray follow-ups. Use ". " or "; " between sentences, then one
-   explicit enter. For long instructions, write a file and send `read /abs/task.md and follow it`.
-2. **Plain double quotes, never escaped.** `cmux send --surface surface:N "your prompt"`. The
-   usual bug is emitting `\"`, which breaks bash with `unexpected EOF`. Inside the prompt avoid
-   apostrophes and double quotes ("dont", "wont"); rephrase instead of escaping.
-3. **Exact commands:** `cmux send --surface surface:N`, then `cmux send-key --surface surface:N enter`.
-   There is no `send-surface` or `send-key-surface`.
+Write the exact brief to a private file readable by the worker, using a file-writing tool.
+Preserve quotes, prices, code and newlines. Send one short instruction pointing to its absolute
+path, then one Enter. Pass the instruction as a single argument through the host's argument-list
+API when available. For a POSIX shell, set `brief_path` to the actual file path using a safely
+quoted assignment. With a known surface ID:
+
+```sh
+cmux send --surface "$surface_id" "Read the complete brief at: $brief_path"
+cmux send-key --surface "$surface_id" enter
+```
+
+Check that the worker can open that path from its own workspace. For a remote worker, stage
+the brief on its execution host before sending the pointer.
 
 ## Progress and reporting back
 
