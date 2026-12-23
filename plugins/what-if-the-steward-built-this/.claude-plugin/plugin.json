@@ -1,0 +1,27 @@
+{
+  "license": "MIT",
+  "name": "what-if-the-steward-built-this",
+  "version": "2.0.1",
+  "description": "Build on what only the team has, guard the core and make the work outlive any one person, vendor or copy, and give a plain-verdict review when asked to have the Steward take a look: the asset with its numbers, what stays protected and who may touch it, the team's own past rule, a runbook a second person has performed, and a fallback for every single point of failure. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "displayName": "What If the Steward Built This",
+  "keywords": [
+    "strategy",
+    "stewardship",
+    "vendor-risk",
+    "least-privilege",
+    "bus-factor",
+    "succession",
+    "data-ownership"
+  ],
+  "icon": "./assets/icon.svg",
+  "documentationUrl": "https://github.com/sigmastudioz/agent-skills/blob/main/plugins/what-if-the-steward-built-this/README.md",
+  "privacyPolicyUrl": "https://github.com/sigmastudioz/agent-skills/blob/main/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/sigmastudioz/agent-skills/blob/main/LICENSE",
+  "supportUrl": "https://github.com/sigmastudioz/agent-skills/issues"
+}

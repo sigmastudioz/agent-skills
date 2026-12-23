@@ -1,0 +1,4 @@
+interface:
+  display_name: "What If the Tactician Built This"
+  short_description: "Play the futures forward, commit to the path that wins"
+  default_prompt: "Use $what-if-the-tactician-built-this to have the Tactician take a look: the verdict first, each real option played forward through the other party's likely reply to an end state in our numbers, the narrow path that wins with its sacrifice named, reversible moves first with the risky step rehearsed, the loop changed for any party that will not move, the exact execution and specialist handover, and one next step."

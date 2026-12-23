@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="What If the Refiner Built This by Lex from SigmaStudioz">
+  <rect width="256" height="256" rx="44" fill="#121626"/>
+  <path d="M52 84H96C112 84 118 128 140 128M52 128H140M52 172H96C112 172 118 128 140 128" fill="none" stroke="#8fa3f0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="176" cy="128" r="32" fill="none" stroke="#e4e8fa" stroke-width="8"/>
+  <path d="M162 129L172 139L192 118" fill="none" stroke="#5fc4a8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

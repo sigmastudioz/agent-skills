@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "what-if-the-scaler-built-this",
+  "version": "2.0.0",
+  "description": "Change the scale before committing: the smallest real test, the multiple where it breaks, isolated parts rolled out in waves, and the runaway check on automation that acts alone. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "license": "MIT",
+  "displayName": "What If the Scaler Built This",
+  "logo": "./assets/icon.svg",
+  "suggestedPrompts": [
+    "Have the Scaler find the smallest real test and the size where this breaks."
+  ],
+  "keywords": []
+}

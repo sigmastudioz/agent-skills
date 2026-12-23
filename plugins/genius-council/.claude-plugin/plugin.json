@@ -1,0 +1,27 @@
+{
+  "license": "MIT",
+  "name": "genius-council",
+  "version": "2.0.0",
+  "description": "Put a real decision to ten named problem-solving habits and get one call: only the members whose habit changes the answer are seated, each take is built on the supplied numbers, one member argues the other side, the disagreements come with what would settle them, and the answer ends with one recommendation, its first step and a tripwire. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "displayName": "Genius Council",
+  "keywords": [
+    "decision-making",
+    "advisory-council",
+    "dissent",
+    "trade-offs",
+    "risk-review",
+    "recommendation",
+    "pre-mortem"
+  ],
+  "icon": "./assets/icon.svg",
+  "documentationUrl": "https://github.com/sigmastudioz/agent-skills/blob/main/plugins/genius-council/README.md",
+  "privacyPolicyUrl": "https://github.com/sigmastudioz/agent-skills/blob/main/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/sigmastudioz/agent-skills/blob/main/LICENSE",
+  "supportUrl": "https://github.com/sigmastudioz/agent-skills/issues"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "What If the Theorist Built This"
+  short_description: "Find the rule, predict, then build"
+  default_prompt: "Use $what-if-the-theorist-built-this to gather the related cases, find the rule that explains them, and predict this one before we build it."

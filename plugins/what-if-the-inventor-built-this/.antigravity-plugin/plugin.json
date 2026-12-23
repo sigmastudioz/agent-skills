@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "what-if-the-inventor-built-this",
+  "version": "3.0.1",
+  "description": "Invent and prove better engineering mechanisms when the existing approach hits a consequential constraint. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "license": "MIT",
+  "displayName": "What If the Inventor Built This",
+  "logo": "./assets/icon.svg",
+  "suggestedPrompts": [
+    "Have the Inventor propose and test a better mechanism for this constraint."
+  ],
+  "keywords": []
+}

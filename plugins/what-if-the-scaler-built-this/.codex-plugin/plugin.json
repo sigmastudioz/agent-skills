@@ -1,0 +1,27 @@
+{
+  "license": "MIT",
+  "name": "what-if-the-scaler-built-this",
+  "version": "2.0.0",
+  "description": "Change the scale before committing: the smallest real test, the multiple where it breaks, isolated parts rolled out in waves, and the runaway check on automation that acts alone. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "What If: the Scaler",
+    "shortDescription": "Shrink it, grow it, cap it",
+    "longDescription": "For engineers, operators, traders and marketing teams about to run something at a size it was never tried at: one repo to forty, one account to twelve, a test send to every customer, or a slow job whose proposed fix is bigger hardware. The skill names the smallest real test with its pass condition, computes where the plan breaks at the target and at 100x, splits the work into isolated parts rolled out in gated waves with the shared failure named, and, for automation that acts without a human per action, gives the blast radius, numeric hard limits enforced outside the automation and a kill switch that is fired as a test before growth. Every number is supplied, computed with the arithmetic shown, or labelled as an assumption. No external service is required.",
+    "developerName": "Lex from SigmaStudioz",
+    "websiteURL": "https://github.com/sigmastudioz",
+    "supportURL": "https://github.com/sigmastudioz/agent-skills/issues",
+    "privacyPolicyURL": "https://github.com/sigmastudioz/agent-skills/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/sigmastudioz/agent-skills/blob/main/LICENSE",
+    "category": "Developer Tools",
+    "capabilities": [],
+    "logo": "./assets/icon.svg",
+    "composerIcon": "./assets/icon.svg"
+  }
+}

@@ -171,6 +171,138 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "what-if-the-inventor-built-this",
+      "source": {
+        "source": "local",
+        "path": "./plugins/what-if-the-inventor-built-this"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "what-if-the-theorist-built-this",
+      "source": {
+        "source": "local",
+        "path": "./plugins/what-if-the-theorist-built-this"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "what-if-the-odds-maker-built-this",
+      "source": {
+        "source": "local",
+        "path": "./plugins/what-if-the-odds-maker-built-this"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "what-if-the-scaler-built-this",
+      "source": {
+        "source": "local",
+        "path": "./plugins/what-if-the-scaler-built-this"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "what-if-the-stress-tester-built-this",
+      "source": {
+        "source": "local",
+        "path": "./plugins/what-if-the-stress-tester-built-this"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "what-if-the-steward-built-this",
+      "source": {
+        "source": "local",
+        "path": "./plugins/what-if-the-steward-built-this"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "what-if-the-refiner-built-this",
+      "source": {
+        "source": "local",
+        "path": "./plugins/what-if-the-refiner-built-this"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "what-if-the-detective-built-this",
+      "source": {
+        "source": "local",
+        "path": "./plugins/what-if-the-detective-built-this"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "what-if-the-tactician-built-this",
+      "source": {
+        "source": "local",
+        "path": "./plugins/what-if-the-tactician-built-this"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "what-if-the-lookout-built-this",
+      "source": {
+        "source": "local",
+        "path": "./plugins/what-if-the-lookout-built-this"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "genius-council",
+      "source": {
+        "source": "local",
+        "path": "./plugins/genius-council"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
     }
   ]
 }

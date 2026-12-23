@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "what-if-the-refiner-built-this",
+  "version": "2.0.0",
+  "description": "Make something that already works quicker, clearer and harder to get wrong for the person who uses it, and give a plain-verdict review when asked to have the Refiner take a look: the clunky path priced in your own numbers against the better option, fewer steps with a sensible default and clear feedback, each old check kept or dropped on its record, scattered tools folded into one, and a short trial with the real user. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "license": "MIT",
+  "displayName": "What If the Refiner Built This",
+  "logo": "./assets/icon.svg",
+  "suggestedPrompts": [
+    "Have the Refiner make this working process quicker and harder to get wrong."
+  ],
+  "keywords": []
+}

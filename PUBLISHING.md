@@ -2,7 +2,8 @@
 
 Last reconciled: **November 28, 2026**. This opening section is the current destination map.
 Older dated sections below are historical, including their old plugin counts and release scopes.
-The approved public set is the **twelve entries in [catalog.json](catalog.json)**.
+The approved public set is the **entries in [catalog.json](catalog.json)**.
+The native-directory coverage below predates Genius Council and its ten seats, which have no submissions yet.
 
 ## Destinations and coverage
 
@@ -176,6 +177,16 @@ existing DDD review/support correspondence; no duplicate applications or message
 Engineering Spikes1.0.0 is a separate instruction skill for timeboxed investigation and paired
 Confluence-oriented documents. Its repository release is separate from official marketplace review.
 No Confluence account, terms acceptance or external publication is implied by installation.
+
+## Genius Council 2.0.0 and its ten seats — December 23
+
+First public release of Genius Council and the ten role-named skills behind its seats, requested by the owner on
+December 23 and built from `main` (not from the local held-plugins branch): Inventor 3.0.1, Theorist 2.0.0,
+Odds-Maker 2.0.2, Scaler 2.0.0, Stress-Tester 2.0.1, Steward 2.0.1, Refiner 2.0.0, Detective 2.0.1, Tactician 2.0.1
+and Lookout 2.0.0. The Inventor carries the method of What If Tony Stark Built This 2.4.0 under a role name; the
+existing plugin stays listed until the owner retires it. The evaluation archive and held plugins stay outside this
+release. Publish one plugin ZIP and SHA-256 per plugin on tags `<plugin>-v<version>` from the merge commit
+(`git archive <merge>:plugins/<plugin>`). None of the eleven has a native directory submission or review receipt.
 
 ## Tutor Modes 1.0.0 — December 3
 

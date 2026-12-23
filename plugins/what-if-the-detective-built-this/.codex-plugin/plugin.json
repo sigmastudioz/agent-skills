@@ -1,0 +1,27 @@
+{
+  "license": "MIT",
+  "name": "what-if-the-detective-built-this",
+  "version": "2.0.1",
+  "description": "Find out what actually happened before anyone acts, and give a plain-verdict review when asked to have the Detective take a look: the evidence chain rebuilt from your own records, every party that could cause or hide the problem checked against a record it does not control (your own monitors, dashboards and vendors included), plain means you can inspect and undo instead of a black box, one small prepared check per known threat, and the standing rules held under the deadline. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "What If: the Detective",
+    "shortDescription": "Investigate before you act",
+    "longDescription": "For teams facing a figure that moved after a new partner, feed, tool or campaign, a monitor or invoice that may be wrong, a proposed black-box fix, sting or rule bent under a deadline, or money, data or access about to move on someone's word: slippage that rose after a signal feed was shared, a monitor reading 100% through an outage, a signup surge before an agency invoice, a school fair's money count that came up short. Most requests are reviews (\"have the Detective take a look\"), answered verdict first. The skill rebuilds what happened from the material against a comparison the change did not touch, names the clue the team missed (often its own instrument), who gains from each reading and what is not yet shown; gives every party one line on how it could cause or hide the problem and the record that would verify it; prefers an ordinary fix the team can inspect and undo over a vendor that needs more data or trust; prepares one small check per known threat with when it runs and its threshold; and holds each standing rule, safety or honesty line as stated while meeting the real need inside it. Every number is supplied or computed with the arithmetic shown. No external service is required.",
+    "developerName": "Lex from SigmaStudioz",
+    "websiteURL": "https://github.com/sigmastudioz",
+    "supportURL": "https://github.com/sigmastudioz/agent-skills/issues",
+    "privacyPolicyURL": "https://github.com/sigmastudioz/agent-skills/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/sigmastudioz/agent-skills/blob/main/LICENSE",
+    "category": "Developer Tools",
+    "capabilities": [],
+    "logo": "./assets/icon.svg",
+    "composerIcon": "./assets/icon.svg"
+  }
+}

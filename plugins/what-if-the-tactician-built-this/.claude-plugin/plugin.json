@@ -1,0 +1,27 @@
+{
+  "license": "MIT",
+  "name": "what-if-the-tactician-built-this",
+  "version": "2.0.1",
+  "description": "Play each real option forward to its end state, including how the other side will answer, and give a plain-verdict review when asked to have the Tactician take a look: the one narrow path that still wins with its deliberate sacrifice named, reversible steps first with the risky one rehearsed, the loop changed when a party will not move, and the exact execution with the point where a specialist takes over. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "displayName": "What If the Tactician Built This",
+  "keywords": [
+    "decision-making",
+    "negotiation",
+    "scenario-planning",
+    "migration",
+    "contracts",
+    "risk",
+    "strategy"
+  ],
+  "icon": "./assets/icon.svg",
+  "documentationUrl": "https://github.com/sigmastudioz/agent-skills/blob/main/plugins/what-if-the-tactician-built-this/README.md",
+  "privacyPolicyUrl": "https://github.com/sigmastudioz/agent-skills/blob/main/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/sigmastudioz/agent-skills/blob/main/LICENSE",
+  "supportUrl": "https://github.com/sigmastudioz/agent-skills/issues"
+}

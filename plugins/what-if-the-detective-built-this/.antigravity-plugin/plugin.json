@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "what-if-the-detective-built-this",
+  "version": "2.0.1",
+  "description": "Find out what actually happened before anyone acts, and give a plain-verdict review when asked to have the Detective take a look: the evidence chain rebuilt from your own records, every party that could cause or hide the problem checked against a record it does not control (your own monitors, dashboards and vendors included), plain means you can inspect and undo instead of a black box, one small prepared check per known threat, and the standing rules held under the deadline. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "license": "MIT",
+  "displayName": "What If the Detective Built This",
+  "logo": "./assets/icon.svg",
+  "suggestedPrompts": [
+    "Have the Detective work out what actually happened from these records."
+  ],
+  "keywords": []
+}

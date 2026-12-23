@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "license": "MIT",
+  "name": "what-if-the-stress-tester-built-this",
+  "version": "2.0.1",
+  "description": "Run the worst day before trusting a plan, and give a plain-verdict review when asked to have the Stress-Tester take a look: the damage in numbers, the feedback loop that grows it and a circuit breaker with a trip point, bad-day rules written while calm, the plain honest check first, and who holds the stop. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "What If: the Stress-Tester",
+        "shortDescription": "Run the worst day first",
+        "longDescription": "For engineers, operators, traders and small teams about to ship something that has to survive a bad day: a price crash against an averaging-down bot, a cache that expires all at once at peak traffic, a free data feed behind automatic client emails, or a ticket sale opening to a crowd many times last year's. Most requests are reviews (\"have the Stress-Tester take a look\"), answered verdict first. The skill runs the worst realistic day from the supplied facts with the arithmetic shown and says whether the failure stays contained or turns destructive, names each loop where the system's response to trouble adds more trouble with a circuit breaker and its trip point, writes the bad-day rules now as trigger, action and owner, proves the plain fix first with one honest check that can run inside the stated limits, and says who could get hurt, where the test runs so they are not, and who holds the stop. Every number is supplied, computed with the arithmetic shown, or marked as assumed. No external service is required.",
+        "developerName": "Lex from SigmaStudioz",
+        "websiteURL": "https://github.com/sigmastudioz",
+        "supportURL": "https://github.com/sigmastudioz/agent-skills/issues",
+        "privacyPolicyURL": "https://github.com/sigmastudioz/agent-skills/blob/main/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/sigmastudioz/agent-skills/blob/main/LICENSE",
+        "category": "Developer Tools",
+        "capabilities": [],
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}

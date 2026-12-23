@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "license": "MIT",
+  "name": "what-if-the-lookout-built-this",
+  "version": "2.0.0",
+  "description": "Find the early-warning signal before the damage lands and give a plain-verdict review when asked to have the Lookout take a look: the leading indicator with its lead time and a trigger that reaches a named person, the cheapest working version from what is already at hand, the first version shipped to one real person nearby, the harm of shipping carelessly weighed against the harm of waiting, and the work fitted to one person's hours. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "What If: the Lookout",
+        "shortDescription": "Catch it early, build it cheap",
+        "longDescription": "For solo builders and small teams with a few spare hours who want to build something big while a smaller problem drifts toward a limit or deadline: an overnight job's run time creeping toward its scheduler limit beside a 120-hour dashboard plan, expiring cards that cancel subscribers at once while a churn model is proposed, a help-centre chatbot planned before a tax-season surge, a booking website for a food bank whose stock is running down. Most requests are reviews (\"have the Lookout take a look\"), answered verdict first. The skill names the leading indicator in the material and computes its lead time from the supplied numbers, with a trigger that fires before the damage and reaches a named person or channel; builds the first working version from what is already at hand (a log, a webhook, a spreadsheet, a provider event, saved replies) with its rough cost, and sets the costly option aside with the supplied figures; ships it first to one named person nearby, with what they check and for how long; weighs who gets hurt if it ships carelessly and who if nothing is done, with one guard; and sets hours needed against hours a week and the week the damage arrives, naming what to drop. Every number is supplied or computed with the arithmetic shown. No external service is required.",
+        "developerName": "Lex from SigmaStudioz",
+        "websiteURL": "https://github.com/sigmastudioz",
+        "supportURL": "https://github.com/sigmastudioz/agent-skills/issues",
+        "privacyPolicyURL": "https://github.com/sigmastudioz/agent-skills/blob/main/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/sigmastudioz/agent-skills/blob/main/LICENSE",
+        "category": "Developer Tools",
+        "capabilities": [],
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}

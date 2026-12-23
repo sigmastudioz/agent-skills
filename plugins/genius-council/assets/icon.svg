@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Genius Council by Lex from SigmaStudioz">
+  <rect width="256" height="256" rx="44" fill="#111318"/>
+  <circle cx="128" cy="128" r="46" fill="none" stroke="#8a93a8" stroke-width="5"/>
+  <path d="M108 128L122 142L150 112" fill="none" stroke="#e3e6ee" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="128" cy="56" r="11" fill="#f2c14e"/>
+  <circle cx="170.3" cy="69.8" r="7" fill="#8a93a8"/>
+  <circle cx="196.5" cy="105.8" r="11" fill="#f2c14e"/>
+  <circle cx="196.5" cy="150.2" r="7" fill="#8a93a8"/>
+  <circle cx="170.3" cy="186.2" r="11" fill="#f2c14e"/>
+  <circle cx="128" cy="200" r="7" fill="#8a93a8"/>
+  <circle cx="85.7" cy="186.2" r="11" fill="#e05a4f"/>
+  <circle cx="59.5" cy="150.2" r="7" fill="#8a93a8"/>
+  <circle cx="59.5" cy="105.8" r="11" fill="#f2c14e"/>
+  <circle cx="85.7" cy="69.8" r="7" fill="#8a93a8"/>
+</svg>

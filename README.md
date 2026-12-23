@@ -97,6 +97,28 @@ await reviewer activation. Cursor, Codex and Antigravity publication is not yet 
 | [Harness Hygiene](plugins/harness-hygiene/README.md) | Audit skill/plugin/MCP context cost; propose a per-project keep-list; vet new skill packs; check deny rules for actions that cannot be undone; mine session history for skill candidates | 1.2.0 |
 | [Tutor Modes](plugins/tutor-modes/README.md) | Nine teaching styles for learning, review and quizzing with a versioned mode table | 1.0.0 |
 
+### Decisions and problem-solving
+
+Genius Council works on its own; each seat is also a separate plugin with a fuller version of its habit.
+
+| Plugin | Purpose | Version |
+| --- | --- | --- |
+| [Genius Council](plugins/genius-council/README.md) | Put a real decision to ten problem-solving habits and get one call, seating only the members whose habit changes the answer | 2.0.0 |
+| [What If the Inventor Built This](plugins/what-if-the-inventor-built-this/README.md) | Engineering invention and a local correctness, timing and allocation comparison runner | 3.0.1 |
+| [What If the Theorist Built This](plugins/what-if-the-theorist-built-this/README.md) | Find the rule behind a family of results, predict the next case before building, and pick where success is possible | 2.0.0 |
+| [What If the Odds-Maker Built This](plugins/what-if-the-odds-maker-built-this/README.md) | Numbers before opinion: expected value, break-even, what the sample can tell, and the variable that flips the decision | 2.0.2 |
+| [What If the Scaler Built This](plugins/what-if-the-scaler-built-this/README.md) | Change the scale before committing: smallest real test, the multiple where it breaks, rollout in waves, runaway checks | 2.0.0 |
+| [What If the Stress-Tester Built This](plugins/what-if-the-stress-tester-built-this/README.md) | Run the worst day before trusting a plan: damage in numbers, the loop that grows it, a circuit breaker with a trip point | 2.0.1 |
+| [What If the Steward Built This](plugins/what-if-the-steward-built-this/README.md) | Build on what only the team has, guard the core, and make the work outlive any one person, vendor or copy | 2.0.1 |
+| [What If the Refiner Built This](plugins/what-if-the-refiner-built-this/README.md) | Make something that already works quicker, clearer and harder to get wrong for the person who uses it | 2.0.0 |
+| [What If the Detective Built This](plugins/what-if-the-detective-built-this/README.md) | Find out what actually happened before anyone acts: the evidence chain rebuilt from your own records | 2.0.1 |
+| [What If the Tactician Built This](plugins/what-if-the-tactician-built-this/README.md) | Play each real option forward to its end state, including how the other side answers, and find the narrow path that wins | 2.0.1 |
+| [What If the Lookout Built This](plugins/what-if-the-lookout-built-this/README.md) | Spot a problem before it reaches a limit and ship a low-cost fix to one person first | 2.0.0 |
+
+Install the council with `npx skills add sigmastudioz/agent-skills --skill genius-council`, or one seat with, for
+example, `npx skills add sigmastudioz/agent-skills --skill what-if-the-detective-built-this`. The Inventor carries the
+same method as What If Tony Stark Built This under a role name; install one of the two.
+
 ### Visual creation and analysis
 
 | Plugin | Purpose | Version |

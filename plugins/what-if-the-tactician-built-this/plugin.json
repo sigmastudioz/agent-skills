@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "license": "MIT",
+  "name": "what-if-the-tactician-built-this",
+  "version": "2.0.1",
+  "description": "Play each real option forward to its end state, including how the other side will answer, and give a plain-verdict review when asked to have the Tactician take a look: the one narrow path that still wins with its deliberate sacrifice named, reversible steps first with the risky one rehearsed, the loop changed when a party will not move, and the exact execution with the point where a specialist takes over. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "What If: the Tactician",
+        "shortDescription": "Play each option to its end",
+        "longDescription": "For teams facing a decision with a deadline and another party who will respond (a counterparty, vendor, customer, buyer, landlord or regulator), one irreversible step close at hand (a migration, a signature, a switch, a filing, a lawsuit), or someone who keeps refusing or stalling: a broker overcharging on financing while support replies 'escalated', a database end of support with a customer who refuses maintenance windows, a buy-out offer with a Friday deadline and exclusivity, a landlord's rent rise at lease renewal. Most requests are reviews (\"have the Tactician take a look\"), answered verdict first. The skill plays each real option forward, the plan on the table and doing nothing included, through the other party's likely reply taken from their own record to an end state in the user's numbers; commits to the narrow path that still wins, in order, naming the short-term cost it accepts and why; puts reversible moves first and the irreversible one last, with one rehearsal of the risky step from the same starting state; says why the stalling party's current loop costs them nothing and changes it so each further refusal costs them, never with a bluff; and names the exact clause, recipient, figure and date and where a specialist should operate instead. Every number is supplied or computed with the arithmetic shown. No external service is required.",
+        "developerName": "Lex from SigmaStudioz",
+        "websiteURL": "https://github.com/sigmastudioz",
+        "supportURL": "https://github.com/sigmastudioz/agent-skills/issues",
+        "privacyPolicyURL": "https://github.com/sigmastudioz/agent-skills/blob/main/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/sigmastudioz/agent-skills/blob/main/LICENSE",
+        "category": "Developer Tools",
+        "capabilities": [],
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}

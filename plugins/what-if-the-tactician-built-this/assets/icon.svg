@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="What If the Tactician Built This by Lex from SigmaStudioz">
+  <rect width="256" height="256" rx="44" fill="#111318"/>
+  <path d="M52 128H104" fill="none" stroke="#e3e6ee" stroke-width="8" stroke-linecap="round"/>
+  <path d="M104 128L196 68M104 128L196 128M104 128L196 188" fill="none" stroke="#8a93a8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M104 128L196 128" fill="none" stroke="#f2c14e" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="104" cy="128" r="10" fill="#e3e6ee"/>
+  <circle cx="196" cy="68" r="9" fill="#8a93a8"/>
+  <circle cx="196" cy="188" r="9" fill="#8a93a8"/>
+  <circle cx="196" cy="128" r="12" fill="#f2c14e"/>
+</svg>

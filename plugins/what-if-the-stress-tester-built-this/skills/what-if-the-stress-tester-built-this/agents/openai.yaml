@@ -1,0 +1,4 @@
+interface:
+  display_name: "What If the Stress-Tester Built This"
+  short_description: "Run the worst day, break the loop"
+  default_prompt: "Use $what-if-the-stress-tester-built-this to have the Stress-Tester take a look at this plan: the verdict first, the worst day in numbers, the loop and its breaker, the bad-day rules, the plain check first and who holds the stop."

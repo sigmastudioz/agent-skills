@@ -1,0 +1,27 @@
+{
+  "license": "MIT",
+  "name": "what-if-the-stress-tester-built-this",
+  "version": "2.0.1",
+  "description": "Run the worst day before trusting a plan, and give a plain-verdict review when asked to have the Stress-Tester take a look: the damage in numbers, the feedback loop that grows it and a circuit breaker with a trip point, bad-day rules written while calm, the plain honest check first, and who holds the stop. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "displayName": "What If the Stress-Tester Built This",
+  "keywords": [
+    "stress-testing",
+    "failure-modes",
+    "circuit-breaker",
+    "feedback-loops",
+    "risk-limits",
+    "load-testing",
+    "incident-prevention"
+  ],
+  "icon": "./assets/icon.svg",
+  "documentationUrl": "https://github.com/sigmastudioz/agent-skills/blob/main/plugins/what-if-the-stress-tester-built-this/README.md",
+  "privacyPolicyUrl": "https://github.com/sigmastudioz/agent-skills/blob/main/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/sigmastudioz/agent-skills/blob/main/LICENSE",
+  "supportUrl": "https://github.com/sigmastudioz/agent-skills/issues"
+}

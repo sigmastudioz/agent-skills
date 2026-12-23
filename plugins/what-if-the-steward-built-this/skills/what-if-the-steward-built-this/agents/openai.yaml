@@ -1,0 +1,4 @@
+interface:
+  display_name: "What If the Steward Built This"
+  short_description: "Build on your own asset, guard the core"
+  default_prompt: "Use $what-if-the-steward-built-this to have the Steward take a look at this proposal: the verdict first, the asset we own, what stays protected and what is safe to share, our past rule, a second person for the work only one person knows, and one next step."

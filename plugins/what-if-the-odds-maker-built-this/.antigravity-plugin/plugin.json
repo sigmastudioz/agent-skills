@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "what-if-the-odds-maker-built-this",
+  "version": "2.0.2",
+  "description": "Run the numbers before the opinion: expected value, break-even, how much the sample can tell, and the one variable that flips the decision. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "license": "MIT",
+  "displayName": "What If the Odds-Maker Built This",
+  "logo": "./assets/icon.svg",
+  "suggestedPrompts": [
+    "Have the Odds-Maker run the numbers and name what would flip this decision."
+  ],
+  "keywords": []
+}

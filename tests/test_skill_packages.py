@@ -1,4 +1,5 @@
 """Static checks for the published Visualizer and Video Analysis packages (no network)."""
+import json
 import re
 import unittest
 from pathlib import Path
@@ -16,6 +17,23 @@ def text_files(plugin):
 
 
 class Packages(unittest.TestCase):
+    def test_council_seats_resolve_to_role_named_skills(self):
+        guide = (ROOT / "genius-council/skills/genius-council/SKILL.md").read_text()
+        bench = guide.split("## The bench", 1)[1].split("## Scope", 1)[0]
+        seats = re.findall(r"^\| The ([A-Za-z-]+) \|", bench, re.M)
+        expected = {"Inventor", "Theorist", "Odds-Maker", "Scaler", "Stress-Tester",
+                    "Steward", "Refiner", "Detective", "Tactician", "Lookout"}
+        self.assertCountEqual(seats, expected)
+        listed = {entry["name"] for entry in json.loads((REPO / "catalog.json").read_text())["plugins"]}
+        self.assertIn("genius-council", listed)
+        for seat in seats:
+            slug = f"what-if-the-{seat.lower()}-built-this"
+            self.assertIn(slug, listed)
+            package = ROOT / slug
+            self.assertIn(f"\nname: {slug}\n", (package / "skills" / slug / "SKILL.md").read_text())
+            for manifest in [package / "plugin.json", *package.glob(".*-plugin/plugin.json")]:
+                self.assertEqual(json.loads(manifest.read_text())["name"], slug, manifest)
+
     def test_archive_exclusions_cover_only_download_links(self):
         """Media that .gitattributes leaves out of source archives is linked only as a ?raw=true download."""
         patterns = [line.split()[0].lstrip("/") for line in (REPO / ".gitattributes").read_text().splitlines()

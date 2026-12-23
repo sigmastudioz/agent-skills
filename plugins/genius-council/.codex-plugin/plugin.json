@@ -1,0 +1,27 @@
+{
+  "license": "MIT",
+  "name": "genius-council",
+  "version": "2.0.0",
+  "description": "Put a real decision to ten named problem-solving habits and get one call: only the members whose habit changes the answer are seated, each take is built on the supplied numbers, one member argues the other side, the disagreements come with what would settle them, and the answer ends with one recommendation, its first step and a tripwire. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Genius Council",
+    "shortDescription": "Opposing views, then one call",
+    "longDescription": "For founders, engineers, operators and traders facing a choice with money, customers, safety or a deadline at stake: a rewrite against a customer deadline, a paper strategy about to go live at five times the size, or an AI agent that would move money on its own. The council has ten seats, each a distinct habit: the Inventor, the Theorist, the Odds-Maker, the Scaler, the Stress-Tester, the Steward, the Refiner, the Detective, the Tactician and the Lookout. It works the arithmetic once, seats only the members whose habit changes the answer on these facts and says who sits out, gives each seated member a take built on the supplied numbers, keeps one member arguing the other side with the best case the facts allow, shows where the members disagree and the figure, record or test that would settle it, and ends with one call, its first step and a tripwire with a threshold and an owner. A plain edit gets the fix and one cheap check, not a council. Every number is supplied, computed with the arithmetic shown, or marked as assumed. When the matching what-if lens skills are installed, a seated member can draw on the fuller version. No external service is required.",
+    "developerName": "Lex from SigmaStudioz",
+    "websiteURL": "https://github.com/sigmastudioz",
+    "supportURL": "https://github.com/sigmastudioz/agent-skills/issues",
+    "privacyPolicyURL": "https://github.com/sigmastudioz/agent-skills/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/sigmastudioz/agent-skills/blob/main/LICENSE",
+    "category": "Developer Tools",
+    "capabilities": [],
+    "logo": "./assets/icon.svg",
+    "composerIcon": "./assets/icon.svg"
+  }
+}

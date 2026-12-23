@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "license": "MIT",
+  "name": "what-if-the-odds-maker-built-this",
+  "version": "2.0.2",
+  "description": "Run the numbers before the opinion: expected value, break-even, how much the sample can tell, and the one variable that flips the decision. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "What If: the Odds-Maker",
+        "shortDescription": "Numbers before opinions",
+        "longDescription": "For founders, traders, engineers and product teams facing a go/no-go, sizing or build-versus-buy call that rests on numbers they already have: a short trial, a test readout, a vendor's claim, outage and cost figures. The skill computes the expected value per unit and the break-even from the supplied data, says how much the sample can tell (an interval, the sample needed, the base rate applied), names the one variable whose value flips the decision with its flip point, and recommends one smallest next step. Every number is supplied, computed with the arithmetic shown, or labelled as an assumption. No external service is required. It is analysis, not financial advice, and it does not promise a result.",
+        "developerName": "Lex from SigmaStudioz",
+        "websiteURL": "https://github.com/sigmastudioz",
+        "supportURL": "https://github.com/sigmastudioz/agent-skills/issues",
+        "privacyPolicyURL": "https://github.com/sigmastudioz/agent-skills/blob/main/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/sigmastudioz/agent-skills/blob/main/LICENSE",
+        "category": "Developer Tools",
+        "capabilities": [],
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}

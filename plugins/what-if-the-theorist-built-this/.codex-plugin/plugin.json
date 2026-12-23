@@ -1,0 +1,27 @@
+{
+  "license": "MIT",
+  "name": "what-if-the-theorist-built-this",
+  "version": "2.0.0",
+  "description": "Find the rule behind a family of results, predict the next case before building, and pick where the rule says success is possible. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "What If: the Theorist",
+    "shortDescription": "Find the rule, then predict",
+    "longDescription": "For developers, researchers and technical teams facing a problem that keeps coming back: repeated failed experiments, recurring incidents or patches that do not stick. Point the skill at the new idea or failure and the records around it. It gathers the related cases, lines them up on shared measures, states one checkable rule that explains them, predicts the new case before anything is built, names the cheapest check that could prove the rule wrong, and recommends where to work next. It uses only the material you supply and marks outside knowledge. No external service is required. A predicted outcome is a hypothesis until checked; the skill does not promise a result.",
+    "developerName": "Lex from SigmaStudioz",
+    "websiteURL": "https://github.com/sigmastudioz",
+    "supportURL": "https://github.com/sigmastudioz/agent-skills/issues",
+    "privacyPolicyURL": "https://github.com/sigmastudioz/agent-skills/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/sigmastudioz/agent-skills/blob/main/LICENSE",
+    "category": "Developer Tools",
+    "capabilities": [],
+    "logo": "./assets/icon.svg",
+    "composerIcon": "./assets/icon.svg"
+  }
+}

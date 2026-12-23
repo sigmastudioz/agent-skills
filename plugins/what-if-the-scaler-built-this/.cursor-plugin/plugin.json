@@ -1,0 +1,24 @@
+{
+  "license": "MIT",
+  "name": "what-if-the-scaler-built-this",
+  "version": "2.0.0",
+  "description": "Change the scale before committing: the smallest real test, the multiple where it breaks, isolated parts rolled out in waves, and the runaway check on automation that acts alone. By Lex from SigmaStudioz.",
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "author": {
+    "name": "Lex from SigmaStudioz"
+  },
+  "displayName": "What If the Scaler Built This",
+  "publisher": "SigmaStudioz",
+  "keywords": [
+    "scaling",
+    "rollout",
+    "canary",
+    "blast-radius",
+    "kill-switch",
+    "automation-safety",
+    "parallelism"
+  ],
+  "logo": "assets/icon.svg",
+  "category": "Developer Tools"
+}
