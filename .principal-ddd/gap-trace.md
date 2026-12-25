@@ -1052,3 +1052,19 @@ merge, re-copy. Not published until the library PR merges and the owner agrees.
   entries, M files" for the bundled version) was failing on main since 1.7.0, whose sync ran only the
   catalog tests. Fixed for 1.8.0 (106 exports, 3,176 files). Run the whole `tests/` set, not only
   test_catalogs, on future syncs.
+
+## DDD 1.6.0: show the flow before the first edit (2026-12-25)
+
+- Status: branch `skills/ddd-flow-first` from main 6bde814, not merged. The same rule is in the maintainer's installed copy.
+- Finding: agents started editing without showing how the change connects. 0 of 6 baseline runs showed a flow.
+- Change: SKILL.md section 1 gains the rule; it is shown through a tool call because long text written between tool
+  calls reached the output as a one-line summary (0 of 14 runs under two wordings, then 11 of 11).
+- Evidence: `plugins/domain-driven-design/skills/domain-driven-design/tests/flow-before-edit.md`.
+- Unverified: Codex, Cursor, a large real project, planning-only work and delegated agents.
+
+## Keep Improving 0.1.0: first publication (2026-12-25)
+
+- Status: same branch as DDD 1.6.0. Until now the plugin existed only as untracked files on one machine.
+- Gap fixed: the read-only setting on `lessons.md` is lost in a Git checkout, so `lessons_lock.py base` now restores it.
+- Installing a newer version replaces `lessons.md`; users who have added lessons should back it up first.
+- Unverified: marketplace install, Windows, and hosts other than Claude Code for `session_digest.py`.

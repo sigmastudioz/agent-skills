@@ -2,17 +2,17 @@
   "catalog": "sigmastudioz",
   "plugins": {
     "domain-driven-design": {
-      "version": "1.5.1",
+      "version": "1.6.0",
       "files": {
-        ".antigravity-plugin/plugin.json": "05ba0fd64f662dc55cbe47c4a584047f4e8f2b28e2b6e8d1c6a29319b7fa8be4",
-        ".claude-plugin/plugin.json": "727dda0b1bfeeba60cb8722d4f1bdfe38606f374b8e2380e7f6ab0b42963fe05",
-        ".codex-plugin/plugin.json": "4c37e5b1202cdf3065879062a57df5b97a04f8f096969239c89a56e58cb646c9",
-        ".cursor-plugin/plugin.json": "992ff3366dcb25fb7f9b4d84547c74659870315dabd88fe276625d05cbb8f349",
+        ".antigravity-plugin/plugin.json": "2eca445ff75edbf861bf51f324329a580650a2bc4ea8925502c446b67a1b9c0b",
+        ".claude-plugin/plugin.json": "60cc3b4d2a6b1702236719973abd84eec0f68466ecee1037465cbb1bfba3629a",
+        ".codex-plugin/plugin.json": "4dee2d5098b78e5c58dde053e61ba2f08943db89d8671789175749eec2ff04d2",
+        ".cursor-plugin/plugin.json": "f528f35d3e2326cb6c3c1156379e5f3b0812e08f25a8c940dd29600b90abca88",
         "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
-        "README.md": "5a81a1ce116544e00b95f07c4c4e8c2a878636032b8804ec4c456f130bde878b",
+        "README.md": "5e0dea0b9f57ee72538e6d1e90269fa7fe7fc196ee3f0ffd1183d1abd1420abd",
         "assets/icon.svg": "ecc444f42595ddaac663925c73dfd64b306fa0f2172a96fd49e4a2810dde348c",
-        "plugin.json": "3cff1a54fb6aab6126c8d0fc64045929fb7c5df858d9978bed594c45c062b2da",
-        "skills/domain-driven-design/SKILL.md": "62924cb0454ba92183d762e8f1d5b87152bc41934d8d29bc9352fb24a34dfc77",
+        "plugin.json": "d30c9da0c529d9f6f0110e135fe33d32f65db0689d0b2da179170289e856e9b5",
+        "skills/domain-driven-design/SKILL.md": "4049bcc6c0b58eab08e11cec4666966f2d21798b2e9405262ff672df38a1a996",
         "skills/domain-driven-design/agents/openai.yaml": "81c161c20c997ded13ce15be615f5cc2a5b163f1036e44d88745c4f0894eff8e",
         "skills/domain-driven-design/references/architecture.md": "0f31f065d157b459d9bc13979de3a37383dee6288c8f1209b3965b966b3d5df3",
         "skills/domain-driven-design/references/gap-tracing.md": "78062032e399783d9e3be30d347b918e8e8115f73fe6a79b179459030fa1749b",
@@ -20,9 +20,10 @@
         "skills/domain-driven-design/references/operations.md": "5698dc6429a7d04c825d37a4cbada279b4a325f8b27d2a36a82dc5bc80357a71",
         "skills/domain-driven-design/references/project-records.md": "74ece221b14d2a5814c1e7d014d72b71823da8fde601bd0ad46083f277938fa6",
         "skills/domain-driven-design/references/verification.md": "c04aa69b7eb2e78ae13aabf90720c5ef144fcd7d237ec9954340467a2deb4df7",
-        "skills/domain-driven-design/tests/README.md": "22643949fb41f247809be711f2fd4dba1edca766097963e4f949694347203471",
+        "skills/domain-driven-design/tests/README.md": "9c40729dd28ad2772b7fded1dcf1b1aa5112c83517b4759c290cbe5b93f0a60c",
         "skills/domain-driven-design/tests/baseline-delegation-brief.md": "1846f64679c530986452c1f6fc679d84c645d65cf374047ca6a4a7f5c961540f",
         "skills/domain-driven-design/tests/baseline-quick-fix-shared-formatter.md": "074078a055c7182090bd793f7cda8a4e55c116c705488383e46ded6634574507",
+        "skills/domain-driven-design/tests/flow-before-edit.md": "d1107db17576f26aa0334ca13e17f4b268f6663b6d31a43db458af87968ab462",
         "skills/domain-driven-design/tests/observed-batch-review-coordination.md": "535d97ca90c03eb580dbddbcea784bdf66831032df7165eca80d79d67379d3d2",
         "skills/domain-driven-design/tests/observed-cli-delegation.md": "584f168d0399eb23c2725bd07a346dba4cfb89f23ce7e0db3c408e72c39d9b15",
         "skills/domain-driven-design/tests/observed-follow-up-commitments.md": "e0580e73798abb1a0e97a9607ebdb9a13f12a42adc345d338074768e23c1c934"
@@ -530,6 +531,26 @@
         "skills/genius-council/SKILL.md": "85af192863339102468bf52c8a420512c437ae6a93f775f865ae1d9a927bfeb4",
         "skills/genius-council/agents/openai.yaml": "9c58ec9b04222851f2fb74143724264d205c19aba74d8e8d0235fb5701a17d0a",
         "skills/genius-council/tests/README.md": "fddc57edab6276bd6f80d4865e9137f469d0dfaad00b4a996fc864bb477b34bb"
+      }
+    },
+    "keep-improving": {
+      "version": "0.1.0",
+      "files": {
+        ".antigravity-plugin/plugin.json": "ab690db9fc33191f77b57d73d5f808678c17e9a9aed6190be2f03cd95ae55136",
+        ".claude-plugin/plugin.json": "ff8102e7f80535813ff26680e8b16267e2d749857faa9cf5ba9f9b9eadcd8fb2",
+        ".codex-plugin/plugin.json": "741cb121e9319d6bdafbaacb887955f08e50f1140e03e6fa755573ca2694955c",
+        ".cursor-plugin/plugin.json": "25363e08b744c0d6cf0f2c41874f5df6101e2af28cd765f3c8026d0f881351e0",
+        "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "README.md": "b8cc71f9e50ae9f1b2e637ca24bf8ec7b8c595fa6f1649e570203bcd604c9983",
+        "assets/icon.svg": "0919e33b5429221439ca31addb30765b7577d784973b39a1b122449b81b10d7b",
+        "plugin.json": "9957d9b250eaaf715658934a43e79e3697b1541b6c8c5ce15cb6df7982da5f28",
+        "skills/keep-improving/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "skills/keep-improving/SKILL.md": "fddb776c45e7dcaf09cc19d6e16816577ccd012a51d3525c149855b4d1865e82",
+        "skills/keep-improving/agents/openai.yaml": "783b64d847e8d8aeef9c30e2c8bae12f1a9e654918e05a27912935947027363c",
+        "skills/keep-improving/references/lessons.md": "5b5ec2cf9668b2b921c5580d7b0d9a549d808991ddbe3ef9bfe7a5e0af920979",
+        "skills/keep-improving/references/scoreboard.md": "c2e2c0906f29cba7e10f6446888401f33efa720bfc5ece9462cfbcdaac09df2e",
+        "skills/keep-improving/scripts/lessons_lock.py": "7dbe51228d7f555cbac4b74e8104c3086c4685c6fe295147548518ae6761398f",
+        "skills/keep-improving/scripts/session_digest.py": "a2051769aade05ab54485bd8eebb93e3c950ab0a02bf001f1ee109ec8cd1caa7"
       }
     }
   }

@@ -86,7 +86,7 @@ await reviewer activation. Cursor, Codex and Antigravity publication is not yet 
 
 | Plugin | Purpose | Version |
 | --- | --- | --- |
-| [Principal Driven Domain Design](plugins/domain-driven-design/README.md) | Domain ownership, reusable engines, gap tracing and agent handoffs | 1.5.1 |
+| [Principal Driven Domain Design](plugins/domain-driven-design/README.md) | Domain ownership, reusable engines, gap tracing and agent handoffs | 1.6.0 |
 | [Engineering Spikes](plugins/engineering-spikes/README.md) | Timeboxed research, evidence and gap tracing, separate stakeholder and technical documents | 1.0.0 |
 | [Does It Make Sense?](plugins/does-it-make-sense/README.md) | Trace an actual build back to its end goal and recommend bounded, evidence-backed refinements | 1.0.3 |
 | [Returncraft](plugins/app-retention/README.md) | Fair onboarding, return habits, ranking, upgrade timing and measured retention experiments | 1.2.2 |
@@ -95,6 +95,7 @@ await reviewer activation. Cursor, Codex and Antigravity publication is not yet 
 | [Slipstream](plugins/slipstream/README.md) | Cut AI coding token spend by shrinking per-call context, with measured before/after evidence and every skill still reachable | 1.1.2 |
 | [Follow-Through](plugins/follow-through/README.md) | Stop agents losing unfinished work: a task tree on disk that survives pivots and compaction, with evidence-gated closing and opt-in hooks | 1.1.0 |
 | [Harness Hygiene](plugins/harness-hygiene/README.md) | Audit skill/plugin/MCP context cost; propose a per-project keep-list; vet new skill packs; check deny rules for actions that cannot be undone; mine session history for skill candidates | 1.2.1 |
+| [Keep Improving](plugins/keep-improving/README.md) | Retro after finished work: general lessons scored at every retro, plus a before/after scoreboard template | 0.1.0 |
 | [Tutor Modes](plugins/tutor-modes/README.md) | Nine teaching styles for learning, review and quizzing with a versioned mode table | 1.0.0 |
 
 ### Decisions and problem-solving

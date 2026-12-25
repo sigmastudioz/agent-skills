@@ -1,0 +1,39 @@
+{
+  "license": "MIT",
+  "name": "keep-improving",
+  "version": "0.1.0",
+  "description": "Retro after every feature: turn what happened into general rules that hold on any project, score whether earlier rules worked, and write them where the next task reads them. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Keep Improving",
+    "shortDescription": "Lessons that compound",
+    "longDescription": "Retro after every feature: turn what happened into general rules that hold on any project, score whether earlier rules worked, and write them where the next task reads them. By Lex from SigmaStudioz. Bundled standard-library scripts read local session history and guard the lessons file; nothing is uploaded.",
+    "developerName": "Lex from SigmaStudioz",
+    "websiteURL": "https://github.com/sigmastudioz",
+    "supportURL": "https://github.com/sigmastudioz/agent-skills/issues",
+    "privacyPolicyURL": "https://github.com/sigmastudioz/agent-skills/blob/main/PRIVACY.md",
+    "category": "Productivity",
+    "capabilities": [],
+    "logo": "./assets/icon.svg",
+    "composerIcon": "./assets/icon.svg",
+    "termsOfServiceURL": "https://github.com/sigmastudioz/agent-skills/blob/main/LICENSE",
+    "defaultPrompt": [
+      "Run a retro on the work we just finished.",
+      "Which earlier lessons apply to this task?",
+      "Set up a before/after scoreboard for this project."
+    ]
+  },
+  "extensions": {
+    "com.openai": {
+      "publication": {
+        "release_notes": "First public release: a retro after each piece of finished work, general lessons that are scored at every retro, and a before/after scoreboard template."
+      }
+    }
+  }
+}

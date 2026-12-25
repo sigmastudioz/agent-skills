@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "keep-improving",
+  "version": "0.1.0",
+  "description": "Retro after every feature: turn what happened into general rules that hold on any project, score whether earlier rules worked, and write them where the next task reads them. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "license": "MIT",
+  "displayName": "Keep Improving",
+  "logo": "./assets/icon.svg",
+  "suggestedPrompts": [
+    "Run a retro on the work we just finished.",
+    "Which earlier lessons apply to this task?",
+    "Set up a before/after scoreboard for this project."
+  ],
+  "keywords": []
+}

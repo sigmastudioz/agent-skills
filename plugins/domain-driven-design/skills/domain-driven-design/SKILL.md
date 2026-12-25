@@ -102,6 +102,51 @@ For substantial architecture work, establish a compact decision frame:
 
 Ask only when an unresolved business decision blocks correct work; otherwise state assumptions.
 
+### Show the flow before the first edit
+
+When a task changes what the code does or how it is connected (feature, fix, refactor, removal, config or
+schema change, new module), the sequence is: read the code, **show the flow with a tool call**, then edit.
+Hosts can cut a long message written between tool calls down to a one-line summary, so message text alone
+does not reach the user. Show it through the first of these that the host has:
+
+1. a diagram or visual tool that renders in the conversation;
+2. a shell command that prints it: `cat <<'FLOW'` ... `FLOW`, described as "Show the flow before editing".
+
+With neither, write it as message text. This call comes before the first edit call. Repeat the final
+diagram in the completion report, corrected to what was actually built.
+
+Then edit in the same turn. The diagram informs the user; it is not an approval request, and a hurried or
+"just do it" request shortens it to its smallest form instead of removing it. Wait only when the user or
+host requires approval, or an open business decision blocks correct work.
+
+Build it from code you have read, following callers and consumers as well as the function being changed.
+It has these parts, in order:
+
+1. **Diagram.** An existing flow gets two, **Before** and **After**. A new flow gets one, **New flow**,
+   including the existing step it attaches to. Printed diagrams use plain text arrows. Nodes are real
+   steps with their file or function. Mark steps `CHANGED`, `NEW` or `REMOVED`.
+2. **Also touched:** other callers, readers or stored data that this change reaches, or "none found" with
+   where you looked.
+3. **Not sure:** any connection you could not confirm, or "nothing".
+
+Smallest form, for a local fix:
+
+```text
+Before: upload (api.ts) -> resize (image.ts) -> saveFile (storage.ts)
+After:  upload (api.ts) -> resize, now keeps ratio (image.ts) CHANGED -> saveFile (storage.ts)
+Also touched: avatar page (avatar.ts) also calls resize. Not sure: nothing.
+```
+
+Size it to the affected path: 2 to 4 nodes for a local fix, about 10 at most. A follow-up on the same flow
+needs a new diagram only when the flow changes again. If the work later shows the diagram was wrong, show
+the corrected one before continuing.
+
+- **Delegated agent:** put the diagram in the report to the caller and carry on. The coordinating agent
+  shows the user the overall flow before delegating edits.
+- **Planning-only work:** include the diagram in the plan and stop there.
+- **Review-only work:** no diagram unless asked.
+- **Neither behaviour nor connections change** (typo, comment, formatting, documentation text): start directly.
+
 ## Architecture guidance when relevant
 
 Keep domain ownership explicit; place services and shared behavior at the narrowest useful scope,
