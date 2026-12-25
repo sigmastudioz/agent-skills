@@ -1,5 +1,6 @@
 """keep-improving: lessons.md changes only through scripts/lessons_lock.py, so two retros finishing at once can't
 silently overwrite each other (no network, temp files only)."""
+import json
 import os
 import stat
 import subprocess
@@ -90,6 +91,40 @@ class LessonsLock(unittest.TestCase):
         shipped = (SCRIPT.parents[1] / 'references/lessons.md').read_text(encoding='utf-8')
         self.assertIn('scripts/lessons_lock.py', shipped[:1500])
         self.assertLessEqual(shipped.count('\n### L'), 30)
+
+
+DIGEST = SCRIPT.with_name('session_digest.py')
+
+
+class SessionDigest(unittest.TestCase):
+    def test_outputs_are_owner_only_and_credentials_are_redacted(self):
+        tmp = Path(tempfile.mkdtemp()).resolve()
+        root, projects = tmp / 'proj', tmp / 'projects'
+        root.mkdir()
+        encoded = ''.join(c if c.isascii() and c.isalnum() else '-' for c in str(root))
+        (projects / encoded).mkdir(parents=True)
+        fakes = ['sk-' + 'a1' * 12, 'ghp_' + 'b2' * 15, 'hunter2hunter2', 'AKIA' + 'Z9' * 8]
+        said = f'keep this sentence {fakes[0]} and {fakes[1]} password={fakes[2]} {fakes[3]}'
+        rows = [{'type': 'user', 'cwd': str(root), 'timestamp': '2026-01-01T00:00:00Z', 'message': {'content': said}},
+                {'type': 'assistant', 'timestamp': '2026-01-01T00:01:00Z', 'message': {'content': [
+                    {'type': 'tool_use', 'name': 'wrap_up', 'input': {'recap': 'done with ' + fakes[1]}}]}}]
+        (projects / encoded / 's.jsonl').write_text('\n'.join(map(json.dumps, rows)))
+        out = tmp / 'digest.json'
+        out.write_text('x' * 9000)  # an older, longer, world-readable digest
+        out.chmod(0o644)
+        ran = subprocess.run([sys.executable, '-I', str(DIGEST), str(root), '--out', str(out), '--parts', '2',
+                              '--projects', str(projects)], capture_output=True, text=True)
+        self.assertEqual(ran.returncode, 0, ran.stderr)
+        files = [out, tmp / 'digest.part1.json', tmp / 'digest.part2.json']
+        for path in files:
+            text = path.read_text()
+            json.loads(text)
+            if os.name == 'posix':
+                self.assertEqual(stat.S_IMODE(path.stat().st_mode), 0o600, path.name)
+            for fake in fakes:
+                self.assertNotIn(fake, text)
+        self.assertIn('keep this sentence', out.read_text())
+        self.assertIn('done with [redacted]', out.read_text())
 
 
 if __name__ == '__main__':
