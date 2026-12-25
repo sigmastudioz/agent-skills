@@ -30,7 +30,7 @@ conversation, and before saving check by eye that `lessons.md` has not changed s
 | --- | --- |
 | Before substantial work | Read [lessons.md](references/lessons.md) and apply the rules whose trigger matches the task. |
 | Work reaches its final state (merged, shipped, abandoned) | Run the retro below before the final report. A small change gets a 5-minute retro. |
-| Owner asks for a retro across many sessions | Run `python3 scripts/session_digest.py <project-root> --out digest.json --parts 3`, then give each slice to a reader. |
+| Owner asks for a retro across many sessions | Make a private folder outside any repository (`mktemp -d`). Run `python3 scripts/session_digest.py <project-root> --out <that folder>/digest.json --parts 3`, give each slice to a reader, and delete the folder after the retro: it holds the owner's private messages. |
 | A lesson's failure signal shows up mid-task | Fix the behaviour now. Record the break at the next retro. |
 
 ## The retro

@@ -1068,3 +1068,9 @@ merge, re-copy. Not published until the library PR merges and the owner agrees.
 - Gap fixed: the read-only setting on `lessons.md` is lost in a Git checkout, so `lessons_lock.py base` now restores it.
 - Installing a newer version replaces `lessons.md`; users who have added lessons should back it up first.
 - Unverified: marketplace install, Windows, and hosts other than Claude Code for `session_digest.py`.
+
+## Keep Improving 0.1.1: private session digest (2026-12-25)
+
+- Finding (automated security review, medium): `session_digest.py` wrote owner messages with default file permissions.
+- Fix: every output is owner-only, common credential shapes are redacted, and SKILL.md uses a private temporary folder that is deleted afterwards.
+- Limit: redaction is best effort; Windows permissions were not tested.

@@ -1,7 +1,7 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "keep-improving",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Retro after every feature: turn what happened into general rules that hold on any project, score whether earlier rules worked, and write them where the next task reads them. By Lex from SigmaStudioz.",
   "author": {
     "name": "Lex from SigmaStudioz",
