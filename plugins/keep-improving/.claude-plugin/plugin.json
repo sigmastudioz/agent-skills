@@ -1,0 +1,15 @@
+{
+  "license": "MIT",
+  "name": "keep-improving",
+  "version": "0.1.0",
+  "description": "Retro after every feature: turn what happened into general rules that hold on any project, score whether earlier rules worked, and write them where the next task reads them. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "displayName": "Keep Improving",
+  "keywords": ["retro", "retrospective", "post-mortem", "lessons-learned", "continuous-improvement", "scoreboard", "benchmark"],
+  "icon": "./assets/icon.svg"
+}

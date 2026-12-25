@@ -187,6 +187,11 @@
       "antigravityPrompts": [
         "Put this decision to the Genius Council and end with one call."
       ]
+    },
+    {
+      "name": "keep-improving",
+      "path": "./plugins/keep-improving",
+      "category": "Productivity"
     }
   ]
 }

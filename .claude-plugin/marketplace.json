@@ -125,6 +125,11 @@
       "name": "genius-council",
       "source": "./plugins/genius-council",
       "description": "Put a real decision to ten named problem-solving habits and get one call: only the members whose habit changes the answer are seated, each take is built on the supplied numbers, one member argues the other side, the disagreements come with what would settle them, and the answer ends with one recommendation, its first step and a tripwire. By Lex from SigmaStudioz."
+    },
+    {
+      "name": "keep-improving",
+      "source": "./plugins/keep-improving",
+      "description": "Retro after every feature: turn what happened into general rules that hold on any project, score whether earlier rules worked, and write them where the next task reads them. By Lex from SigmaStudioz."
     }
   ]
 }

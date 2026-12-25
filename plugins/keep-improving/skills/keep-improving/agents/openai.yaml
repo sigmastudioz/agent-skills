@@ -1,0 +1,4 @@
+interface:
+  display_name: "Keep Improving"
+  short_description: "Retro after every feature; lessons that compound"
+  default_prompt: "Use $keep-improving to run a retro on the work we just finished, score the existing lessons, and write the general ones back into the skill."

@@ -1,6 +1,6 @@
 # Principal Driven Domain Design
 
-By [Lex from SigmaStudioz](https://github.com/sigmastudioz). Version **1.5.1**, [MIT](LICENSE).
+By [Lex from SigmaStudioz](https://github.com/sigmastudioz). Version **1.6.0**, [MIT](LICENSE).
 
 **Principal-level domain-driven design for AI coding agents.**
 
@@ -13,6 +13,16 @@ through callers, dependencies, consumers and failures, and fix gaps required by 
 The short entrypoint routes conditional architecture, handoff, gap-tracing, record and verification
 rules into focused references. Small fixes stay small; read-only reviews stay read-only.
 The baseline does not authorize extra agents, unrelated restructuring or deployment.
+
+## Changes in 1.6.0
+
+- **Show the flow before the first edit.** For a change to behaviour or connections, the agent reads the
+  code, shows a Before/After flow (or one New flow), lists what else the change reaches and what it is unsure
+  of, then starts without waiting for approval. Typo fixes and review-only work skip it.
+- **Shown through a tool call.** In a small trial with one model and a synthetic project, 0 of 20 runs showed
+  the flow without this route and 11 of 11 did with it. See the
+  [test record](skills/domain-driven-design/tests/flow-before-edit.md) for the limits: Codex, Cursor, large
+  projects, planning-only work and delegated agents were not tried.
 
 ## Changes in 1.5.1
 
