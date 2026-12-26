@@ -251,6 +251,12 @@ other plugin inventories equal publicf44641f. No live model, install or credenti
 
 # Collection catalog trace
 
+## RELEASE-COORD-02 - release-coordinator 0.1.1: check tools before first use
+
+- Bug: 0.1.0 shipped without the collection's required "Before first use" section, so `tests/test_prerequisites.py` failed on main (a0f77ea). The 0.1.0 checks ran single test files, not the full `unittest discover`, and missed it.
+- Fix: SKILL.md now checks `python3`, `git` and `gh`/`glab` with `--version`/`command -v`, asks before any install and never installs silently, and says how to work without Python.
+- Evidence: the test failed on a0f77ea; the full suite passes on this branch.
+
 ## DDD guidance-only marketplace package — November 13
 
 DDD-PKG-01 (integration gap): the existing DDD plugin includes an optional Python

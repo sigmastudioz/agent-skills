@@ -96,7 +96,7 @@ await reviewer activation. Cursor, Codex and Antigravity publication is not yet 
 | [Follow-Through](plugins/follow-through/README.md) | Stop agents losing unfinished work: a task tree on disk that survives pivots and compaction, with evidence-gated closing and opt-in hooks | 1.1.0 |
 | [Harness Hygiene](plugins/harness-hygiene/README.md) | Audit skill/plugin/MCP context cost; propose a per-project keep-list; vet new skill packs; check deny rules for actions that cannot be undone; mine session history for skill candidates | 1.2.1 |
 | [Keep Improving](plugins/keep-improving/README.md) | Retro after finished work: general lessons scored at every retro, plus a before/after scoreboard template | 0.1.1 |
-| [Release Coordinator](plugins/release-coordinator/README.md) | One coordinator for every release on any channel and agent tool: typed approvals, mergeable PRs, read-back from the live target, an in-chat board | 0.1.0 |
+| [Release Coordinator](plugins/release-coordinator/README.md) | One coordinator for every release on any channel and agent tool: typed approvals, mergeable PRs, read-back from the live target, an in-chat board | 0.1.1 |
 | [Tutor Modes](plugins/tutor-modes/README.md) | Nine teaching styles for learning, review and quizzing with a versioned mode table | 1.0.0 |
 
 ### Decisions and problem-solving
