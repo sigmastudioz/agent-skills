@@ -1,3 +1,26 @@
+# Release coordinator skill
+
+RELEASE-COORD-01 (new skill, release-coordinator 0.1.0, PR #91): one coordinator per product
+ships only what the owner typed in its chat, at an exact revision, across code, packages,
+stores, infrastructure, flags, docs, posts and newsletters. It shows a board in the chat.
+Trace: SKILL.md -> references (coordination file, release methods, field lessons) ->
+scripts/board.py (coordination file -> markdown or widget HTML, read-only) and
+scripts/release_state.py (git -> both-direction counts, what a fast-forward ships) ->
+four manifests -> catalog.json -> generated marketplaces and release.json.
+Verification: 18 unit tests (each new one failed first; mutants caught); pressure scenarios
+A-I on fresh agents, 4 of 8 failing without the skill, all 9 passing on the final text;
+catalog check, metadata check and native validate pass. A security review of the first
+commit found three escaping/parsing issues; fixed test-first in the second commit.
+Unverified paths: Codex and Cursor loading (linked under their skill folders, not run);
+the widget board outside the Claude desktop app; any real, non-paper release.
+Open: a bot that merges on its own run; partial deploys left by a crash; who reviews
+agent-written pull requests. The local verify_release copy reports slipstream only because
+it does not read claudeName (see MARKET-NATIVE-03); that is not a repository failure.
+Retro 2026-12-26: lessons L17 refined (hostile-input checks feed the class; strip colour codes
+before searching test output); L03 and L13 marked broke.
+
+---
+
 # Slipstream PNG comparison graphics
 
 SLIPSTREAM-ASSET-01 (directory integration gap): the Claude source validator blocked

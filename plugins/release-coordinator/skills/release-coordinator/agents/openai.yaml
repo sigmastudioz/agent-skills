@@ -1,0 +1,4 @@
+interface:
+  display_name: "Release Coordinator"
+  short_description: "One coordinator for every release, channel and agent tool"
+  default_prompt: "Use $release-coordinator to take the release coordinator role for this project: read the coordination file, find what is ready to ship, and show the release board."
