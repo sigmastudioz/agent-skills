@@ -12,12 +12,14 @@ Usage:
 """
 import argparse
 import json
+import re
 import subprocess
 import sys
 
 
 def git(repo, *args, check=True):
-    out = subprocess.run(['git', '-C', repo, *args], capture_output=True, text=True)
+    out = subprocess.run(['git', '-C', repo, *args], capture_output=True, text=True,
+                         encoding='utf-8', errors='replace')
     if check and out.returncode != 0:
         raise SystemExit(f"git {' '.join(args)} failed: {out.stderr.strip()}")
     return out
@@ -28,15 +30,31 @@ def rev(repo, name):
 
 
 def commits(repo, base, tip, first_parent=False):
-    args = ['log', '--format=%H%x09%an%x09%cI%x09%s']
+    # NUL-separated fields and records: a subject or author name cannot contain NUL, so text in a
+    # commit (tabs, line separators) can never split one commit into two rows.
+    args = ['log', '-z', '--format=%H%x00%an%x00%cI%x00%s']
     if first_parent:
         args.append('--first-parent')
-    lines = git(repo, *args, f'{base}..{tip}').stdout.splitlines()
+    fields = git(repo, *args, f'{base}..{tip}').stdout.split('\0')
+    if fields and fields[-1] == '':
+        fields.pop()
+    if len(fields) % 4:
+        raise SystemExit('git log output did not parse into whole commits')
     rows = []
-    for line in lines:
-        sha, author, when, subject = line.split('\t', 3)
-        rows.append({'sha': sha[:12], 'author': author, 'committed': when, 'subject': subject})
+    for i in range(0, len(fields), 4):
+        sha, author, when, subject = fields[i:i + 4]
+        if not re.fullmatch(r'[0-9a-f]{40}|[0-9a-f]{64}', sha):
+            raise SystemExit(f'git log gave an unexpected commit id: {sha!r}')
+        rows.append({'sha': sha[:12], 'author': plain(author), 'committed': when, 'subject': plain(subject)})
     return rows
+
+
+def plain(text):
+    """Show control and line-separator characters as escapes, so commit text prints as one line."""
+    return CONTROL.sub(lambda m: f'\\u{ord(m.group()):04x}', text)
+
+
+CONTROL = re.compile('[\x00-\x1f\x7f-\x9f\u2028\u2029]')
 
 
 def release_only_content(repo, trunk, release):

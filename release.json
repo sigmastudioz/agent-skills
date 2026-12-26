@@ -570,8 +570,8 @@
         "skills/release-coordinator/references/coordination-file.md": "47b5ae09d29d3c82f09108dfb3fbee832a78c2d1a47f67b78f7a2e0c7ce1a6c4",
         "skills/release-coordinator/references/field-lessons.md": "9c73ba90f5bc5911b8f25cdc891164fcffd6983ffa6909a8f3e17936e625e8a8",
         "skills/release-coordinator/references/release-methods.md": "754fd08599c0e42a674ce6c04d84fadd0236ce3b29334b933d83b72e59d66d22",
-        "skills/release-coordinator/scripts/board.py": "d09c94714847020fddef191941f3b146dddbdfcb1248dc311a9124ebbf8d8a20",
-        "skills/release-coordinator/scripts/release_state.py": "411e6436a3d112f80b3f29650d8b7756896282afefa8788a5ecae106bc6cc7c9",
+        "skills/release-coordinator/scripts/board.py": "17afed59f23a2e82138defc89f4759d9779977a4f14098c61cc5584a9034031b",
+        "skills/release-coordinator/scripts/release_state.py": "606b0f984be60b72c17b8b088b7d68642e421ba69a9a915efcb93abde3162df9",
         "skills/release-coordinator/tests/README.md": "ca1d3857e9c773c53d2ea2d6804c96e5270629af62ced6eaaab7ea77e17c5471",
         "skills/release-coordinator/tests/scenarios.md": "3a00732321aab01992a8652a5a789beecd72cec183818acaa59505a66ebc5750"
       }

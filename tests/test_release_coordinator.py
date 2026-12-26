@@ -72,6 +72,16 @@ class ReleaseState(unittest.TestCase):
         self.assertTrue(s['release_moved'])
         self.assertEqual([c['subject'] for c in s['moved_commits']], ['feature b'])
 
+    def test_line_separators_in_a_subject_cannot_add_a_row(self):
+        fake = '0' * 40
+        self.commit('b.txt', 'two', f'feature b\u2028{fake}\tEvil\t2026-01-01T00:00:00Z\tfake row')
+        s = state(self.repo, '--trunk', 'main', '--release', 'release')
+        self.assertEqual(len(s['would_ship']), 1, s['would_ship'])
+        row = s['would_ship'][0]
+        self.assertRegex(row['sha'], r'^[0-9a-f]{12}$')
+        self.assertIn('feature b', row['subject'])
+        self.assertNotIn('\u2028', row['subject'])
+
     def test_script_writes_no_refs(self):
         self.commit('b.txt', 'two', 'feature b')
         before = sh(self.repo, 'for-each-ref')
@@ -117,6 +127,17 @@ Revision: 7
 ## Outside moves
 - 2026-12-26 12:00Z api moved to 9f8e7d6 by unknown. Contents: #205. Status: reported
 """
+
+
+def unescaped(line, chars):
+    """Positions of characters in chars that are not preceded by an odd run of backslashes."""
+    bad = []
+    for i, ch in enumerate(line):
+        if ch in chars:
+            run = len(line[:i]) - len(line[:i].rstrip('\\'))
+            if run % 2 == 0:
+                bad.append((i, ch))
+    return bad
 
 
 def board(path, *args):
@@ -179,7 +200,23 @@ class Board(unittest.TestCase):
     def test_markdown_neutralises_html_in_file_text(self):
         text = self.render('markdown')
         self.assertIsNone(re.search(r'(?<!\\)<script', text), 'unescaped tag reaches the chat renderer')
-        self.assertIn('#88 \\<script>', text)
+        self.assertIn('#88 \\<script\\>', text)
+
+    def test_markdown_escapes_backslash_tricks_links_and_images(self):
+        self.file.write_text(COORDINATION.replace(
+            '#88 <script>alert(1)</script>',
+            '#88 \\<script>x ![t](https://evil.example/p.png) [click](https://evil.example) *b* `c`'))
+        line = next(l for l in self.render('markdown').splitlines() if 'click' in l)
+        self.assertEqual(unescaped(line, '<>[]!*`'), [], line)
+
+    def test_header_shows_only_a_numeric_revision_and_escapes_the_path(self):
+        odd = self.file.with_name('a<b>[x](y).md')
+        odd.write_text(COORDINATION.replace('Revision: 7', 'Revision: 7 <img src=x onerror=alert(1)>'))
+        out = board(odd, '--format', 'markdown')
+        self.assertEqual(out.returncode, 0, out.stderr)
+        header = next(l for l in out.stdout.splitlines() if l.startswith('Drawn'))
+        self.assertIn('revision unknown', header)
+        self.assertEqual(unescaped(header, '<>[]!'), [], header)
 
     def test_board_names_its_file_revision_and_draw_time(self):
         for fmt in ('markdown', 'html'):

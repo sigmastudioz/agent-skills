@@ -111,7 +111,7 @@ def bullets(lines):
 
 def read_board(text, now, stale_hours, source):
     found = sections(text)
-    rev = re.search(r'^Revision:\s*(\S+)', text, re.M)
+    rev = re.search(r'^Revision:\s*(\d+)\s*$', text, re.M)
     file_source = f'{source} revision {rev.group(1) if rev else "unknown"}'
     stale = dt.timedelta(hours=stale_hours)
 
@@ -163,13 +163,17 @@ def read_board(text, now, stale_hours, source):
     }
 
 
+MD_ACTIVE = re.compile(r'([\\`*_\[\]<>!|&~])')
+
+
 def md_text(text):
-    """File text is data: escape '<' so a chat renderer shows tags instead of rendering them."""
-    return (text or '').replace('<', '\\<').replace('\n', ' ')
+    """File text is data: backslash-escape every character markdown acts on (the backslash first, so an
+    escape in the file cannot cancel ours), and fold line breaks, so a chat renderer shows it as typed."""
+    return MD_ACTIVE.sub(r'\\\1', ' '.join((text or '').splitlines()))
 
 
 def md_cell(text):
-    return md_text(text or '-').replace('|', '\\|')
+    return md_text(text or '-')
 
 
 def md_when(entry):
@@ -178,7 +182,7 @@ def md_when(entry):
 
 def markdown(b):
     out = ['## Release board',
-           f"Drawn {b['drawn']} from {b['source']}. A snapshot: it changes only when it is redrawn.", '']
+           f"Drawn {b['drawn']} from {md_text(b['source'])}. A snapshot: it changes only when it is redrawn.", '']
 
     def items(title, entries, empty):
         out.append(f'### {title} ({len(entries)})')
