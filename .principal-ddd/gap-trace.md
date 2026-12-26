@@ -1,3 +1,24 @@
+# Board print commands for a pane beside the chat
+
+SKILL-BOARD-01 (required feature gap, follow-through 1.2.0 and slipstream 1.2.0): a Claude desktop
+pane draws each skill's own markdown as it is, so each skill needs a read-only command that prints
+its view escaped once. Added `follow_through.py where` (tree file, then the shared sessions.json; it
+creates nothing) and `follow_through.py board [--session ID]` (counts, one next step, unfinished trees
+whole with closed children, closed trees counted, 100-line cap). Added `slip_meter.py --board
+TRANSCRIPT` (re-sent tokens per call, trend since the last compaction, when the hand-off comes); the
+hook's figure was split into calls() and compactions() so the board reuses it, and measure() returns
+the same four values on 60 real transcripts (compared against the previous file).
+Trace: pane adapter -> where / board / --board -> load() + render order / calls() + GROWTH, STEP ->
+markdown on stdout; exit 2 with "cannot read <path>: <reason>" when the file is missing or unreadable.
+Verification: 8 new follow-through tests and 7 new slipstream tests, each seen failing first; all
+follow-through and slipstream tests pass.
+Unverified paths: the commands under Windows `py -3`; a tree with a hand-edited cycle in `board`
+(the walk is guarded by a seen set, as in render()).
+Open (finding): in a folder where several sessions run at once, a task's session is the one that sent
+the last prompt in the project, often another session; `board` shows the recorded value as it is.
+
+---
+
 # Release coordinator skill
 
 RELEASE-COORD-01 (new skill, release-coordinator 0.1.0, PR #91): one coordinator per product
