@@ -131,6 +131,11 @@
       "name": "keep-improving",
       "source": "./plugins/keep-improving",
       "description": "Retro after every feature: turn what happened into general rules that hold on any project, score whether earlier rules worked, and write them where the next task reads them. By Lex from SigmaStudioz."
+    },
+    {
+      "name": "release-coordinator",
+      "source": "./plugins/release-coordinator",
+      "description": "One release coordinator for every project, channel and agent tool: owner approvals typed in its own chat, fresh reads of what is live, pull requests made mergeable and merged to trunk when green, read-back from the live target, and a release board drawn in the chat. By Lex from SigmaStudioz."
     }
   ]
 }

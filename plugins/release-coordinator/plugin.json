@@ -1,0 +1,39 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "license": "MIT",
+  "name": "release-coordinator",
+  "version": "0.1.0",
+  "description": "One release coordinator for every project, channel and agent tool: owner approvals typed in its own chat, fresh reads of what is live, pull requests made mergeable and merged to trunk when green, read-back from the live target, and a release board drawn in the chat. By Lex from SigmaStudioz.",
+  "author": {
+    "name": "Lex from SigmaStudioz",
+    "url": "https://github.com/sigmastudioz"
+  },
+  "homepage": "https://github.com/sigmastudioz",
+  "repository": "https://github.com/sigmastudioz/agent-skills",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Release Coordinator",
+        "shortDescription": "Safe releases across agents",
+        "longDescription": "One release coordinator for every project, channel and agent tool: owner approvals typed in its own chat, fresh reads of what is live, pull requests made mergeable and merged to trunk when green, read-back from the live target, and a release board drawn in the chat. By Lex from SigmaStudioz. Covers deploys, packages, app stores, infrastructure, flags, docs, social posts and newsletters across Claude Code, Codex, Cursor and other agents, through one coordination file every agent can read. Bundled standard-library scripts read git state and draw the board; they never write refs or upload anything.",
+        "developerName": "Lex from SigmaStudioz",
+        "websiteURL": "https://github.com/sigmastudioz",
+        "supportURL": "https://github.com/sigmastudioz/agent-skills/issues",
+        "privacyPolicyURL": "https://github.com/sigmastudioz/agent-skills/blob/main/PRIVACY.md",
+        "category": "Productivity",
+        "capabilities": [],
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg",
+        "termsOfServiceURL": "https://github.com/sigmastudioz/agent-skills/blob/main/LICENSE",
+        "defaultPrompt": [
+          "Be the release coordinator for this project.",
+          "What is ready to ship, and what is live right now?",
+          "Show the release board."
+        ]
+      },
+      "publication": {
+        "release_notes": "First public release: one coordinator per product, approvals typed in its own chat, a coordination file every agent tool can read, mergeable pull requests merged to trunk when green, read-back from the live target, and an in-chat release board."
+      }
+    }
+  }
+}

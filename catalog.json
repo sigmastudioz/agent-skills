@@ -192,6 +192,14 @@
       "name": "keep-improving",
       "path": "./plugins/keep-improving",
       "category": "Productivity"
+    },
+    {
+      "name": "release-coordinator",
+      "path": "./plugins/release-coordinator",
+      "category": "Productivity",
+      "antigravityPrompts": [
+        "Be the release coordinator for this project and show the release board."
+      ]
     }
   ]
 }
