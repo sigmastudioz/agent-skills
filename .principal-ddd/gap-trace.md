@@ -25,7 +25,8 @@ Verification: 13 new tests (all failed first; 7 mutants caught: double escape, m
 _meta.ui, textContent, no source check, any variable, a button, early initialized); the
 pre-existing "Before first use" failure on main fixed; 324 repo tests, catalog check and
 claude validate pass. Cursor CLI 2026.12.23 sent the UI extension capability, listed the
-view and returned the markdown board through tools/call.
+view and returned the markdown board through tools/call. Codex CLI 0.180.0 returned it too,
+as a text-only host (no UI capability; server/discover probe answered -32601, then initialize).
 Unverified paths: the view rendering in the Cursor editor, the Codex app and Claude desktop;
 plugin manifests do not register the server (owner's publishing call); agy validate (not
 installed here).

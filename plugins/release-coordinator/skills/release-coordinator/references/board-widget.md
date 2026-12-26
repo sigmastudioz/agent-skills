@@ -58,6 +58,7 @@ publishing decision for the owner, because directory review treats bundled local
 | --- | --- |
 | Cursor CLI 2026.12.23 | Sent `io.modelcontextprotocol/ui` with `text/html;profile=mcp-app` in `initialize`, listed the tool and the view, called `release_board`, and returned the markdown board with its draw time and revision. It has no widget surface and did not fetch the view |
 | Cursor editor 3.36.4 | Not yet seen. The project server waits for its approval switch in Settings > MCP |
+| Codex CLI 0.180.0 (`codex exec`) | Probed `server/discover` (protocol 2026-07-28) first, then fell back to `initialize` when the server answered "method not found". It sent no UI capability and never fetched the view: a text-only host. It called `release_board` and returned the markdown board with its draw time and revision |
 | Codex app | Not yet seen. OpenAI's docs say ChatGPT implements MCP Apps and reads `_meta.ui.resourceUri`; they do not say that the Codex app shows views from local stdio servers |
 | Claude desktop | Not yet seen. Claude chats keep the `mcp__visualize__show_widget` route |
 
