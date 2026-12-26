@@ -14,6 +14,14 @@ users, customers or the public get: a deploy, a package, a store build, an infra
 a docs page, a social post, a newsletter. The method changes per channel; the rules do not. Agents from any
 tool can take part, because the shared state is a file every agent can read.
 
+## Before first use
+
+The scripts in `scripts/` need Python 3.8 or later and its standard library only. The plugin bundles no
+runtime and downloads nothing. Check once per machine with `python3 --version`. If Python is missing,
+tell the owner which scripts need it and give the install command for their system; install only after
+they say yes, and never install silently. Without Python, read the release lines with git and draw the
+board by hand from the coordination file, with the same sections and the same order.
+
 ## Core rules
 
 1. **One coordinator per product.** It is named in the coordination file. The role changes only when the
@@ -135,6 +143,10 @@ an approval, a step started or finished, a read-back, an outside move, a handove
 - `python3 scripts/board.py <coordination file>` prints it as markdown, which works in any tool. Where
   the chat can show a widget (in Claude, `mcp__visualize__show_widget`), pass the output of
   `--format html` to it unchanged.
+- In tools that show MCP Apps (Cursor, the Codex app and others), connect `scripts/board_mcp.py` once as
+  an MCP server ([references/board-widget.md](references/board-widget.md)). Then call its `release_board`
+  tool with the file's absolute path. It shows the same board as a widget, and its text result is the
+  markdown board. Without the server or a widget, the markdown is the board.
 - The board puts "Waiting on you" first. Each value shows where it was read and how old it is. Reads
   older than `--stale-hours` (default 4) and units that were never read back are flagged.
 - A drawn board never updates itself. Draw a new one; never edit an old one.

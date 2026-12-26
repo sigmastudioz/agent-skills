@@ -13,6 +13,22 @@ catalog check, metadata check and native validate pass. A security review of the
 commit found three escaping/parsing issues; fixed test-first in the second commit.
 Unverified paths: Codex and Cursor loading (linked under their skill folders, not run);
 the widget board outside the Claude desktop app; any real, non-paper release.
+
+RELEASE-COORD-02 (release-coordinator 0.2.0): the board as a widget in MCP Apps hosts. Chosen over a
+Cursor canvas (one host, React only) and a Codex thread panel (the same view plus one key, later).
+Trace: SKILL.md "Show the board" -> scripts/board_mcp.py (stdio MCP, one read-only tool
+release_board, imports board.py unchanged) -> text = markdown board, structuredContent.html =
+board.py HTML byte-for-byte -> ui://release-coordinator/board = scripts/board_view.html
+(ui/initialize, initialized, tool-result, innerHTML, size-changed; no controls, no network) ->
+references/board-widget.md (setup per host, what each host was seen doing).
+Verification: 13 new tests (all failed first; 7 mutants caught: double escape, missing
+_meta.ui, textContent, no source check, any variable, a button, early initialized); the
+pre-existing "Before first use" failure on main fixed; 324 repo tests, catalog check and
+claude validate pass. Cursor CLI 2026.12.23 sent the UI extension capability, listed the
+view and returned the markdown board through tools/call.
+Unverified paths: the view rendering in the Cursor editor, the Codex app and Claude desktop;
+plugin manifests do not register the server (owner's publishing call); agy validate (not
+installed here).
 Open: a bot that merges on its own run; partial deploys left by a crash; who reviews
 agent-written pull requests. The local verify_release copy reports slipstream only because
 it does not read claudeName (see MARKET-NATIVE-03); that is not a repository failure.

@@ -1,7 +1,7 @@
 {
   "license": "MIT",
   "name": "release-coordinator",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "One release coordinator for every project, channel and agent tool: owner approvals typed in its own chat, fresh reads of what is live, pull requests made mergeable and merged to trunk when green, read-back from the live target, and a release board drawn in the chat. By Lex from SigmaStudioz.",
   "author": {
     "name": "Lex from SigmaStudioz"
