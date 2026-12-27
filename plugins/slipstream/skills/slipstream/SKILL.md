@@ -88,7 +88,9 @@ Real preamble: `claude -p "Reply OK" --output-format json`, then sum the usage f
 
 - **Context meter** (`hooks/slip_meter.py`): silent until conversation growth passes ~100K,
   then once per +50K (again after a compaction) it gives the measured size and asks for a handoff **at the next task
-  boundary**, never mid-step. Handoff: ≤40 lines (goal, decisions and why, files touched, state,
+  boundary**, never mid-step. `slip_meter.py --board <transcript>` prints the same figure as markdown for a pane
+  beside the chat (re-sent tokens per call, the trend since the last compaction, when the hand-off comes); it only
+  reads the transcript. Handoff: ≤40 lines (goal, decisions and why, files touched, state,
   next step, verify command, skills in use) to the project tracker or HANDOFF.md.
 - **Fresh session in one step:** the meter reads which app the session runs in. In the Claude
   desktop app the agent offers a fresh-session card whose brief is the handoff (one click; never
