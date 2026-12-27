@@ -41,6 +41,20 @@ tool can take part, because the shared state is a file every agent can read.
 Violating the letter of these rules is violating their spirit. A deadline, an absent owner or a
 confident peer changes none of them.
 
+## Before first use: check the tools
+
+The skill bundles two small Python scripts. It installs and downloads nothing. Before relying on
+them, check what is present:
+
+```bash
+python3 --version; git --version; command -v gh glab   # gh or glab only where the pull requests live
+```
+
+If one is missing, tell the owner which tool, what it is for and how to install it, and wait for
+their typed yes: never install silently. Without Python, read the coordination file yourself and
+write the board in the same layout. Check each channel's own tool (a registry or store CLI, a
+deploy script) the same way the first time a unit uses it, and note its version in the release map.
+
 ## Taking the role
 
 1. Read the coordination file, or create one from
