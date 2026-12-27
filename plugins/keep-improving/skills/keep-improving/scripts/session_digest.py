@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+import tempfile
 from pathlib import Path
 
 # A session started by another session opens with that session's brief: agent text, kept apart from the owner's.
@@ -45,22 +46,28 @@ SECRETS = re.compile(
     r"-----BEGIN [A-Z ]*PRIVATE KEY-----.*?(?:-----END [A-Z ]*PRIVATE KEY-----|\Z)"
     r"|\b(?:sk|pk|rk)[-_][A-Za-z0-9_-]{16,}|\bgh[pousr]_[A-Za-z0-9]{20,}|\bgithub_pat_[A-Za-z0-9_]{20,}"
     r"|\bxox[a-z]-[A-Za-z0-9-]{10,}|\bA(?:KIA|SIA)[A-Z0-9]{16}\b|\bAIza[A-Za-z0-9_-]{30,}"
-    r"|\beyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]+|(?<=://)[^\s/:@]+:[^\s/@]+(?=@)"
+    r"|\beyJ[A-Za-z0-9_-]{8,2000}\.[A-Za-z0-9_-]{8,4000}\.[A-Za-z0-9_-]+|(?<=://)[^\s/:@]{0,200}:[^\s/@]{1,500}(?=@)"
     r"|(?i:(?<=bearer )[A-Za-z0-9._~+/=-]{16,})", re.S)
-ASSIGNED = re.compile(r"(?i)\b([\w-]*(?:password|passwd|secret|token|api[_-]?key))(\s*[=:]\s*)[\"']?[^\s\"',;]{6,}[\"']?")
+# Repeats are bounded so a huge pasted block can't make the search slow.
+ASSIGNED = re.compile(
+    r"""(?i)((?:password|passwd|secret|token|(?:api|access|private)[_-]?key)[\w-]{0,40}["']?\s{0,9}[=:]\s{0,9})"""
+    r"""("(?:\\.|[^"\\]){0,4000}"|'(?:\\.|[^'\\]){0,4000}'|["']?[^\s"',;]{6,})""")
 
 
 def redact(text: str) -> str:
-    return ASSIGNED.sub(r"\1\2[redacted]", SECRETS.sub("[redacted]", text))
+    return ASSIGNED.sub(r"\1[redacted]", SECRETS.sub("[redacted]", text))
 
 
 def write_private(path: Path, text: str) -> None:
-    """Owner-only from the first byte, also when the file already exists with wider permissions."""
-    fd = os.open(path, os.O_WRONLY | os.O_CREAT, 0o600)
-    with os.fdopen(fd, "w", encoding="utf-8") as out:
-        os.chmod(path, 0o600)
-        out.truncate(0)
-        out.write(text)
+    """Write a new owner-only file and swap it in: never follows a link or reuses a file someone already has open."""
+    fd, tmp = tempfile.mkstemp(dir=path.parent, prefix='.digest.', suffix='.tmp')  # created exclusively, mode 0600
+    try:
+        with os.fdopen(fd, 'w', encoding='utf-8') as out:
+            out.write(text)
+        os.replace(tmp, path)
+    except BaseException:
+        os.unlink(tmp)
+        raise
 
 
 def encode(path: Path) -> str:
