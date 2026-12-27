@@ -41,7 +41,15 @@ follow_through.py close ID --evidence "what shows the check passed"
 follow_through.py drop ID --reason "the user's words"
 follow_through.py reopen ID
 follow_through.py status [--all]
+follow_through.py where                      # read-only: the tree file, then the shared sessions.json
+follow_through.py board [--session ID]       # read-only: the tree as markdown for a pane beside the chat
 ```
+
+`board` prints counts, one **Next step**, every unfinished tree whole (closed children included) and how
+many closed tasks it leaves out, capped at 100 task lines. Task text is escaped once for markdown, so a
+viewer draws the output as it is. With `--session` it marks the tasks that session started and says
+whether the last prompt in the project came from it. Neither command creates or changes a file; without a
+tree, `board` exits 2 with `follow-through: cannot read <path>: No such file or directory`.
 
 ## Rules
 1. **Every request with more than one step goes on the tree before work starts.** One node per thing the
@@ -105,3 +113,5 @@ Other hosts (Cursor, Codex, any agent with a shell): use the script and the rule
 - Closed tasks stay in the file as history. Very large trees (thousands of nodes) slow the hooks; move the
   file aside to start fresh.
 - The policy for closing lives in one function, `can_close`; change it there.
+- `board` marks "this session" from the session recorded when a task started (rule above), so in a folder
+  where several sessions run at once a task can be marked as another session's.

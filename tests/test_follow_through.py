@@ -11,7 +11,9 @@ ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "plugins/follow-through/skills/follow-through/scripts/follow_through.py"
 
 
-class FollowThroughTests(unittest.TestCase):
+class TreeCase(unittest.TestCase):
+    """A temporary store home and project folder, and the CLI and hook entry points."""
+
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         base = Path(self.tmp.name)
@@ -38,6 +40,8 @@ class FollowThroughTests(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stderr)
         return json.loads(r.stdout) if r.stdout.strip() else None
 
+
+class FollowThroughTests(TreeCase):
     def test_add_requires_title_and_check(self):
         self.assertNotEqual(self.cli("add", "Watch posts").returncode, 0)
         self.assertNotEqual(self.cli("add", "--done-when", "x").returncode, 0)
@@ -180,6 +184,105 @@ class FollowThroughTests(unittest.TestCase):
         os.utime(lock, (old, old))
         self.assertEqual(self.cli("add", "B", "--done-when", "y").returncode, 0)
         self.assertFalse(lock.exists())
+
+
+class BoardTests(TreeCase):
+    """`where` and `board`: read-only views for a pane beside the chat (markdown, escaped once)."""
+
+    def tree(self):
+        self.hook("hook-prompt", session_id="s1")
+        for args in (("Triage links", "every bucket handled"), ("Read the handoff", "notes read"),
+                     ("Build the pane", "three adapters redraw"), ("Watch the 18", "notes saved"),
+                     ("Ask the owner", "answer typed")):
+            self.cli("add", args[0], "--done-when", args[1], *(("--parent", "1") if args[0] != "Triage links" else ()))
+        self.cli("close", "2", "--evidence", "notes.md read back")
+        self.cli("start", "3")
+        self.cli("park", "4", "--resume", "read post 3")
+        self.cli("block", "5", "--on", "the owner's reply")
+        self.cli("add", "Old work", "--done-when", "x")
+        self.cli("close", "6", "--evidence", "shipped")
+
+    def test_where_names_tree_and_sessions_file_and_creates_nothing(self):
+        r = self.cli("where")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        tree, sessions = r.stdout.splitlines()
+        self.assertFalse(self.home.exists())  # nothing created, not even the store folder
+        self.assertEqual(Path(sessions), self.home / "sessions.json")
+        self.cli("add", "A", "--done-when", "x")
+        self.assertEqual([Path(tree)], self.stores())
+
+    def test_board_without_a_tree_says_it_cannot_read_and_creates_nothing(self):
+        r = self.cli("board")
+        self.assertEqual((r.returncode, r.stdout), (2, ""))
+        self.assertIn("follow-through: cannot read", r.stderr)
+        self.assertIn("No such file", r.stderr)
+        self.assertFalse(self.home.exists())
+
+    def test_board_on_a_corrupt_tree_says_unreadable_and_changes_nothing(self):
+        self.cli("add", "A", "--done-when", "x")
+        store = self.stores()[0]
+        store.write_text("{not json")
+        r = self.cli("board")
+        self.assertEqual((r.returncode, r.stdout), (2, ""))
+        self.assertIn("cannot read", r.stderr)
+        self.assertIn("unreadable", r.stderr)
+        self.assertEqual(store.read_text(), "{not json")
+
+    def test_board_shows_open_parked_blocked_and_done_nodes_with_the_next_step(self):
+        self.tree()
+        r = self.cli("board", "--session", "s1")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        out = r.stdout
+        self.assertTrue(out.startswith("## Task tree\n"), out)
+        self.assertRegex(out, r"Drawn \d{4}-\d{2}-\d{2} \d{2}:\d{2} UTC from proj-[0-9a-f]{12}\.json\.")
+        self.assertIn("4 open: 1 active, 1 parked, 1 blocked, 1 not started. 2 done, 0 dropped.", out)
+        self.assertIn("**Next step:** #3 Build the pane: active, started in this session.", out)
+        self.assertIn("\n- **#1 open** Triage links. Done when: every bucket handled.\n", out)
+        self.assertIn("\n  - **#2 done** Read the handoff. Evidence: notes.md read back.\n", out)
+        self.assertIn("\n  - **#3 active** Build the pane. Done when: three adapters redraw. *(this session)*\n", out)
+        self.assertIn("\n  - **#4 parked** Watch the 18. Next: read post 3.\n", out)
+        self.assertIn("\n  - **#5 blocked** Ask the owner. Waits on: the owner's reply.\n", out)
+        self.assertNotIn("Old work", out)  # a closed tree is counted, not listed
+        self.assertIn("1 closed task is not shown", out)
+        self.assertIn("The last prompt in this project came from this session.", out)
+
+    def test_board_next_step_falls_back_from_active_to_parked_to_open_to_blocked(self):
+        self.tree()
+        other = self.cli("board", "--session", "s2").stdout
+        self.assertIn("**Next step:** #3 Build the pane: active, started in another session.", other)
+        self.assertIn("The last prompt in this project came from another session.", other)
+        self.assertNotIn("(this session)", other)
+        self.cli("close", "3", "--evidence", "seen")
+        self.assertIn("**Next step:** #4 Watch the 18: read post 3 (parked).", self.cli("board").stdout)
+        self.cli("close", "4", "--evidence", "seen")
+        self.cli("add", "Fresh", "--done-when", "y")
+        self.assertIn("**Next step:** #7 Fresh: not started.", self.cli("board").stdout)
+        self.cli("close", "7", "--evidence", "seen")
+        self.assertIn("**Next step:** #5 Ask the owner: waits on the owner's reply.", self.cli("board").stdout)
+        self.cli("close", "5", "--evidence", "seen")
+        self.cli("close", "1", "--evidence", "all closed")
+        self.assertIn("**Next step:** nothing open.", self.cli("board").stdout)
+
+    def test_board_escapes_task_text_once_for_markdown(self):
+        self.cli("add", r"a \ b *star* _u_ `c` [x](y) <b>![i](j)|&amp;~~s~~", "--done-when", "*done*")
+        out = self.cli("board").stdout
+        self.assertIn(r"a \\ b \*star\* \_u\_ \`c\` \[x\](y) \<b\>\!\[i\](j)\|\&amp;\~\~s\~\~. Done when: \*done\*.",
+                      out)
+
+    def test_board_is_read_only(self):
+        self.tree()
+        store = self.stores()[0]
+        before = (store.read_bytes(), store.stat().st_mtime_ns, sorted(p.name for p in self.home.iterdir()))
+        self.assertEqual(self.cli("board", "--session", "s1").returncode, 0)
+        self.assertEqual(before, (store.read_bytes(), store.stat().st_mtime_ns, sorted(p.name for p in self.home.iterdir())))
+
+    def test_board_caps_a_long_tree(self):
+        self.cli("add", "Root", "--done-when", "x")
+        for i in range(104):
+            self.cli("add", "child %d" % i, "--done-when", "y", "--parent", "1")
+        out = self.cli("board").stdout
+        self.assertEqual(sum(1 for l in out.splitlines() if l.lstrip().startswith("- **#")), 100)
+        self.assertIn("5 more tasks are not shown", out)
 
 
 if __name__ == "__main__":
