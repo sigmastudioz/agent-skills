@@ -1124,3 +1124,9 @@ merge, re-copy. Not published until the library PR merges and the owner agrees.
 - Finding (automated security review, medium): `session_digest.py` wrote owner messages with default file permissions.
 - Fix: every output is owner-only, common credential shapes are redacted, and SKILL.md uses a private temporary folder that is deleted afterwards.
 - Limit: redaction is best effort; Windows permissions were not tested.
+
+## Keep Improving 0.1.2: digest hardening (2026-12-25)
+
+- Findings (automated security review, 2 medium): 0.1.1 followed a planted link or reused an already open file, and missed suffixed, JSON-quoted and password-only URL credentials.
+- Fix: a new exclusive file is swapped into place; the credential patterns cover those shapes, with tests for each.
+- Limit: redaction is still best effort; Windows was not tested.

@@ -1,5 +1,6 @@
 """keep-improving: lessons.md changes only through scripts/lessons_lock.py, so two retros finishing at once can't
 silently overwrite each other (no network, temp files only)."""
+import importlib.util
 import json
 import os
 import stat
@@ -7,6 +8,7 @@ import subprocess
 import sys
 import tempfile
 import threading
+import time
 import unittest
 from pathlib import Path
 
@@ -125,6 +127,50 @@ class SessionDigest(unittest.TestCase):
                 self.assertNotIn(fake, text)
         self.assertIn('keep this sentence', out.read_text())
         self.assertIn('done with [redacted]', out.read_text())
+
+    def module(self):
+        spec = importlib.util.spec_from_file_location('session_digest', DIGEST)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        return module
+
+    def test_redacts_suffixed_quoted_and_url_credentials_but_keeps_ordinary_text(self):
+        redact, fake = self.module().redact, 'Zq9' * 7
+        for text in (f'AWS_SECRET_ACCESS_KEY={fake}', f'{{"password": "{fake}"}}', f'{{"api_key":"a b {fake}"}}',
+                     f"DB_PASSWORD_PROD='{fake} x'", f'redis://:{fake}@host:6379', f'postgres://me:{fake}@host/db',
+                     f'private_key: {fake}', f'"token": "a\\"{fake}"'):
+            with self.subTest(text=text):
+                self.assertNotIn(fake, redact(text))
+                self.assertIn('[redacted]', redact(text))
+        for text in ('the token count went up', 'see https://example.com:8080/a', 'reset my password please',
+                     '{"name": "digest", "size": 12}'):
+            self.assertEqual(redact(text), text)
+
+    def test_redaction_time_grows_with_the_text_not_its_square(self):
+        redact = self.module().redact
+        for unit in ('a', 'a-', 'token', 'sk-a', '://a', 'eyJa-', 'token="', "secret='\\\\"):
+            with self.subTest(unit=unit):
+                start = time.process_time()  # CPU time, so other work on the machine does not count
+                redact(unit * (200_000 // len(unit)))
+                self.assertLess(time.process_time() - start, 5)
+
+    @unittest.skipUnless(os.name == 'posix', 'links and open files behave differently on Windows')
+    def test_a_planted_link_or_open_file_never_receives_the_digest(self):
+        write, tmp = self.module().write_private, Path(tempfile.mkdtemp())
+        other = tmp / 'other.txt'
+        other.write_text('untouched')
+        link = tmp / 'digest.json'
+        link.symlink_to(other)
+        write(link, 'private')
+        self.assertEqual(other.read_text(), 'untouched')
+        self.assertFalse(link.is_symlink())
+        reused = tmp / 'digest.part1.json'
+        reused.write_text('old')
+        with reused.open() as already_open:
+            write(reused, 'private')
+            self.assertEqual(already_open.read(), 'old')
+        self.assertEqual(stat.S_IMODE(reused.stat().st_mode), 0o600)
+        self.assertEqual(sorted(p.name for p in tmp.iterdir()), ['digest.json', 'digest.part1.json', 'other.txt'])
 
 
 if __name__ == '__main__':
