@@ -552,6 +552,29 @@
         "skills/keep-improving/scripts/lessons_lock.py": "7dbe51228d7f555cbac4b74e8104c3086c4685c6fe295147548518ae6761398f",
         "skills/keep-improving/scripts/session_digest.py": "c1fc4d8caaf6e1064af50219b699fb1662e731e2d021ad234e7ab12b7136f40b"
       }
+    },
+    "release-coordinator": {
+      "version": "0.1.0",
+      "files": {
+        ".antigravity-plugin/plugin.json": "817be79ef1011cbf2edccfd800efc2aaaa9edee489c289acdfc5f72400a58b34",
+        ".claude-plugin/plugin.json": "c2a2372762d44aa9523affe69ae709e979110b1051dd4a03ec0221e5c643a809",
+        ".codex-plugin/plugin.json": "ee9b754e5e15406a3986fceeb6b2b08562f6f984ad4a139b34eb2dfbd63d9aa5",
+        ".cursor-plugin/plugin.json": "43f421b80a960afc8a2c30b777c89fa483d0db858b1b2b0eb57a9f49b8da5ca9",
+        "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "README.md": "640e4fd603fbfd02f43c9d7e255fb1014635eb3c8eb5d111d3f39b740f1cb35a",
+        "assets/icon.svg": "32090f295a0c630ace3680845efd37259587c87f0d921f7500cc770c07e92393",
+        "plugin.json": "3505e7c9b617479072f80c74303bddd0a2fb658ca8328c0bf97e5213fedcdcdb",
+        "skills/release-coordinator/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
+        "skills/release-coordinator/SKILL.md": "715a822adcd721fe04e1c050ea54769377f6b07e155cfe4efd7018707cfd5530",
+        "skills/release-coordinator/agents/openai.yaml": "32a2276628ab2d1c706d237b1ad65d7e02f3cf6863caf1bc93a5285714ee3b34",
+        "skills/release-coordinator/references/coordination-file.md": "47b5ae09d29d3c82f09108dfb3fbee832a78c2d1a47f67b78f7a2e0c7ce1a6c4",
+        "skills/release-coordinator/references/field-lessons.md": "9c73ba90f5bc5911b8f25cdc891164fcffd6983ffa6909a8f3e17936e625e8a8",
+        "skills/release-coordinator/references/release-methods.md": "754fd08599c0e42a674ce6c04d84fadd0236ce3b29334b933d83b72e59d66d22",
+        "skills/release-coordinator/scripts/board.py": "17afed59f23a2e82138defc89f4759d9779977a4f14098c61cc5584a9034031b",
+        "skills/release-coordinator/scripts/release_state.py": "606b0f984be60b72c17b8b088b7d68642e421ba69a9a915efcb93abde3162df9",
+        "skills/release-coordinator/tests/README.md": "ca1d3857e9c773c53d2ea2d6804c96e5270629af62ced6eaaab7ea77e17c5471",
+        "skills/release-coordinator/tests/scenarios.md": "3a00732321aab01992a8652a5a789beecd72cec183818acaa59505a66ebc5750"
+      }
     }
   }
 }
