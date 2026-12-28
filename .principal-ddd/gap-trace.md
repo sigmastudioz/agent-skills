@@ -1130,3 +1130,9 @@ merge, re-copy. Not published until the library PR merges and the owner agrees.
 - Findings (automated security review, 2 medium): 0.1.1 followed a planted link or reused an already open file, and missed suffixed, JSON-quoted and password-only URL credentials.
 - Fix: a new exclusive file is swapped into place; the credential patterns cover those shapes, with tests for each.
 - Limit: redaction is still best effort; Windows was not tested.
+
+## Keep Improving 0.1.3: lessons from later retros (2026-12-28)
+
+- Change: `lessons.md` only. Two lessons added (L29, L30), the others extended with evidence and updated records; scripts and skill text unchanged.
+- Base: the shared working copy still carried 0.1.0 manifests, so only its lessons were taken; the 0.1.1 and 0.1.2 fixes stay.
+- Privacy: every new line was read, and the file scanned for names, paths, links, accounts and keys before publishing.
