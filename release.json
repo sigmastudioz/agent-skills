@@ -534,20 +534,20 @@
       }
     },
     "keep-improving": {
-      "version": "0.1.2",
+      "version": "0.1.3",
       "files": {
-        ".antigravity-plugin/plugin.json": "b2b2b464d92697b1eff90c7ae94052d976a6ebd9119467939cc73c51733800b4",
-        ".claude-plugin/plugin.json": "51bc7ead923e1a021b964ddd89244c35aa81515f051be1af4ad06d9ac38265df",
-        ".codex-plugin/plugin.json": "c1e688e56c006e2d2535fbb9e06f05d0305b8ad9aa847eb450c1ba318e8617a1",
-        ".cursor-plugin/plugin.json": "a9c2fe80fbd8e66e036a772d8ee6ed8d1631b1d2bfc9e82a67d4518568d05c30",
+        ".antigravity-plugin/plugin.json": "225f19b944e84d04d4ae994c8e76a848b3c29b19e8daf027346fa72e379ff142",
+        ".claude-plugin/plugin.json": "295e403e8d145772a15737b1b90db42b5800db3b30ce78e163e997ba78201147",
+        ".codex-plugin/plugin.json": "69a0de9edc0b4070835fabe80df911d29c27b1efea1e1c74a7539a7192904905",
+        ".cursor-plugin/plugin.json": "de6d61ad3c60603bfd3f1da27d721b148c3854a45e202da7693b9250336c5e80",
         "LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
         "README.md": "b8cc71f9e50ae9f1b2e637ca24bf8ec7b8c595fa6f1649e570203bcd604c9983",
         "assets/icon.svg": "0919e33b5429221439ca31addb30765b7577d784973b39a1b122449b81b10d7b",
-        "plugin.json": "869cc61890360f0ace7b3fa35b040ac4f4f49a67ada5259e31458fcf70bb7ac9",
+        "plugin.json": "8b8f18676afdb4f78357e5d8005bc46182290642116168154d3e0ab267f65e40",
         "skills/keep-improving/LICENSE": "3637eb7e27523ad4cf79afeff2b05bb55259295a32ecb7b34d6e6e82e199da40",
         "skills/keep-improving/SKILL.md": "0eeafd7f65833b552c37d05d39eb588ff281eea4ce5424b8bed4287205597b9e",
         "skills/keep-improving/agents/openai.yaml": "783b64d847e8d8aeef9c30e2c8bae12f1a9e654918e05a27912935947027363c",
-        "skills/keep-improving/references/lessons.md": "5b5ec2cf9668b2b921c5580d7b0d9a549d808991ddbe3ef9bfe7a5e0af920979",
+        "skills/keep-improving/references/lessons.md": "d791a33a7ff86042d5bda195c0a701016731701132cfd56f193e8d395edf1942",
         "skills/keep-improving/references/scoreboard.md": "c2e2c0906f29cba7e10f6446888401f33efa720bfc5ece9462cfbcdaac09df2e",
         "skills/keep-improving/scripts/lessons_lock.py": "7dbe51228d7f555cbac4b74e8104c3086c4685c6fe295147548518ae6761398f",
         "skills/keep-improving/scripts/session_digest.py": "c1fc4d8caaf6e1064af50219b699fb1662e731e2d021ad234e7ab12b7136f40b"
