@@ -159,6 +159,74 @@ class MeterTests(unittest.TestCase):
             self.assertIn("2 calls", out)
 
 
+class MeterBoardTests(unittest.TestCase):
+    """`slip_meter.py --board TRANSCRIPT`: the meter's own figure as markdown for a pane beside the chat."""
+
+    def board(self, ctxs, env=None, extra=()):
+        with tempfile.TemporaryDirectory() as d:
+            t = Path(d) / "s.jsonl"
+            rows = [{"type": "assistant", "message": {"usage": {"cache_read_input_tokens": c}}} for c in ctxs]
+            t.write_text("".join(json.dumps(r) + "\n" for r in rows)
+                         + "".join(json.dumps(r, separators=(",", ":")) + "\n" for r in extra))
+            r = run([PY, SKILL / "hooks/slip_meter.py", "--board", str(t)], "", dict(env or {}, TMPDIR=d))
+            self.assertEqual(sorted(p.name for p in Path(d).iterdir()), ["s.jsonl"])  # reads only: no nudge state
+            return r
+
+    def test_board_shows_resend_trend_and_when_the_handoff_comes(self):
+        r = self.board([40000, 60000, 80000])
+        self.assertEqual(r.returncode, 0, r.stderr)
+        out = r.stdout
+        self.assertTrue(out.startswith("## Context\n"), out)
+        self.assertRegex(out, r"Drawn \d{4}-\d{2}-\d{2} \d{2}:\d{2} UTC from this session's transcript, 3 calls\.")
+        self.assertIn("This session re-sends about **80K tokens** on every call: 40K of conversation on top of a "
+                      "40K start.", out)
+        self.assertIn("**Trend:** +20.0K per call over the last 2 calls (40K to 80K).", out)
+        self.assertIn("**Hand-off:** not yet. The meter asks for one at about 140K per call, 60K from now "
+                      "(about 3 calls at this pace).", out)
+
+    def test_board_says_the_handoff_is_due_past_the_meter_line(self):
+        out = self.board([40000, 200000]).stdout
+        self.assertIn("**Hand-off:** due. At the next task boundary, never mid-step, write a handoff and continue in "
+                      "a fresh session from about 40K per call instead of 200K. The meter asks again at about 240K.",
+                      out)
+
+    def test_board_follows_the_meter_settings(self):
+        out = self.board([40000, 60000, 80000], {"SLIPSTREAM_GROWTH": "30000", "SLIPSTREAM_STEP": "10000"}).stdout
+        self.assertIn("**Hand-off:** due.", out)
+        self.assertIn("The meter asks again at about 90K.", out)
+
+    def test_board_trend_counts_calls_since_the_last_compaction(self):
+        out = self.board([100000, 600000, 150000, 160000]).stdout
+        self.assertIn("**Trend:** +10.0K per call over the last 1 call (150K to 160K). 1 compaction so far; the "
+                      "trend counts calls since it.", out)
+
+    def test_board_uses_the_hooks_figure_and_skips_subagent_calls(self):
+        # written compactly, as Claude Code writes its transcripts
+        side = json.loads(json.dumps({"type": "assistant", "isSidechain": True, "message": {"usage": {
+            "cache_read_input_tokens": 900000}}}, separators=(",", ":")))
+        out = self.board([90000, 250000], extra=[side]).stdout
+        self.assertIn("about **250K tokens** on every call: 160K of conversation on top of a 90K start.", out)
+        with tempfile.TemporaryDirectory() as d:  # the hook, on the same calls, names the same figure
+            t = Path(d) / "s.jsonl"
+            t.write_text("".join(json.dumps({"type": "assistant", "message": {"usage": {
+                "cache_read_input_tokens": c}}}) + "\n" for c in (90000, 250000)) + json.dumps(side, separators=(",", ":"))
+                + "\n")
+            ev = json.dumps({"transcript_path": str(t), "session_id": f"same-{os.getpid()}"})
+            self.assertIn("re-sends ~250K tokens", run([PY, SKILL / "hooks/slip_meter.py"], ev, {"TMPDIR": d}).stdout)
+
+    def test_board_with_no_calls_yet(self):
+        r = self.board([])
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertIn("No calls measured yet.", r.stdout)
+
+    def test_board_on_a_missing_transcript_says_it_cannot_read(self):
+        with tempfile.TemporaryDirectory() as d:
+            gone = Path(d) / "gone.jsonl"
+            r = run([PY, SKILL / "hooks/slip_meter.py", "--board", str(gone)], "", {"TMPDIR": d})
+            self.assertEqual((r.returncode, r.stdout), (2, ""))
+            self.assertIn(f"slipstream: cannot read {gone}: No such file or directory", r.stderr)
+
+
 class LifecycleTests(unittest.TestCase):
     def test_apply_promote_undo_restores_exactly(self):
         with tempfile.TemporaryDirectory() as home:

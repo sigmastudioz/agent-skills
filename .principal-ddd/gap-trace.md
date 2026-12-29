@@ -1,3 +1,24 @@
+# Board print commands for a pane beside the chat
+
+SKILL-BOARD-01 (required feature gap, follow-through 1.2.0 and slipstream 1.2.0): a Claude desktop
+pane draws each skill's own markdown as it is, so each skill needs a read-only command that prints
+its view escaped once. Added `follow_through.py where` (tree file, then the shared sessions.json; it
+creates nothing) and `follow_through.py board [--session ID]` (counts, one next step, unfinished trees
+whole with closed children, closed trees counted, 100-line cap). Added `slip_meter.py --board
+TRANSCRIPT` (re-sent tokens per call, trend since the last compaction, when the hand-off comes); the
+hook's figure was split into calls() and compactions() so the board reuses it, and measure() returns
+the same four values on 60 real transcripts (compared against the previous file).
+Trace: pane adapter -> where / board / --board -> load() + render order / calls() + GROWTH, STEP ->
+markdown on stdout; exit 2 with "cannot read <path>: <reason>" when the file is missing or unreadable.
+Verification: 8 new follow-through tests and 7 new slipstream tests, each seen failing first; all
+follow-through and slipstream tests pass.
+Unverified paths: the commands under Windows `py -3`; a tree with a hand-edited cycle in `board`
+(the walk is guarded by a seen set, as in render()).
+Open (finding): in a folder where several sessions run at once, a task's session is the one that sent
+the last prompt in the project, often another session; `board` shows the recorded value as it is.
+
+---
+
 # Release coordinator skill
 
 RELEASE-COORD-01 (new skill, release-coordinator 0.1.0, PR #91): one coordinator per product
@@ -14,22 +35,6 @@ commit found three escaping/parsing issues; fixed test-first in the second commi
 Unverified paths: Codex and Cursor loading (linked under their skill folders, not run);
 the widget board outside the Claude desktop app; any real, non-paper release.
 
-RELEASE-COORD-02 (release-coordinator 0.2.0): the board as a widget in MCP Apps hosts. Chosen over a
-Cursor canvas (one host, React only) and a Codex thread panel (the same view plus one key, later).
-Trace: SKILL.md "Show the board" -> scripts/board_mcp.py (stdio MCP, one read-only tool
-release_board, imports board.py unchanged) -> text = markdown board, structuredContent.html =
-board.py HTML byte-for-byte -> ui://release-coordinator/board = scripts/board_view.html
-(ui/initialize, initialized, tool-result, innerHTML, size-changed; no controls, no network) ->
-references/board-widget.md (setup per host, what each host was seen doing).
-Verification: 13 new tests (all failed first; 7 mutants caught: double escape, missing
-_meta.ui, textContent, no source check, any variable, a button, early initialized); the
-pre-existing "Before first use" failure on main fixed; 324 repo tests, catalog check and
-claude validate pass. Cursor CLI 2026.12.23 sent the UI extension capability, listed the
-view and returned the markdown board through tools/call. Codex CLI 0.180.0 returned it too,
-as a text-only host (no UI capability; server/discover probe answered -32601, then initialize).
-Unverified paths: the view rendering in the Cursor editor, the Codex app and Claude desktop;
-plugin manifests do not register the server (owner's publishing call); agy validate (not
-installed here).
 Open: a bot that merges on its own run; partial deploys left by a crash; who reviews
 agent-written pull requests. The local verify_release copy reports slipstream only because
 it does not read claudeName (see MARKET-NATIVE-03); that is not a repository failure.
@@ -267,6 +272,28 @@ other plugin inventories equal publicf44641f. No live model, install or credenti
 ---
 
 # Collection catalog trace
+
+## RELEASE-COORD-03 (release-coordinator 0.2.0): the board as a widget in MCP Apps hosts. Chosen over a
+Cursor canvas (one host, React only) and a Codex thread panel (the same view plus one key, later).
+Trace: SKILL.md "Show the board" -> scripts/board_mcp.py (stdio MCP, one read-only tool
+release_board, imports board.py unchanged) -> text = markdown board, structuredContent.html =
+board.py HTML byte-for-byte -> ui://release-coordinator/board = scripts/board_view.html
+(ui/initialize, initialized, tool-result, innerHTML, size-changed; no controls, no network) ->
+references/board-widget.md (setup per host, what each host was seen doing).
+Verification: 13 new tests (all failed first; 7 mutants caught: double escape, missing
+_meta.ui, textContent, no source check, any variable, a button, early initialized); 324 repo tests, catalog check and
+claude validate pass. Cursor CLI 2026.12.23 sent the UI extension capability, listed the
+view and returned the markdown board through tools/call. Codex CLI 0.180.0 returned it too,
+as a text-only host (no UI capability; server/discover probe answered -32601, then initialize).
+Unverified paths: the view rendering in the Cursor editor, the Codex app and Claude desktop;
+plugin manifests do not register the server (owner's publishing call); agy validate (not
+installed here).
+
+## RELEASE-COORD-02 - release-coordinator 0.1.1: check tools before first use
+
+- Bug: 0.1.0 shipped without the collection's required "Before first use" section, so `tests/test_prerequisites.py` failed on main (a0f77ea). The 0.1.0 checks ran single test files, not the full `unittest discover`, and missed it.
+- Fix: SKILL.md now checks `python3`, `git` and `gh`/`glab` with `--version`/`command -v`, asks before any install and never installs silently, and says how to work without Python.
+- Evidence: the test failed on a0f77ea; the full suite passes on this branch.
 
 ## DDD guidance-only marketplace package — November 13
 
@@ -1114,3 +1141,15 @@ merge, re-copy. Not published until the library PR merges and the owner agrees.
 - Finding (automated security review, medium): `session_digest.py` wrote owner messages with default file permissions.
 - Fix: every output is owner-only, common credential shapes are redacted, and SKILL.md uses a private temporary folder that is deleted afterwards.
 - Limit: redaction is best effort; Windows permissions were not tested.
+
+## Keep Improving 0.1.2: digest hardening (2026-12-25)
+
+- Findings (automated security review, 2 medium): 0.1.1 followed a planted link or reused an already open file, and missed suffixed, JSON-quoted and password-only URL credentials.
+- Fix: a new exclusive file is swapped into place; the credential patterns cover those shapes, with tests for each.
+- Limit: redaction is still best effort; Windows was not tested.
+
+## Keep Improving 0.1.3: lessons from later retros (2026-12-28)
+
+- Change: `lessons.md` only. Two lessons added (L29, L30), the others extended with evidence and updated records; scripts and skill text unchanged.
+- Base: the shared working copy still carried 0.1.0 manifests, so only its lessons were taken; the 0.1.1 and 0.1.2 fixes stay.
+- Privacy: every new line was read, and the file scanned for names, paths, links, accounts and keys before publishing.

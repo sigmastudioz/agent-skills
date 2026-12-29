@@ -9,6 +9,7 @@ lost (session start, resume, compaction), on every prompt, and before the agent 
   follow_through.py close ID --evidence "what shows the check passed"
   follow_through.py drop ID --reason "the user's words" | reopen ID
   follow_through.py status [--all]
+  follow_through.py where | board [--session ID]               (read-only views, for a pane beside the chat)
   follow_through.py hook-session | hook-prompt | hook-stop      (Claude Code hook entry points)
 
 Store: $FOLLOW_THROUGH_FILE, else <$FOLLOW_THROUGH_HOME or ~/.follow-through>/<project>-<hash>.json,
@@ -28,6 +29,7 @@ OPEN = ("open", "active", "parked", "blocked")
 SESSION_LINES = 60        # cap on the tree injected at session start
 PROMPT_HEADS = 6          # tasks named in the per-prompt reminder
 FIELD_MAX = 200           # characters kept per text field
+BOARD_LINES = 100         # task lines a board lists; the rest are counted
 LOCK_WAIT = 3.0           # seconds to wait for another writer
 LOCK_STALE = 10.0         # a lock older than this is left over from a crash
 # What a transition may start from; anything else is refused.
@@ -237,6 +239,106 @@ def render(db, only_open=True):
     return out
 
 
+MD_ACTIVE = re.compile(r"([\\`*_\[\]<>!|&~])")
+
+
+def md(text):
+    """Task text is data: one line, then every character markdown acts on escaped once (backslash too)."""
+    return MD_ACTIVE.sub(r"\\\1", clean(text))
+
+
+def sentence(text):
+    text = clean(text)
+    return md(text) + ("" if text[-1:] in ".!?" else ".")
+
+
+def board_line(n, depth, session):
+    s = n["status"]
+    if s == "done":
+        tail = " Evidence: " + sentence(n.get("evidence"))
+    elif s == "parked" and n.get("resume"):
+        tail = " Next: " + sentence(n["resume"])
+    elif s == "blocked" and n.get("blocked_on"):
+        tail = " Waits on: " + sentence(n["blocked_on"])
+    elif s == "dropped":
+        tail = ""
+    else:
+        tail = " Done when: " + sentence(n["done_when"])
+    mine = " *(this session)*" if session and s in OPEN and n.get("session") == session else ""
+    return "%s- **#%s %s** %s%s%s" % ("  " * depth, n["id"], s, sentence(n["title"]), tail, mine)
+
+
+def next_step(db, live, session, kids):
+    """The one step to look at first: this session's active task, any active one, a parked one with its
+    next step, an unstarted task with no open children, then one that waits on someone."""
+    def name(n):
+        return "#%s %s" % (n["id"], md(n["title"]))
+
+    def plain(text):
+        return md(clean(text).rstrip("."))
+    active = [n for n in live if n["status"] == "active"]
+    for n in active:
+        if session and n.get("session") == session:
+            return name(n) + ": active, started in this session."
+    for n in active:
+        return name(n) + (": active, started in another session." if session and n.get("session") else ": active.")
+    for n in live:
+        if n["status"] == "parked":
+            return name(n) + ": %s (parked)." % plain(n.get("resume") or "no next step recorded")
+    for n in live:
+        if n["status"] == "open" and not open_descendants(db, n["id"], kids):
+            return name(n) + ": not started."
+    for n in live:
+        if n["status"] == "blocked":
+            return name(n) + ": waits on %s." % plain(n.get("blocked_on") or "an answer")
+    return "nothing open."
+
+
+def board(path, session=None):
+    """Markdown for a pane beside the chat. Reads only. Every unfinished tree is listed whole, closed children
+    included; fully closed trees are counted. Task text is escaped once, so draw the output as it is."""
+    db = load(path)
+    kids = index(db)
+    nodes = sorted(db["nodes"].values(), key=lambda n: n["id"])
+    live = [n for n in nodes if n["status"] in OPEN]
+
+    def count(status):
+        return sum(1 for n in nodes if n["status"] == status)
+    out = ["## Task tree",
+           "Drawn %s from %s. %d open: %d active, %d parked, %d blocked, %d not started. %d done, %d dropped." % (
+               time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), md(os.path.basename(path)), len(live),
+               count("active"), count("parked"), count("blocked"), count("open"), count("done"), count("dropped")),
+           "", "**Next step:** " + next_step(db, live, session, kids), ""]
+    lines, seen, more = [], set(), 0
+    stack = [(n, 0) for n in reversed(kids.get(None, []))
+             if n["status"] in OPEN or open_descendants(db, n["id"], kids)]
+    while stack:
+        n, depth = stack.pop()
+        if n["id"] in seen:
+            continue
+        seen.add(n["id"])
+        if len(lines) < BOARD_LINES:
+            lines.append(board_line(n, depth, session))
+        else:
+            more += 1
+        stack.extend((c, depth + 1) for c in reversed(kids.get(n["id"], [])))
+    out += lines or ["No unfinished tasks."]
+    notes = []
+    if more:
+        notes.append("%d more task%s not shown." % (more, " is" if more == 1 else "s are"))
+    closed = len(nodes) - len(seen)
+    if closed:
+        notes.append("%d closed task%s not shown." % (closed, " is" if closed == 1 else "s are"))
+    if notes:
+        out += ["", " ".join(notes) + " `follow_through.py status --all` lists every task."]
+    speaker = speaking_session(path) if session else None
+    if speaker:
+        out += ["", "The last prompt in this project came from this session." if speaker == session else
+                "The last prompt in this project came from another session. Every session in the project shares "
+                "this tree."]
+    return "\n".join(out) + "\n"
+
+
 def sessions_file(path):
     home = os.environ.get("FOLLOW_THROUGH_HOME") or os.path.join(os.path.expanduser("~"), ".follow-through")
     return os.path.join(home, "sessions.json"), os.path.basename(path)
@@ -328,6 +430,7 @@ def main(argv=None):
     p.add_argument("--on", default="")
     p.add_argument("--reason", default="")
     p.add_argument("--all", action="store_true")
+    p.add_argument("--session", default="")
     a = p.parse_args(argv)
 
     if a.cmd.startswith("hook-"):
@@ -340,6 +443,21 @@ def main(argv=None):
         except Exception as e:  # a hook must never break the session
             print("follow-through: %s skipped: %s" % (a.cmd, e), file=sys.stderr)
         return 0
+
+    if a.cmd in ("where", "board"):  # read-only: never creates the store or its folder
+        path = store_for(os.getcwd(), create=False)
+        if a.cmd == "where":
+            print(path)
+            print(sessions_file(path)[0])
+            return 0
+        try:
+            if not os.path.exists(path):
+                raise StoreError("No such file or directory (no task tree for this project yet)")
+            sys.stdout.write(board(path, clean(a.session) or None))
+            return 0
+        except (StoreError, OSError) as e:
+            print("follow-through: cannot read %s: %s" % (path, e), file=sys.stderr)
+            return 2
 
     now = time.strftime("%Y-%m-%d %H:%M")
     try:

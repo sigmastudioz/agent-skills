@@ -1,6 +1,6 @@
 # Slipstream
 
-By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.1.2.
+By **[Lex from SigmaStudioz](https://github.com/sigmastudioz)** · MIT · version 1.2.0.
 
 *S.L.I.P.: Skills Loaded In Precisely. Go further on less fuel.*
 

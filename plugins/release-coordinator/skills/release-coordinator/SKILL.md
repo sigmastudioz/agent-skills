@@ -14,14 +14,6 @@ users, customers or the public get: a deploy, a package, a store build, an infra
 a docs page, a social post, a newsletter. The method changes per channel; the rules do not. Agents from any
 tool can take part, because the shared state is a file every agent can read.
 
-## Before first use
-
-The scripts in `scripts/` need Python 3.8 or later and its standard library only. The plugin bundles no
-runtime and downloads nothing. Check once per machine with `python3 --version`. If Python is missing,
-tell the owner which scripts need it and give the install command for their system; install only after
-they say yes, and never install silently. Without Python, read the release lines with git and draw the
-board by hand from the coordination file, with the same sections and the same order.
-
 ## Core rules
 
 1. **One coordinator per product.** It is named in the coordination file. The role changes only when the
@@ -48,6 +40,20 @@ board by hand from the coordination file, with the same sections and the same or
 
 Violating the letter of these rules is violating their spirit. A deadline, an absent owner or a
 confident peer changes none of them.
+
+## Before first use: check the tools
+
+The three scripts in `scripts/` use Python 3.8 or later and its standard library only. The skill
+installs and downloads nothing. Before relying on the scripts, check what is present:
+
+```bash
+python3 --version; git --version; command -v gh glab   # gh or glab only where the pull requests live
+```
+
+If one is missing, tell the owner which tool, what it is for and how to install it, and wait for
+their typed yes: never install silently. Without Python, read the coordination file yourself and
+write the board in the same layout. Check each channel's own tool (a registry or store CLI, a
+deploy script) the same way the first time a unit uses it, and note its version in the release map.
 
 ## Taking the role
 
