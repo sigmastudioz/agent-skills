@@ -1,7 +1,7 @@
 {
   "license": "MIT",
   "name": "release-coordinator",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "One release coordinator for every project, channel and agent tool: owner approvals typed in its own chat, fresh reads of what is live, pull requests made mergeable and merged to trunk when green, read-back from the live target, and a release board drawn in the chat. By Lex from SigmaStudioz.",
   "author": {
     "name": "Lex from SigmaStudioz",
@@ -32,7 +32,7 @@
   "extensions": {
     "com.openai": {
       "publication": {
-        "release_notes": "First public release: one coordinator per product, approvals typed in its own chat, a coordination file every agent tool can read, mergeable pull requests merged to trunk when green, read-back from the live target, and an in-chat release board."
+        "release_notes": "0.2.0: the release board can also show as a read-only widget in MCP Apps hosts such as Cursor and the Codex app, through an optional standard-library MCP server script that reuses the board script unchanged. The markdown board and the Claude widget route are unchanged; approvals stay typed in the coordinator's chat."
       }
     }
   }

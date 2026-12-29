@@ -43,8 +43,8 @@ confident peer changes none of them.
 
 ## Before first use: check the tools
 
-The skill bundles two small Python scripts. It installs and downloads nothing. Before relying on
-them, check what is present:
+The three scripts in `scripts/` use Python 3.8 or later and its standard library only. The skill
+installs and downloads nothing. Before relying on the scripts, check what is present:
 
 ```bash
 python3 --version; git --version; command -v gh glab   # gh or glab only where the pull requests live
@@ -149,6 +149,10 @@ an approval, a step started or finished, a read-back, an outside move, a handove
 - `python3 scripts/board.py <coordination file>` prints it as markdown, which works in any tool. Where
   the chat can show a widget (in Claude, `mcp__visualize__show_widget`), pass the output of
   `--format html` to it unchanged.
+- In tools that show MCP Apps (Cursor, the Codex app and others), connect `scripts/board_mcp.py` once as
+  an MCP server ([references/board-widget.md](references/board-widget.md)). Then call its `release_board`
+  tool with the file's absolute path. It shows the same board as a widget, and its text result is the
+  markdown board. Without the server or a widget, the markdown is the board.
 - The board puts "Waiting on you" first. Each value shows where it was read and how old it is. Reads
   older than `--stale-hours` (default 4) and units that were never read back are flagged.
 - A drawn board never updates itself. Draw a new one; never edit an old one.
